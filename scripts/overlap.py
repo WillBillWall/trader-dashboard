@@ -25,6 +25,24 @@ MIN_GROUPS = 2            # ... or 2+ people from different groups
 MAX_ROWS = 30
 MAX_PEOPLE = 30
 NOT_A_COMPANY = re.compile(r"\b(ETF|SPDR|ISHARES|PROSHARES|DIREXION|INDEX FUND|SELECT SECTOR)\b", re.I)
+TOP_COMBO = "Congress + the company's CEO, CFO or President buying"
+_TOP_TITLE = re.compile(r"\b(CEO|CFO|Chief Executive|Chief Financial)\b", re.I)
+_PRESIDENT = re.compile(r"\bPresident\b", re.I)
+_VICE = re.compile(r"Vice|\bVP\b|EVP|SVP", re.I)
+
+
+def is_top_exec(title: str) -> bool:
+    """CEO, CFO or President (not vice presidents)."""
+    t = title or ""
+    return bool(_TOP_TITLE.search(t) or (_PRESIDENT.search(t) and not _VICE.search(t)))
+
+
+def is_top_combo(groups, insider_titles) -> bool:
+    """The combination that held up best in the backtest: a member of Congress and a
+    top executive of the same company both buying within the window."""
+    return bool(groups.get("congress")) and any(is_top_exec(t) for t in insider_titles)
+
+
 NAME_NOISE = re.compile(r"\s*-\s*(Common Stock|Ordinary Shares|Class [A-C].*|American Depositary.*)$", re.I)
 
 
@@ -106,8 +124,9 @@ def compute(actions: list[dict], cmap: dict, asof: dt.date, window: int) -> dict
         for d, rows in sides.items():
             groups = _groups(rows)
             if len(rows) >= MIN_ACTORS or len(groups) >= MIN_GROUPS:
+                top = d == "buy" and is_top_combo(groups, [r["sub"] for r in rows if r["g"] == "insider"])
                 same.append({
-                    "key": key, "ticker": ticker, "company": b["company"], "dir": d,
+                    "key": key, "ticker": ticker, "company": b["company"], "dir": d, "top": top,
                     "actors": len(rows), "groups": groups,
                     "start": min(r["start"] for r in rows), "end": max(r["end"] for r in rows),
                     "value": round(sum(r["value"] for r in rows)), "people": rows[:MAX_PEOPLE],
@@ -138,7 +157,7 @@ def compute(actions: list[dict], cmap: dict, asof: dt.date, window: int) -> dict
     return {
         "from": w_start, "to": w_end,
         "stats": {"same": len(same), "cross_group": sum(1 for o in same if len(o["groups"]) >= 2),
-                  "conflicts": len(conflicts)},
+                  "conflicts": len(conflicts), "top_combo": sum(1 for o in same if o["top"])},
         "same": same[:MAX_ROWS], "conflicts": conflicts[:MAX_ROWS],
     }
 
@@ -160,7 +179,7 @@ def run(previous: dict | None = None) -> dict:
     periods = sorted({f["period"] for f in funds.get("funds", [])})
     return {
         "generated_at": iso(utcnow()), "asof": iso(asof),
-        "rules": {"min_actors": MIN_ACTORS, "min_groups": MIN_GROUPS},
+        "rules": {"min_actors": MIN_ACTORS, "min_groups": MIN_GROUPS, "top_combo": TOP_COMBO},
         "coverage": {"fund_quarter": periods[-1] if periods else None,
                      "insiders_from": insiders.get("history_from")},
         "windows": {str(w): compute(actions, cmap, asof, w) for w in WINDOWS},

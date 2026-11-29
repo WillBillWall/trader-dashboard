@@ -21,7 +21,7 @@ from collections import Counter, defaultdict
 
 import history
 from common import CACHE_DIR, iso, parse_date, read_json, today, utcnow, write_json
-from overlap import NOT_A_COMPANY, company_of, load_companies, norm_ticker
+from overlap import NOT_A_COMPANY, TOP_COMBO, company_of, is_top_combo, load_companies, norm_ticker
 from prices import Prices
 
 log = logging.getLogger("backtest")
@@ -77,6 +77,7 @@ def detect_signals(actions: list[dict], cmap: dict, start: dt.date, end: dt.date
                     "key": key, "date": D, "ticker": c["tickers"].most_common(1)[0][0], "company": c["name"],
                     "actors": len(actors), "groups": dict(groups),
                     "type": "cross" if len(groups) >= 2 else "same", "mix": mix_label(groups),
+                    "top": is_top_combo(groups, [a["sub"] for a in actors.values() if a["g"] == "insider"]),
                     "who": sorted({f"{a['who']} ({GROUP_NAMES[a['g']][:-1] if a['g'] != 'congress' else 'Congress'})"
                                    for a in actors.values()})[:10],
                 })
@@ -198,11 +199,19 @@ def curve(scored: list[dict], book: Book, days: int, start: dt.date) -> dict:
             "spy": [round(bench[i]) for i in idx], "invested_pct": round(invested / (len(cal) - 1) * 100, 1)}
 
 
+def with_top(c: dict, top: dict) -> dict:
+    """Add the top-combo portfolio as a third line on the same dates."""
+    if c and top and top.get("dates") == c.get("dates"):
+        c = {**c, "top": top["strategy"], "top_invested_pct": top["invested_pct"]}
+    return c
+
+
 def summarize(scored: list[dict]) -> dict:
     out = {}
     for h, _, _ in HORIZONS:
         mixes = sorted({s["mix"] for s in scored})
         out[h] = {"all": stats(scored, h),
+                  "top": stats([s for s in scored if s.get("top")], h),
                   "cross": stats([s for s in scored if s["type"] == "cross"], h),
                   "same": stats([s for s in scored if s["type"] == "same"], h),
                   "mix": sorted(({"label": m, **stats([s for s in scored if s["mix"] == m], h)} for m in mixes),
@@ -229,8 +238,10 @@ def run(previous: dict | None = None) -> dict:
     write_json(LIVE_FILE, live, indent=None)
 
     last_full = parse_date((previous or {}).get("full_run"))
+    rules = previous.get("rules", {}) if previous else {}
     full = (os.environ.get("BACKTEST_FULL") == "1" or not previous or not last_full
-            or (asof - last_full).days >= FULL_EVERY_DAYS or previous.get("rules", {}).get("window_days") != WINDOW)
+            or (asof - last_full).days >= FULL_EVERY_DAYS
+            or rules.get("window_days") != WINDOW or rules.get("top_combo") != TOP_COMBO)
     prices = Prices(range_="5y")
     book = Book(prices)
     live_scored = [score(s, book) for s in live["signals"]]
@@ -249,7 +260,8 @@ def run(previous: dict | None = None) -> dict:
         "generated_at": iso(utcnow()), "asof": iso(asof), "full_run": iso(asof),
         "period": {"from": iso(start), "to": iso(asof)},
         "rules": {"window_days": WINDOW, "cooldown_days": COOLDOWN, "min_actors": MIN_ACTORS,
-                  "min_groups": MIN_GROUPS, "entry": "close of the next trading day after the signal",
+                  "min_groups": MIN_GROUPS, "top_combo": TOP_COMBO,
+                  "entry": "close of the next trading day after the signal",
                   "benchmark": "SPY (S&P 500 ETF), dividends included"},
         "horizons": [{"key": k, "days": d, "label": label} for k, d, label in HORIZONS],
         "coverage": coverage,
@@ -257,7 +269,9 @@ def run(previous: dict | None = None) -> dict:
                    "unpriced": sum(1 for s in scored if s["status"] == "unpriced"),
                    "pending": sum(1 for s in scored if s["status"] == "pending")},
         "stats": summarize(ok),
-        "curve": {k: curve(ok, book, d, first_entry) for k, d, _ in HORIZONS},
+        "curve": {k: with_top(curve(ok, book, d, first_entry),
+                              curve([s for s in ok if s.get("top")], book, d, first_entry))
+                  for k, d, _ in HORIZONS},
         "signals": list(reversed(scored))[:MAX_SIGNALS_OUT],
         "live": live_out,
         "price_failures": prices.failures, "price_lookups": prices.lookups,

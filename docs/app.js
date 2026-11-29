@@ -255,13 +255,13 @@ function renderOverlap(d) {
   const draw = () => {
     const w = d.windows[win];
     if (!w) return;
-    const items = w.same.filter((o) => dirF === "all" || o.dir === dirF);
+    const items = w.same.filter((o) => dirF === "all" || (dirF === "top" ? o.top : o.dir === dirF));
     same.innerHTML = `<thead><tr><th class="num">#</th><th>Company</th><th>Move</th><th class="num">People</th><th>Who</th><th>Dates</th><th class="num">Est. $</th><th></th></tr></thead><tbody>${items.map((o, i) => `<tr>
       <td class="num c-rank">${i + 1}</td><td class="c-co">${company(o)}</td><td class="c-dir">${dirLabel(o.dir)}</td><td class="num c-n" data-unit="people">${o.actors}</td>
-      <td class="c-who">${groupChips(o.groups)}</td><td class="nowrap c-dates">${range(o.start, o.end)}</td><td class="num c-val">${money(o.value)}</td>
+      <td class="c-who">${o.top ? `<span class="chips"><span class="chip topc" title="${esc(d.rules.top_combo || "")}: the combination that held up best in the 2-year backtest">★ Top combo</span></span>` : ""}${groupChips(o.groups)}</td><td class="nowrap c-dates">${range(o.start, o.end)}</td><td class="num c-val">${money(o.value)}</td>
       <td class="c-btn"><button class="expander" aria-expanded="false" aria-controls="ovs-${i}">People</button></td></tr>
       <tr class="detail" id="ovs-${i}" hidden><td colspan="8">${peopleTable(o.people, false)}</td></tr>`).join("") ||
-      `<tr><td colspan="8" class="muted">No overlaps in this window.</td></tr>`}</tbody>`;
+      `<tr><td colspan="8" class="muted">${dirF === "top" ? "No top-combo matches in this window right now." : "No overlaps in this window."}</td></tr>`}</tbody>`;
     wireExpanders(same);
     conf.innerHTML = `<thead><tr><th>Company</th><th>Buying</th><th>Selling</th><th>Dates</th><th class="num">Est. $ bought / sold</th><th></th></tr></thead><tbody>${w.conflicts.map((c, i) => `<tr>
       <td class="c-co">${company(c)}</td>
@@ -295,14 +295,15 @@ function niceTicks(lo, hi, n = 5) {
 }
 const kMoney = (v) => (Math.abs(v) >= 1000 ? `$${(v / 1000).toFixed(v % 1000 === 0 ? 0 : 1)}K` : `$${Math.round(v)}`);
 
-function lineChart(el, data, names, shortNames = names) {
+function lineChart(el, dates0, series) {
+  // series: [{ vals, name, short, k }] - k is the colour slot (1 blue, 2 orange, 3 aqua)
   el.innerHTML = "";
-  const dates = data.dates.map((d) => new Date(d + "T12:00:00Z"));
-  if (dates.length < 2) { el.innerHTML = `<p class="muted small">Not enough history yet.</p>`; return; }
-  const series = [data.strategy, data.spy];
+  const dates = dates0.map((d) => new Date(d + "T12:00:00Z"));
+  series = series.filter((s) => s.vals && s.vals.length === dates.length);
+  if (dates.length < 2 || !series.length) { el.innerHTML = `<p class="muted small">Not enough history yet.</p>`; return; }
   const W = el.clientWidth || 800, H = el.clientHeight || 300, narrow = W < 520;
   const m = { l: 52, r: narrow ? 12 : 124, t: 10, b: 26 };
-  const all = series.flat(), lo = Math.min(...all), hi = Math.max(...all);
+  const all = series.flatMap((s) => s.vals), lo = Math.min(...all), hi = Math.max(...all);
   const ticks = niceTicks(lo * 0.98, hi * 1.02);
   const y0 = ticks[0], y1 = ticks[ticks.length - 1];
   const x = (i) => m.l + (i / (dates.length - 1)) * (W - m.l - m.r);
@@ -318,38 +319,34 @@ function lineChart(el, data, names, shortNames = names) {
     svgEl("text", { x: x(i), y: H - 6, "text-anchor": k === 0 ? "start" : k === nx - 1 ? "end" : "middle", class: "tick" }, svg)
       .textContent = dates[i].toLocaleDateString(undefined, { month: "short", year: "numeric", timeZone: "UTC" });
   }
-  series.forEach((vals, si) => {
-    svgEl("path", { d: vals.map((v, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(""), class: `line s${si + 1}` }, svg);
-  });
-  // direct end labels (skip on narrow screens; the legend carries identity there)
+  series.forEach((s) => svgEl("path", { d: s.vals.map((v, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(""), class: `line s${s.k}` }, svg));
+  // direct end labels, nudged apart so they never collide (skipped on phones; the legend carries identity)
   if (!narrow) {
-    const ends = series.map((vals, si) => ({ si, v: vals[vals.length - 1], py: y(vals[vals.length - 1]) }));
-    ends.sort((a, b) => a.py - b.py);
-    if (ends.length === 2 && ends[1].py - ends[0].py < 30) { const mid = (ends[0].py + ends[1].py) / 2; ends[0].py = mid - 15; ends[1].py = mid + 15; }
+    const ends = series.map((s) => ({ s, v: s.vals[s.vals.length - 1], py: y(s.vals[s.vals.length - 1]) })).sort((a, b) => a.py - b.py);
+    for (let i = 1; i < ends.length; i++) if (ends[i].py - ends[i - 1].py < 18) ends[i].py = ends[i - 1].py + 18;
     ends.forEach((e) => {
-      svgEl("circle", { cx: x(dates.length - 1), cy: y(e.v), r: 4, class: `dot${e.si + 1}` }, svg);
-      const t = svgEl("text", { x: W - m.r + 10, y: e.py + 4, class: "end" }, svg);
-      t.textContent = `${shortNames[e.si]} ${kMoney(e.v)}`;
+      svgEl("circle", { cx: x(dates.length - 1), cy: y(e.v), r: 4, class: `dot${e.s.k}` }, svg);
+      svgEl("text", { x: W - m.r + 10, y: e.py + 4, class: "end" }, svg).textContent = `${e.s.short} ${kMoney(e.v)}`;
     });
   }
-  // crosshair + tooltip
+  // crosshair + one tooltip listing every series
   const cross = svgEl("line", { y1: m.t, y2: H - m.b, class: "cross", visibility: "hidden" }, svg);
-  const dots = series.map((_, si) => svgEl("circle", { r: 4, class: `dot${si + 1}`, visibility: "hidden" }, svg));
+  const dots = series.map((s) => svgEl("circle", { r: 4, class: `dot${s.k}`, visibility: "hidden" }, svg));
   const tip = document.getElementById("tip");
   let cur = -1;
   const show = (i, cx, cy) => {
     cur = Math.max(0, Math.min(dates.length - 1, i));
     cross.setAttribute("x1", x(cur)); cross.setAttribute("x2", x(cur)); cross.setAttribute("visibility", "visible");
-    dots.forEach((d, si) => { d.setAttribute("cx", x(cur)); d.setAttribute("cy", y(series[si][cur])); d.setAttribute("visibility", "visible"); });
+    dots.forEach((d, si) => { d.setAttribute("cx", x(cur)); d.setAttribute("cy", y(series[si].vals[cur])); d.setAttribute("visibility", "visible"); });
     tip.replaceChildren();
     const head = document.createElement("div"); head.className = "muted";
     head.textContent = dates[cur].toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
     tip.appendChild(head);
-    series.forEach((vals, si) => {
+    [...series].sort((a, b) => b.vals[cur] - a.vals[cur]).forEach((s) => {
       const row = document.createElement("div"); row.className = "row";
-      const key = document.createElement("span"); key.className = `key k${si + 1}`;
-      const val = document.createElement("b"); val.textContent = `$${Math.round(vals[cur]).toLocaleString()}`;
-      const nm = document.createElement("span"); nm.className = "muted"; nm.textContent = names[si];
+      const key = document.createElement("span"); key.className = `key k${s.k}`;
+      const val = document.createElement("b"); val.textContent = `$${Math.round(s.vals[cur]).toLocaleString()}`;
+      const nm = document.createElement("span"); nm.className = "muted"; nm.textContent = s.name;
       row.append(key, val, nm); tip.appendChild(row);
     });
     tip.hidden = false;
@@ -382,7 +379,10 @@ function renderTrack(d) {
     `each compared with simply holding the S&P 500 over the same days. Uses only filings public at the time. ` +
     `History recalculated weekly (last ${fmtDate(d.full_run || d.asof)}); new signals are logged daily.`;
   let h = "3m", showAll = false;
-  const names = ["Following the consensus", "S&P 500"];
+  const chartSeries = (c) => [
+    { vals: c.strategy, name: "Following every consensus", short: "Consensus", k: 1 },
+    { vals: c.top, name: "Top combo only", short: "Top combo", k: 3 },
+    { vals: c.spy, name: "S&P 500", short: "S&P 500", k: 2 }];
   const cell = (r) => {
     if (!r) return `<td class="num muted">—</td>`;
     const txt = pct(r.ex);
@@ -398,21 +398,22 @@ function renderTrack(d) {
       <div class="tile"><div class="v">${a.win_rate}%</div><div class="l">of consensus buys beat the S&amp;P 500 over ${esc(label)}</div></div>
       <div class="tile"><div class="v ${tone(a.avg_excess)}">${pct(a.avg_excess)}</div><div class="l">average result vs the S&amp;P 500 per buy (median ${pct(a.median_excess)})</div></div>
       <div class="tile"><div class="v">${pct(a.avg_return)}</div><div class="l">average stock return, vs ${pct(a.avg_spy)} for the S&amp;P 500</div></div>
-      <div class="tile"><div class="v">${a.n}</div><div class="l">completed ${esc(label)} holds scored</div></div>`
+      <div class="tile"><div class="v">${a.n}</div><div class="l">completed ${esc(label)} holds scored</div></div>
+      ${st.top && st.top.n ? `<div class="tile top"><div class="v">${st.top.win_rate}%</div><div class="l">★ Top combo beat the S&amp;P 500 (${st.top.n} holds; average ${pct(st.top.avg_excess)}, median ${pct(st.top.median_excess)})</div></div>` : ""}`
       : `<div class="tile"><div class="l">No ${esc(label)} holds have finished yet.</div></div>`;
     const c = d.curve[h] || {};
     document.getElementById("bt-chart-note").textContent =
       `Equal amounts in every open consensus buy, each held ${label}; money not in a signal sits in the S&P 500 (${c.invested_pct ?? "—"}% of days had at least one open buy). No costs or taxes.`;
-    if (c.dates) lineChart(document.getElementById("bt-chart"), c, names, ["Consensus", "S&P 500"]);
-    document.getElementById("bt-legend").innerHTML = `<span class="k1">${names[0]}</span><span class="k2">${names[1]} (SPY)</span>`;
+    if (c.dates) lineChart(document.getElementById("bt-chart"), c.dates, chartSeries(c));
+    document.getElementById("bt-legend").innerHTML = `<span class="k1">Following every consensus</span>${c.top ? `<span class="k3">Top combo only (${c.top_invested_pct}% of days in a pick)</span>` : ""}<span class="k2">S&amp;P 500 (SPY)</span>`;
     document.getElementById("bt-mix").innerHTML = `<thead><tr><th>Signal type</th><th class="num">Signals</th><th class="num">Beat S&amp;P</th><th class="num">Avg vs S&amp;P</th><th class="num">Median vs S&amp;P</th><th class="num">Avg return</th><th class="num">S&amp;P avg</th></tr></thead><tbody>
-      ${statRow("All consensus buys", st.all, true)}${statRow("Cross-group (2+ groups agree)", st.cross)}${statRow("Same group (3+ people)", st.same)}
+      ${statRow("All consensus buys", st.all, true)}${statRow("★ Top combo: Congress + CEO/CFO/President", st.top, true)}${statRow("Cross-group (2+ groups agree)", st.cross)}${statRow("Same group (3+ people)", st.same)}
       ${st.mix.filter((x) => x.n >= 3).map((x) => statRow(`  ${x.label}`, x)).join("")}</tbody>`;
     const list = showAll ? d.signals : d.signals.slice(0, 60);
     document.getElementById("bt-sig-count").textContent = `${d.counts.priced} priced${d.counts.unpriced ? `, ${d.counts.unpriced} without price data` : ""}`;
     document.getElementById("bt-signals").innerHTML = `<thead><tr><th>Signal</th><th>Company</th><th>Who agreed</th>${d.horizons.map((x) => `<th class="num">${esc(x.label)}</th>`).join("")}</tr></thead><tbody>${list.map((s) => `<tr>
       <td class="nowrap">${fmtDate(s.date)}</td><td>${company(s)}</td>
-      <td title="${esc((s.who || []).join("; "))}">${groupChips(s.groups)} <span class="muted small">${s.actors} people</span></td>
+      <td title="${esc((s.who || []).join("; "))}">${s.top ? `<span class="chip topc">★ Top combo</span> ` : ""}${groupChips(s.groups)} <span class="muted small">${s.actors} people</span></td>
       ${s.status === "ok" ? d.horizons.map((x) => cell(s.r[x.key])).join("") : `<td colspan="${d.horizons.length}" class="muted small">${s.status === "pending" ? "Buy happens next trading day" : "No price data (delisted or unlisted)"}</td>`}</tr>`).join("")}</tbody>`;
     const more = document.getElementById("bt-more");
     more.hidden = showAll || d.signals.length <= 60;
@@ -420,15 +421,16 @@ function renderTrack(d) {
     const lv = d.live, ls = lv.stats[h]?.all || { n: 0 };
     document.getElementById("bt-live-note").textContent =
       `Logged since ${fmtDate(lv.started)}: ${lv.count} signal${lv.count === 1 ? "" : "s"}. Each is recorded the day it appears and never revised. ` +
-      (ls.n ? `Completed ${label} holds: ${ls.n}, beat the S&P 500 ${ls.win_rate}% of the time, average ${pct(ls.avg_excess)} vs the S&P 500.` : `Results appear as each holding period ends.`);
+      (ls.n ? `Completed ${label} holds: ${ls.n}, beat the S&P 500 ${ls.win_rate}% of the time, average ${pct(ls.avg_excess)} vs the S&P 500.` : `Results appear as each holding period ends.`) +
+      ` ★ Top combo signals logged: ${lv.signals.filter((x) => x.top).length}` + (lv.stats[h]?.top?.n ? `; ${lv.stats[h].top.n} completed, ${lv.stats[h].top.win_rate}% beat the S&P 500.` : ".");
     document.getElementById("bt-live").innerHTML = lv.signals.length ? `<thead><tr><th>Signal</th><th>Company</th><th>Who agreed</th>${d.horizons.map((x) => `<th class="num">${esc(x.label)}</th>`).join("")}</tr></thead><tbody>${lv.signals.map((s) => `<tr>
-      <td class="nowrap">${fmtDate(s.date)}</td><td>${company(s)}</td><td>${groupChips(s.groups)} <span class="muted small">${s.actors} people</span></td>
+      <td class="nowrap">${fmtDate(s.date)}</td><td>${company(s)}</td><td>${s.top ? `<span class="chip topc">★ Top combo</span> ` : ""}${groupChips(s.groups)} <span class="muted small">${s.actors} people</span></td>
       ${s.status === "ok" ? d.horizons.map((x) => cell(s.r[x.key])).join("") : `<td colspan="${d.horizons.length}" class="muted small">${s.status === "pending" ? "Buy happens next trading day" : "No price data"}</td>`}</tr>`).join("")}</tbody>` : "";
   };
   segmented("bt-h", (f) => { h = f; draw(); });
   draw();
-  let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { const c = d.curve[h]; if (c && c.dates && !document.getElementById("tab-track").hidden) lineChart(document.getElementById("bt-chart"), c, names, ["Consensus", "S&P 500"]); }, 150); });
-  document.getElementById("t-track").addEventListener("click", () => requestAnimationFrame(() => { const c = d.curve[h]; if (c && c.dates) lineChart(document.getElementById("bt-chart"), c, names, ["Consensus", "S&P 500"]); }));
+  let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { const c = d.curve[h]; if (c && c.dates && !document.getElementById("tab-track").hidden) lineChart(document.getElementById("bt-chart"), c.dates, chartSeries(c)); }, 150); });
+  document.getElementById("t-track").addEventListener("click", () => requestAnimationFrame(() => { const c = d.curve[h]; if (c && c.dates) lineChart(document.getElementById("bt-chart"), c.dates, chartSeries(c)); }));
 }
 
 // ---------------------------------------------------------------- UI plumbing

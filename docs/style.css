@@ -9,6 +9,7 @@
   --border: rgba(11, 11, 11, 0.10);
   --series-1: #257de0;        /* magnitude bars; chart series 1 */
   --series-2: #f47230;        /* chart series 2 (S&P 500) */
+  --series-3: #00b894;        /* chart series 3 (top combo) - blue/orange/aqua pass all-pairs CVD */
   --div-pos: #257de0;         /* diverging: beat the market */
   --div-neg: #ec4647;         /* diverging: lagged the market */
   --div-mid: #efefef;
@@ -32,6 +33,7 @@
     --border: rgba(255, 255, 255, 0.10);
     --series-1: #338ced;
     --series-2: #e76624;
+    --series-3: #00a888;
     --div-pos: #338ced;
     --div-neg: #eb6263;
     --div-mid: #383838;
@@ -52,6 +54,7 @@
   --border: rgba(255, 255, 255, 0.10);
   --series-1: #338ced;
   --series-2: #e76624;
+  --series-3: #00a888;
   --div-pos: #338ced;
   --div-neg: #eb6263;
   --div-mid: #383838;
@@ -113,6 +116,8 @@ code { font-size: 13px; background: var(--accent-wash); padding: 1px 4px; border
 .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
 .chips { display: flex; flex-wrap: wrap; gap: 4px; }
 .chip { display: inline-block; font-size: 12px; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--border); background: var(--page); white-space: nowrap; }
+.chip.topc { border-color: var(--ink); color: var(--ink); font-weight: 650; }
+.tile.top { border-color: var(--series-3); }
 .chip.x { border-color: var(--series-1); color: var(--ink); font-weight: 600; }
 .dir { font-weight: 600; white-space: nowrap; }
 
@@ -129,7 +134,8 @@ code { font-size: 13px; background: var(--accent-wash); padding: 1px 4px; border
 .chart .grid { stroke: var(--grid); stroke-width: 1; }
 .chart .base { stroke: var(--baseline); stroke-width: 1; }
 .chart .tick { fill: var(--ink-2); font-size: 11px; font-variant-numeric: tabular-nums; }
-.chart .s1 { stroke: var(--series-1); } .chart .s2 { stroke: var(--series-2); }
+.chart .s1 { stroke: var(--series-1); } .chart .s2 { stroke: var(--series-2); } .chart .s3 { stroke: var(--series-3); }
+.chart .dot3 { fill: var(--series-3); stroke: var(--surface); stroke-width: 2; }
 .chart .line { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
 .chart .dot1 { fill: var(--series-1); stroke: var(--surface); stroke-width: 2; }
 .chart .dot2 { fill: var(--series-2); stroke: var(--surface); stroke-width: 2; }
@@ -139,6 +145,7 @@ code { font-size: 13px; background: var(--accent-wash); padding: 1px 4px; border
 .legend span::before, .key::before { content: ""; display: inline-block; width: 16px; height: 2px; border-radius: 1px; vertical-align: middle; margin-right: 6px; background: currentColor; }
 .legend .k1::before, .key.k1::before { background: var(--series-1); }
 .legend .k2::before, .key.k2::before { background: var(--series-2); }
+.legend .k3::before, .key.k3::before { background: var(--series-3); }
 .tip .row { display: flex; gap: 8px; align-items: baseline; }
 .tip .row b { display: inline; margin: 0; }
 .open { font-style: italic; color: var(--ink-2); }

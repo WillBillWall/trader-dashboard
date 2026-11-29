@@ -1,9 +1,10 @@
 {
- "generated_at": "2026-11-29T17:10:52+00:00",
+ "generated_at": "2026-11-29T20:07:19+00:00",
  "asof": "2026-11-29",
  "rules": {
   "min_actors": 3,
-  "min_groups": 2
+  "min_groups": 2,
+  "top_combo": "Congress + the company's CEO, CFO or President buying"
  },
  "coverage": {
   "fund_quarter": "2026-09-30",
@@ -16,7 +17,8 @@
    "stats": {
     "same": 201,
     "cross_group": 10,
-    "conflicts": 29
+    "conflicts": 29,
+    "top_combo": 0
    },
    "same": [
     {
@@ -24,6 +26,7 @@
      "ticker": "PG",
      "company": "PROCTER & GAMBLE Co",
      "dir": "sell",
+     "top": false,
      "actors": 8,
      "groups": {
       "congress": 1,
@@ -136,6 +139,7 @@
      "ticker": "TPR",
      "company": "TAPESTRY, INC.",
      "dir": "sell",
+     "top": false,
      "actors": 5,
      "groups": {
       "congress": 1,
@@ -212,6 +216,7 @@
      "ticker": "HD",
      "company": "HOME DEPOT, INC.",
      "dir": "sell",
+     "top": false,
      "actors": 4,
      "groups": {
       "congress": 1,
@@ -276,6 +281,7 @@
      "ticker": "ETN",
      "company": "Eaton Corp plc",
      "dir": "buy",
+     "top": false,
      "actors": 4,
      "groups": {
       "congress": 1,
@@ -340,6 +346,7 @@
      "ticker": "V",
      "company": "VISA INC.",
      "dir": "sell",
+     "top": false,
      "actors": 3,
      "groups": {
       "congress": 1,
@@ -392,6 +399,7 @@
      "ticker": "COST",
      "company": "COSTCO WHOLESALE CORP /NEW",
      "dir": "sell",
+     "top": false,
      "actors": 3,
      "groups": {
       "congress": 1,
@@ -444,6 +452,7 @@
      "ticker": "STX",
      "company": "Seagate Technology Holdings plc",
      "dir": "sell",
+     "top": false,
      "actors": 3,
      "groups": {
       "congress": 1,
@@ -496,6 +505,7 @@
      "ticker": "STLN",
      "company": "Starling Oncology, Inc.",
      "dir": "sell",
+     "top": false,
      "actors": 2,
      "groups": {
       "congress": 1,
@@ -536,6 +546,7 @@
      "ticker": "LITE",
      "company": "Lumentum Holdings Inc.",
      "dir": "sell",
+     "top": false,
      "actors": 2,
      "groups": {
       "congress": 1,
@@ -576,6 +587,7 @@
      "ticker": "JBGS",
      "company": "JBG SMITH Properties",
      "dir": "sell",
+     "top": false,
      "actors": 2,
      "groups": {
       "congress": 1,
@@ -616,6 +628,7 @@
      "ticker": "MSI",
      "company": "Motorola Solutions, Inc.",
      "dir": "sell",
+     "top": false,
      "actors": 10,
      "groups": {
       "insider": 10
@@ -751,6 +764,7 @@
      "ticker": "ORLY",
      "company": "O REILLY AUTOMOTIVE INC",
      "dir": "sell",
+     "top": false,
      "actors": 10,
      "groups": {
       "insider": 10
@@ -886,6 +900,7 @@
      "ticker": "UPBD",
      "company": "UPBOUND GROUP, INC.",
      "dir": "buy",
+     "top": false,
      "actors": 10,
      "groups": {
       "insider": 10
@@ -1021,6 +1036,7 @@
      "ticker": "MTDR",
      "company": "Matador Resources Co",
      "dir": "buy",
+     "top": false,
      "actors": 9,
      "groups": {
       "insider": 9
@@ -1144,6 +1160,7 @@
      "ticker": "ADUS",
      "company": "Addus HomeCare Corp",
      "dir": "sell",
+     "top": false,
      "actors": 8,
      "groups": {
       "insider": 8
@@ -1255,6 +1272,7 @@
      "ticker": "CHD",
      "company": "CHURCH & DWIGHT CO INC /DE/",
      "dir": "sell",
+     "top": false,
      "actors": 8,
      "groups": {
       "insider": 8
@@ -1366,6 +1384,7 @@
      "ticker": "CME",
      "company": "CME GROUP INC.",
      "dir": "sell",
+     "top": false,
      "actors": 7,
      "groups": {
       "insider": 7
@@ -1465,6 +1484,7 @@
      "ticker": "CRWV",
      "company": "CoreWeave, Inc.",
      "dir": "sell",
+     "top": false,
      "actors": 7,
      "groups": {
       "insider": 7
@@ -1564,6 +1584,7 @@
      "ticker": "RMIX",
      "company": "Suncrete, Inc.",
      "dir": "buy",
+     "top": false,
      "actors": 7,
      "groups": {
       "insider": 7
@@ -1663,6 +1684,7 @@
      "ticker": "GNL",
      "company": "Global Net Lease, Inc.",
      "dir": "buy",
+     "top": false,
      "actors": 7,
      "groups": {
       "insider": 7
@@ -1762,6 +1784,7 @@
      "ticker": "LRMR",
      "company": "Larimar Therapeutics, Inc.",
      "dir": "buy",
+     "top": false,
      "actors": 7,
      "groups": {
       "insider": 7
@@ -1861,6 +1884,7 @@
      "ticker": "STZ",
      "company": "CONSTELLATION BRANDS, INC.",
      "dir": "sell",
+     "top": false,
      "actors": 6,
      "groups": {
       "insider": 6
@@ -1948,6 +1972,7 @@
      "ticker": "MAR",
      "company": "MARRIOTT INTERNATIONAL INC /MD/",
      "dir": "sell",
+     "top": false,
      "actors": 6,
      "groups": {
       "insider": 6
@@ -2035,6 +2060,7 @@
      "ticker": "TWST",
      "company": "Twist Bioscience Corp",
      "dir": "sell",
+     "top": false,
      "actors": 6,
      "groups": {
       "insider": 6
@@ -2122,6 +2148,7 @@
      "ticker": "DASH",
      "company": "DoorDash, Inc.",
      "dir": "sell",
+     "top": false,
      "actors": 6,
      "groups": {
       "insider": 6
@@ -2209,6 +2236,7 @@
      "ticker": "VTMX",
      "company": "Vesta Real Estate Corporation, S.A.B. de C.V.",
      "dir": "sell",
+     "top": false,
      "actors": 6,
      "groups": {
       "insider": 6
@@ -2296,6 +2324,7 @@
      "ticker": "CON",
      "company": "Concentra Group Holdings Parent, Inc.",
      "dir": "sell",
+     "top": false,
      "actors": 6,
      "groups": {
       "insider": 6
@@ -2383,6 +2412,7 @@
      "ticker": "RBLX",
      "company": "Roblox Corp",
      "dir": "sell",
+     "top": false,
      "actors": 6,
      "groups": {
       "insider": 6
@@ -2470,6 +2500,7 @@
      "ticker": "MGNI",
      "company": "MAGNITE, INC.",
      "dir": "sell",
+     "top": false,
      "actors": 6,
      "groups": {
       "insider": 6
@@ -2557,6 +2588,7 @@
      "ticker": "FPS",
      "company": "Forgent Power Solutions, Inc.",
      "dir": "buy",
+     "top": false,
      "actors": 6,
      "groups": {
       "insider": 6
@@ -4425,7 +4457,8 @@
    "stats": {
     "same": 400,
     "cross_group": 175,
-    "conflicts": 169
+    "conflicts": 169,
+    "top_combo": 1
    },
    "same": [
     {
@@ -4433,6 +4466,7 @@
      "ticker": "MSFT",
      "company": "MICROSOFT CORP",
      "dir": "sell",
+     "top": false,
      "actors": 10,
      "groups": {
       "fund": 2,
@@ -4570,6 +4604,7 @@
      "ticker": "HD",
      "company": "HOME DEPOT, INC.",
      "dir": "sell",
+     "top": false,
      "actors": 9,
      "groups": {
       "fund": 1,
@@ -4695,6 +4730,7 @@
      "ticker": "TSM",
      "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
      "dir": "buy",
+     "top": true,
      "actors": 8,
      "groups": {
       "fund": 1,
@@ -4808,6 +4844,7 @@
      "ticker": "TXN",
      "company": "TEXAS INSTRUMENTS INC",
      "dir": "sell",
+     "top": false,
      "actors": 8,
      "groups": {
       "fund": 1,
@@ -4921,6 +4958,7 @@
      "ticker": "DHR",
      "company": "DANAHER CORP /DE/",
      "dir": "sell",
+     "top": false,
      "actors": 7,
      "groups": {
       "fund": 2,
@@ -5022,6 +5060,7 @@
      "ticker": "META",
      "company": "Meta Platforms, Inc.",
      "dir": "sell",
+     "top": false,
      "actors": 6,
      "groups": {
       "fund": 2,
@@ -5111,6 +5150,7 @@
      "ticker": "V",
      "company": "VISA INC.",
      "dir": "sell",
+     "top": false,
      "actors": 6,
      "groups": {
       "fund": 1,
@@ -5200,6 +5240,7 @@
      "ticker": "SHW",
      "company": "SHERWIN WILLIAMS CO",
      "dir": "sell",
+     "top": false,
      "actors": 6,
      "groups": {
       "fund": 1,
@@ -5289,6 +5330,7 @@
      "ticker": "AMD",
      "company": "ADVANCED MICRO DEVICES INC",
      "dir": "sell",
+     "top": false,
      "actors": 6,
      "groups": {
       "fund": 4,
@@ -5378,6 +5420,7 @@
      "ticker": "DIS",
      "company": "Walt Disney Co",
      "dir": "sell",
+     "top": false,
      "actors": 6,
      "groups": {
       "fund": 2,
@@ -5467,6 +5510,7 @@
      "ticker": "AAPL",
      "company": "Apple Inc.",
      "dir": "sell",
+     "top": false,
      "actors": 6,
      "groups": {
       "fund": 1,
@@ -5556,6 +5600,7 @@
      "ticker": "HON",
      "company": "HONEYWELL INTERNATIONAL INC",
      "dir": "sell",
+     "top": false,
      "actors": 6,
      "groups": {
       "fund": 1,
@@ -5645,6 +5690,7 @@
      "ticker": "NFLX",
      "company": "NETFLIX INC",
      "dir": "sell",
+     "top": false,
      "actors": 6,
      "groups": {
       "fund": 1,
@@ -5734,6 +5780,7 @@
      "ticker": "PANW",
      "company": "Palo Alto Networks Inc",
      "dir": "sell",
+     "top": false,
      "actors": 3,
      "groups": {
       "fund": 1,
@@ -5787,6 +5834,7 @@
      "ticker": "UBER",
      "company": "Uber Technologies, Inc",
      "dir": "sell",
+     "top": false,
      "actors": 3,
      "groups": {
       "fund": 1,
@@ -5840,6 +5888,7 @@
      "ticker": "PG",
      "company": "PROCTER & GAMBLE Co",
      "dir": "sell",
+     "top": false,
      "actors": 13,
      "groups": {
       "congress": 3,
@@ -6012,6 +6061,7 @@
      "ticker": "ORLY",
      "company": "O REILLY AUTOMOTIVE INC",
      "dir": "sell",
+     "top": false,
      "actors": 11,
      "groups": {
       "congress": 1,
@@ -6160,6 +6210,7 @@
      "ticker": "CME",
      "company": "CME GROUP INC.",
      "dir": "sell",
+     "top": false,
      "actors": 10,
      "groups": {
       "fund": 1,
@@ -6296,6 +6347,7 @@
      "ticker": "GOOGL",
      "company": "Alphabet Inc.",
      "dir": "sell",
+     "top": false,
      "actors": 7,
      "groups": {
       "fund": 5,
@@ -6396,6 +6448,7 @@
      "ticker": "MDLN",
      "company": "Medline Inc.",
      "dir": "sell",
+     "top": false,
      "actors": 6,
      "groups": {
       "fund": 2,
@@ -6484,6 +6537,7 @@
      "ticker": "CBRS",
      "company": "Cerebras Systems Inc.",
      "dir": "sell",
+     "top": false,
      "actors": 6,
      "groups": {
       "fund": 2,
@@ -6572,6 +6626,7 @@
      "ticker": "UAL",
      "company": "United Airlines Holdings, Inc.",
      "dir": "sell",
+     "top": false,
      "actors": 6,
      "groups": {
       "fund": 1,
@@ -6660,6 +6715,7 @@
      "ticker": "NVDA",
      "company": "NVIDIA CORP",
      "dir": "sell",
+     "top": false,
      "actors": 6,
      "groups": {
       "fund": 1,
@@ -6748,6 +6804,7 @@
      "ticker": "CVX",
      "company": "CHEVRON CORP",
      "dir": "sell",
+     "top": false,
      "actors": 6,
      "groups": {
       "congress": 2,
@@ -6836,6 +6893,7 @@
      "ticker": "ACCV",
      "company": "Accelevation Holdings Corp.",
      "dir": "buy",
+     "top": false,
      "actors": 6,
      "groups": {
       "fund": 1,
@@ -6924,6 +6982,7 @@
      "ticker": "CL",
      "company": "COLGATE PALMOLIVE CO",
      "dir": "sell",
+     "top": false,
      "actors": 6,
      "groups": {
       "congress": 1,
@@ -7012,6 +7071,7 @@
      "ticker": "COST",
      "company": "COSTCO WHOLESALE CORP /NEW",
      "dir": "sell",
+     "top": false,
      "actors": 6,
      "groups": {
       "congress": 3,
@@ -7100,6 +7160,7 @@
      "ticker": "MSFT",
      "company": "MICROSOFT CORP",
      "dir": "buy",
+     "top": false,
      "actors": 5,
      "groups": {
       "fund": 2,
@@ -7176,6 +7237,7 @@
      "ticker": "META",
      "company": "Meta Platforms, Inc.",
      "dir": "buy",
+     "top": false,
      "actors": 5,
      "groups": {
       "fund": 3,
@@ -7252,6 +7314,7 @@
      "ticker": "AMZN",
      "company": "AMAZON COM INC",
      "dir": "sell",
+     "top": false,
      "actors": 5,
      "groups": {
       "fund": 4,
@@ -10685,7 +10748,8 @@
    "stats": {
     "same": 492,
     "cross_group": 259,
-    "conflicts": 211
+    "conflicts": 211,
+    "top_combo": 6
    },
    "same": [
     {
@@ -10693,6 +10757,7 @@
      "ticker": "MSFT",
      "company": "MICROSOFT CORP",
      "dir": "sell",
+     "top": false,
      "actors": 15,
      "groups": {
       "fund": 2,
@@ -10890,6 +10955,7 @@
      "ticker": "HD",
      "company": "HOME DEPOT, INC.",
      "dir": "sell",
+     "top": false,
      "actors": 12,
      "groups": {
       "fund": 1,
@@ -11051,6 +11117,7 @@
      "ticker": "AAPL",
      "company": "Apple Inc.",
      "dir": "sell",
+     "top": false,
      "actors": 12,
      "groups": {
       "fund": 1,
@@ -11212,6 +11279,7 @@
      "ticker": "CME",
      "company": "CME GROUP INC.",
      "dir": "sell",
+     "top": false,
      "actors": 11,
      "groups": {
       "fund": 1,
@@ -11361,6 +11429,7 @@
      "ticker": "TSM",
      "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
      "dir": "buy",
+     "top": true,
      "actors": 10,
      "groups": {
       "fund": 1,
@@ -11498,6 +11567,7 @@
      "ticker": "META",
      "company": "Meta Platforms, Inc.",
      "dir": "sell",
+     "top": false,
      "actors": 8,
      "groups": {
       "fund": 2,
@@ -11611,6 +11681,7 @@
      "ticker": "AMD",
      "company": "ADVANCED MICRO DEVICES INC",
      "dir": "sell",
+     "top": false,
      "actors": 8,
      "groups": {
       "fund": 4,
@@ -11724,6 +11795,7 @@
      "ticker": "DIS",
      "company": "Walt Disney Co",
      "dir": "sell",
+     "top": false,
      "actors": 8,
      "groups": {
       "fund": 2,
@@ -11837,6 +11909,7 @@
      "ticker": "TXN",
      "company": "TEXAS INSTRUMENTS INC",
      "dir": "sell",
+     "top": false,
      "actors": 8,
      "groups": {
       "fund": 1,
@@ -11950,6 +12023,7 @@
      "ticker": "V",
      "company": "VISA INC.",
      "dir": "sell",
+     "top": false,
      "actors": 7,
      "groups": {
       "fund": 1,
@@ -12051,6 +12125,7 @@
      "ticker": "DHR",
      "company": "DANAHER CORP /DE/",
      "dir": "sell",
+     "top": false,
      "actors": 7,
      "groups": {
       "fund": 2,
@@ -12152,6 +12227,7 @@
      "ticker": "NFLX",
      "company": "NETFLIX INC",
      "dir": "sell",
+     "top": false,
      "actors": 7,
      "groups": {
       "fund": 1,
@@ -12253,6 +12329,7 @@
      "ticker": "SHW",
      "company": "SHERWIN WILLIAMS CO",
      "dir": "sell",
+     "top": false,
      "actors": 6,
      "groups": {
       "fund": 1,
@@ -12342,6 +12419,7 @@
      "ticker": "HON",
      "company": "HONEYWELL INTERNATIONAL INC",
      "dir": "sell",
+     "top": false,
      "actors": 6,
      "groups": {
       "fund": 1,
@@ -12431,6 +12509,7 @@
      "ticker": "PANW",
      "company": "Palo Alto Networks Inc",
      "dir": "sell",
+     "top": false,
      "actors": 5,
      "groups": {
       "fund": 1,
@@ -12508,6 +12587,7 @@
      "ticker": "WAB",
      "company": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
      "dir": "sell",
+     "top": false,
      "actors": 5,
      "groups": {
       "fund": 1,
@@ -12585,6 +12665,7 @@
      "ticker": "INTC",
      "company": "INTEL CORP",
      "dir": "buy",
+     "top": true,
      "actors": 4,
      "groups": {
       "fund": 2,
@@ -12650,6 +12731,7 @@
      "ticker": "TMO",
      "company": "THERMO FISHER SCIENTIFIC INC.",
      "dir": "sell",
+     "top": false,
      "actors": 4,
      "groups": {
       "fund": 2,
@@ -12715,6 +12797,7 @@
      "ticker": "UBER",
      "company": "Uber Technologies, Inc",
      "dir": "sell",
+     "top": false,
      "actors": 4,
      "groups": {
       "fund": 1,
@@ -12780,6 +12863,7 @@
      "ticker": "ICE",
      "company": "Intercontinental Exchange, Inc.",
      "dir": "sell",
+     "top": false,
      "actors": 3,
      "groups": {
       "fund": 1,
@@ -12833,6 +12917,7 @@
      "ticker": "PG",
      "company": "PROCTER & GAMBLE Co",
      "dir": "sell",
+     "top": false,
      "actors": 16,
      "groups": {
       "congress": 6,
@@ -13041,6 +13126,7 @@
      "ticker": "GOOGL",
      "company": "Alphabet Inc.",
      "dir": "sell",
+     "top": false,
      "actors": 11,
      "groups": {
       "fund": 5,
@@ -13189,6 +13275,7 @@
      "ticker": "NVDA",
      "company": "NVIDIA CORP",
      "dir": "sell",
+     "top": false,
      "actors": 11,
      "groups": {
       "fund": 1,
@@ -13337,6 +13424,7 @@
      "ticker": "ORLY",
      "company": "O REILLY AUTOMOTIVE INC",
      "dir": "sell",
+     "top": false,
      "actors": 11,
      "groups": {
       "congress": 1,
@@ -13485,6 +13573,7 @@
      "ticker": "AMZN",
      "company": "AMAZON COM INC",
      "dir": "sell",
+     "top": false,
      "actors": 10,
      "groups": {
       "fund": 4,
@@ -13621,6 +13710,7 @@
      "ticker": "TRV",
      "company": "TRAVELERS COMPANIES, INC.",
      "dir": "sell",
+     "top": false,
      "actors": 9,
      "groups": {
       "congress": 1,
@@ -13745,6 +13835,7 @@
      "ticker": "MSFT",
      "company": "MICROSOFT CORP",
      "dir": "buy",
+     "top": false,
      "actors": 8,
      "groups": {
       "fund": 2,
@@ -13857,6 +13948,7 @@
      "ticker": "SPCX",
      "company": "SPACE EXPLORATION TECHNOLOGIES CORP",
      "dir": "buy",
+     "top": false,
      "actors": 8,
      "groups": {
       "fund": 3,
@@ -13969,6 +14061,7 @@
      "ticker": "GOOGL",
      "company": "Alphabet Inc.",
      "dir": "buy",
+     "top": false,
      "actors": 8,
      "groups": {
       "fund": 2,
@@ -14081,6 +14174,7 @@
      "ticker": "NVDA",
      "company": "NVIDIA CORP",
      "dir": "buy",
+     "top": false,
      "actors": 8,
      "groups": {
       "fund": 2,

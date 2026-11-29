@@ -260,3 +260,20 @@ def test_scoring_against_spy():
     assert r["done"] and r["ret"] > r["spy"] and abs(r["ex"] - (r["ret"] - r["spy"])) < 0.02
     st = backtest.stats([s], "3m")
     assert st["n"] == 1 and st["win_rate"] == 100.0
+
+
+def test_top_combo_definition():
+    assert overlap.is_top_exec("Chief Executive Officer") and overlap.is_top_exec("CFO & Treasurer")
+    assert overlap.is_top_exec("President and COO")
+    assert not overlap.is_top_exec("Vice President, Sales") and not overlap.is_top_exec("EVP, President of EMEA")
+    assert not overlap.is_top_exec("Director")
+    assert overlap.is_top_combo({"congress": 1, "insider": 1}, ["Chief Executive Officer"])
+    assert not overlap.is_top_combo({"insider": 3}, ["CEO", "CFO", "Director"])          # no Congress
+    assert not overlap.is_top_combo({"congress": 2, "insider": 1}, ["Director"])          # no top exec
+
+
+def test_backtest_flags_top_combo():
+    acts = [_buy("congress", "Rep A", "XYZ", "2025-03-01", "2025-03-20"),
+            {**_buy("insider", "CEO B", "XYZ", "2025-03-05", "2025-03-07"), "sub": "Chief Executive Officer"}]
+    sigs = backtest.detect_signals(acts, {}, dt.date(2025, 1, 1), dt.date(2025, 12, 31))
+    assert len(sigs) == 1 and sigs[0]["top"] is True

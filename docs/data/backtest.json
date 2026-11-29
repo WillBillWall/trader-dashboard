@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T17:18:48+00:00",
+ "generated_at": "2026-11-29T20:15:23+00:00",
  "asof": "2026-11-29",
  "full_run": "2026-11-29",
  "period": {
@@ -11,6 +11,7 @@
   "cooldown_days": 90,
   "min_actors": 3,
   "min_groups": 2,
+  "top_combo": "Congress + the company's CEO, CFO or President buying",
   "entry": "close of the next trading day after the signal",
   "benchmark": "SPY (S&P 500 ETF), dividends included"
  },
@@ -62,6 +63,15 @@
     "avg_return": 1.47,
     "avg_spy": 0.63,
     "positive_rate": 51.5
+   },
+   "top": {
+    "n": 76,
+    "win_rate": 46.1,
+    "avg_excess": 1.71,
+    "median_excess": -0.96,
+    "avg_return": 2.95,
+    "avg_spy": 1.23,
+    "positive_rate": 51.3
    },
    "cross": {
     "n": 744,
@@ -164,6 +174,15 @@
     "avg_spy": 4.28,
     "positive_rate": 52.6
    },
+   "top": {
+    "n": 73,
+    "win_rate": 49.3,
+    "avg_excess": 4.18,
+    "median_excess": -0.42,
+    "avg_return": 9.39,
+    "avg_spy": 5.21,
+    "positive_rate": 58.9
+   },
    "cross": {
     "n": 719,
     "win_rate": 44.5,
@@ -265,6 +284,15 @@
     "avg_spy": 10.09,
     "positive_rate": 58.2
    },
+   "top": {
+    "n": 65,
+    "win_rate": 49.2,
+    "avg_excess": 5.21,
+    "median_excess": -0.12,
+    "avg_return": 15.6,
+    "avg_spy": 10.4,
+    "positive_rate": 64.6
+   },
    "cross": {
     "n": 649,
     "win_rate": 42.7,
@@ -365,6 +393,15 @@
     "avg_return": 21.93,
     "avg_spy": 19.68,
     "positive_rate": 59.2
+   },
+   "top": {
+    "n": 43,
+    "win_rate": 51.2,
+    "avg_excess": 27.5,
+    "median_excess": 0.27,
+    "avg_return": 47.82,
+    "avg_spy": 20.33,
+    "positive_rate": 74.4
    },
    "cross": {
     "n": 453,
@@ -769,7 +806,111 @@
     12242,
     12344
    ],
-   "invested_pct": 100.0
+   "invested_pct": 100.0,
+   "top": [
+    10000,
+    10017,
+    10052,
+    9885,
+    9742,
+    9799,
+    9834,
+    10106,
+    9861,
+    10242,
+    10959,
+    11147,
+    10160,
+    10621,
+    10460,
+    10766,
+    9453,
+    8415,
+    9089,
+    9216,
+    9626,
+    9861,
+    10341,
+    10276,
+    10090,
+    10134,
+    10470,
+    10231,
+    10969,
+    11751,
+    12174,
+    12201,
+    11980,
+    11902,
+    12310,
+    13229,
+    13566,
+    13345,
+    13505,
+    14595,
+    14698,
+    14891,
+    15552,
+    15713,
+    16131,
+    15508,
+    15063,
+    16077,
+    16886,
+    17007,
+    16988,
+    16872,
+    17405,
+    17380,
+    17075,
+    17825,
+    18350,
+    18733,
+    18325,
+    19685,
+    19788,
+    18267,
+    18227,
+    18303,
+    17357,
+    16692,
+    16289,
+    15918,
+    15809,
+    15563,
+    15713,
+    15667,
+    15589,
+    16000,
+    16163,
+    16395,
+    15482,
+    15781,
+    15962,
+    16630,
+    16486,
+    17022,
+    16971,
+    17249,
+    17878,
+    18481,
+    19439,
+    19190,
+    19119,
+    17445,
+    17162,
+    16815,
+    17235,
+    17144,
+    16888,
+    16863,
+    16571,
+    16584,
+    16303,
+    15914,
+    16047
+   ],
+   "top_invested_pct": 84.7
   },
   "3m": {
    "dates": [
@@ -1081,7 +1222,111 @@
     12242,
     12344
    ],
-   "invested_pct": 100.0
+   "invested_pct": 100.0,
+   "top": [
+    10000,
+    10017,
+    10052,
+    9885,
+    9742,
+    9799,
+    9834,
+    10106,
+    9861,
+    10242,
+    10959,
+    11147,
+    10225,
+    10207,
+    10673,
+    10847,
+    10008,
+    8863,
+    9292,
+    9258,
+    9747,
+    9966,
+    10810,
+    10846,
+    10569,
+    10680,
+    10947,
+    10667,
+    11042,
+    11575,
+    11558,
+    11322,
+    11808,
+    11245,
+    12327,
+    12962,
+    13260,
+    13033,
+    13174,
+    13864,
+    14019,
+    14086,
+    14857,
+    14573,
+    14749,
+    14795,
+    14384,
+    14467,
+    14430,
+    14783,
+    14906,
+    15176,
+    15394,
+    15526,
+    15236,
+    15684,
+    15981,
+    16212,
+    15957,
+    16693,
+    16756,
+    16514,
+    16821,
+    16344,
+    15896,
+    15391,
+    15095,
+    15230,
+    15364,
+    15700,
+    15785,
+    15836,
+    15509,
+    16056,
+    16025,
+    16203,
+    15963,
+    16238,
+    16523,
+    16991,
+    16801,
+    16926,
+    16725,
+    17175,
+    17736,
+    17883,
+    19161,
+    19289,
+    19382,
+    18586,
+    18752,
+    18220,
+    18139,
+    18229,
+    18359,
+    19136,
+    19404,
+    19357,
+    19163,
+    18678,
+    19743
+   ],
+   "top_invested_pct": 92.6
   },
   "6m": {
    "dates": [
@@ -1393,7 +1638,111 @@
     12242,
     12344
    ],
-   "invested_pct": 100.0
+   "invested_pct": 100.0,
+   "top": [
+    10000,
+    10017,
+    10052,
+    9885,
+    9742,
+    9799,
+    9834,
+    10106,
+    9861,
+    10242,
+    10959,
+    11147,
+    10225,
+    10207,
+    10673,
+    10847,
+    10008,
+    8863,
+    9292,
+    9258,
+    9747,
+    9924,
+    10831,
+    10824,
+    10449,
+    10666,
+    10893,
+    10689,
+    11208,
+    11705,
+    11763,
+    11630,
+    11875,
+    11239,
+    11751,
+    12051,
+    12340,
+    12142,
+    12237,
+    12498,
+    12654,
+    12610,
+    13124,
+    12827,
+    13073,
+    13181,
+    12964,
+    13057,
+    12988,
+    13257,
+    13472,
+    13673,
+    13885,
+    13935,
+    13850,
+    14552,
+    14827,
+    14887,
+    14500,
+    14871,
+    14919,
+    14995,
+    15213,
+    14788,
+    14610,
+    14419,
+    13942,
+    14153,
+    14514,
+    14655,
+    14653,
+    14833,
+    14835,
+    14955,
+    15107,
+    15217,
+    15109,
+    15155,
+    15363,
+    15927,
+    15695,
+    15773,
+    15648,
+    15967,
+    16361,
+    16611,
+    16842,
+    17020,
+    16962,
+    16366,
+    16341,
+    15943,
+    15938,
+    15854,
+    15796,
+    16251,
+    16408,
+    16470,
+    16068,
+    15433,
+    16014
+   ],
+   "top_invested_pct": 92.6
   },
   "12m": {
    "dates": [
@@ -1705,7 +2054,111 @@
     12242,
     12344
    ],
-   "invested_pct": 100.0
+   "invested_pct": 100.0,
+   "top": [
+    10000,
+    10017,
+    10052,
+    9885,
+    9742,
+    9799,
+    9834,
+    10106,
+    9861,
+    10242,
+    10959,
+    11147,
+    10225,
+    10207,
+    10673,
+    10847,
+    10008,
+    8863,
+    9292,
+    9258,
+    9747,
+    9924,
+    10831,
+    10824,
+    10449,
+    10666,
+    10893,
+    10689,
+    11208,
+    11705,
+    11763,
+    11630,
+    11875,
+    11235,
+    11770,
+    12086,
+    12373,
+    12196,
+    12318,
+    12548,
+    12805,
+    12749,
+    13309,
+    12995,
+    13286,
+    13453,
+    13178,
+    13334,
+    12962,
+    13220,
+    13542,
+    13831,
+    13949,
+    14096,
+    13947,
+    14626,
+    15053,
+    15061,
+    14852,
+    15344,
+    15494,
+    15467,
+    15646,
+    15110,
+    14857,
+    14842,
+    14324,
+    14793,
+    15225,
+    15629,
+    15670,
+    15857,
+    15858,
+    15792,
+    16133,
+    16325,
+    16260,
+    16466,
+    16698,
+    17346,
+    17225,
+    17118,
+    16922,
+    17021,
+    17436,
+    17722,
+    17622,
+    17555,
+    17494,
+    17203,
+    17045,
+    16596,
+    16569,
+    16630,
+    16790,
+    17349,
+    17197,
+    17291,
+    17139,
+    16537,
+    17307
+   ],
+   "top_invested_pct": 92.6
   }
  },
  "signals": [
@@ -1721,6 +2174,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Eduardo Alberto Ottino (Insider)",
     "Stanley Druckenmiller (Hedge fund)"
@@ -1770,6 +2224,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Brian J Rosin (Insider)",
     "Danny Sheng Wu Yeung (Insider)",
@@ -1820,6 +2275,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Ethan Silver (Insider)",
     "Saba Capital Management, L.P. (Insider)",
@@ -1870,6 +2326,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Ezra Beyman (Insider)",
     "Judah Korman (Insider)",
@@ -1920,6 +2377,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Edward Geiser (Insider)",
     "John K Howie (Insider)",
@@ -1971,6 +2429,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "John E Noone (Insider)",
     "NORCROSS PHILIP A (Insider)",
@@ -2021,6 +2480,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "BAYOU CITY ENERGY MANAGEMENT LLC (Insider)",
     "Tom L. Ward (Insider)",
@@ -2071,6 +2531,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Andrew W Dorn Jr (Insider)",
     "Mark Zupan (Insider)",
@@ -2121,6 +2582,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Enrico Digirolomo (Insider)",
     "James Robert Anderson (Insider)",
@@ -2171,6 +2633,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "John Srivisal (Insider)",
     "Peter Johnston (Insider)",
@@ -2221,6 +2684,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Alexander Zai De Eu (Insider)",
     "Evan Charles Moore (Insider)",
@@ -2271,6 +2735,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Christopher J. Masterson (Insider)",
     "Edward M Weil Jr. (Insider)",
@@ -2325,6 +2790,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Anna C Catalano (Insider)",
     "Kevin Michael Fogarty (Insider)",
@@ -2375,6 +2841,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Gregory R Page (Insider)",
     "Klaus A Engel (Insider)",
@@ -2425,6 +2892,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Erik G Barrios (Insider)",
     "Gerhard Lombard (Insider)",
@@ -2476,6 +2944,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Anthony Michael Denier (Insider)",
     "Benjamin Worthy James (Insider)",
@@ -2526,6 +2995,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Andrew R Heyer (Insider)",
     "Avram Z Friedman (Insider)",
@@ -2576,6 +3046,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Aj Teague (Insider)",
     "Amanda M Brock (Insider)",
@@ -2627,6 +3098,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Linares Marcio Antonio Teixeira (Insider)",
     "William Rodney Pruett (Insider)",
@@ -2677,6 +3149,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Clynton R. Nauman (Insider)",
     "John B Juneau (Insider)",
@@ -2727,6 +3200,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "OLIVER ERIC L (Insider)",
     "SoftVest GP I, LLC (Insider)",
@@ -2777,6 +3251,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Joseph Todisco (Insider)",
     "Myron Kaplan (Insider)",
@@ -2828,6 +3303,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Alexander Blair Wilson (Insider)",
     "Jennifer Sy (Insider)",
@@ -2878,6 +3354,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Gary B. Gordon (Insider)",
     "Mary T Szela (Insider)",
@@ -2928,6 +3405,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Earl Lewis (Insider)",
     "John Kimball Whiting IV (Insider)",
@@ -2979,6 +3457,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": false,
    "who": [
     "Alfred F Kelly Jr (Insider)",
     "David J. Taylor (Congress)"
@@ -3028,6 +3507,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Cecil W. Jones (Insider)",
     "Jim Crotwell (Insider)",
@@ -3078,6 +3558,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Desmond Macauley (Insider)",
     "Scott Ulm (Insider)",
@@ -3128,6 +3609,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "David P Bonita (Insider)",
     "ORBIMED ADVISORS LLC (Insider)",
@@ -3178,6 +3660,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Jeffrey A Carus (Insider)",
     "Matthew I Hirsch (Insider)",
@@ -3228,6 +3711,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Anthony R Horton (Insider)",
     "Clinton William Roeder (Insider)",
@@ -3279,6 +3763,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Arun Swarup Menawat (Insider)",
     "David Benfer (Insider)",
@@ -3329,6 +3814,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Barry S Sternlicht (Insider)",
     "Jonathan Lee Pollack (Insider)",
@@ -3379,6 +3865,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Bretton A. Johnston (Insider)",
     "David Rees-Jones (Insider)",
@@ -3431,6 +3918,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Darling Craig (Insider)",
     "Kenneth Gregg (Insider)",
@@ -3481,6 +3969,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "John M. Foraker (Insider)",
     "Larry Peiros (Insider)",
@@ -3532,6 +4021,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Joel Becker (Insider)",
     "Patrick F. Williams (Insider)",
@@ -3582,6 +4072,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Michael B. Denny (Insider)",
     "Murray Hamilton Edwards (Insider)",
@@ -3633,6 +4124,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Akhil Johri (Insider)",
     "Mortimer J Buckley (Insider)",
@@ -3683,6 +4175,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Charles A Gilstrap (Insider)",
     "Claudius E. Watts IV (Insider)",
@@ -3733,6 +4226,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "James Bradley Archer (Insider)",
     "Pamela H. Patenaude (Insider)",
@@ -3783,6 +4277,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Gary S Roubin (Insider)",
     "Marvin Slosman (Insider)",
@@ -3835,6 +4330,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Donald J Tringali (Insider)",
     "John Earl Jackson (Insider)",
@@ -3885,6 +4381,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Brian M Culley (Insider)",
     "Deborah J Andrews (Insider)",
@@ -3935,6 +4432,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Andrew Parrott (Insider)",
     "Francis A Braun III (Insider)",
@@ -3987,6 +4485,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Blake Janover (Insider)",
     "Elizabeth Muller (Insider)",
@@ -4037,6 +4536,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Alan Wayne Ellingson (Insider)",
     "Gregory Westin Wendt (Insider)",
@@ -4087,6 +4587,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "John Todd Koning (Insider)",
     "Keith Valentine (Insider)",
@@ -4138,6 +4639,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Andreas Halvorsen (Hedge fund)",
     "Michael C. Bucella (Insider)"
@@ -4188,6 +4690,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Andrew Macdonald (Insider)",
     "Dara Khosrowshahi (Insider)",
@@ -4238,6 +4741,7 @@
    },
    "type": "same",
    "mix": "Hedge funds",
+   "top": false,
    "who": [
     "Dan Loeb (Hedge fund)",
     "David Tepper (Hedge fund)",
@@ -4289,6 +4793,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Joseph Jude Kennedy (Insider)",
     "Soros Fund Management (Hedge fund)"
@@ -4338,6 +4843,7 @@
    },
    "type": "same",
    "mix": "Hedge funds",
+   "top": false,
    "who": [
     "Andreas Halvorsen (Hedge fund)",
     "Philippe Laffont (Hedge fund)",
@@ -4388,6 +4894,7 @@
    },
    "type": "same",
    "mix": "Hedge funds",
+   "top": false,
    "who": [
     "Andreas Halvorsen (Hedge fund)",
     "Philippe Laffont (Hedge fund)",
@@ -4439,6 +4946,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Scott L Thompson (Insider)",
     "Stanley Druckenmiller (Hedge fund)"
@@ -4489,6 +4997,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Gilbert Ray Cisneros, Jr. (Congress)",
     "Philippe Laffont (Hedge fund)"
@@ -4539,6 +5048,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "David Tepper (Hedge fund)",
     "John O Larsen (Insider)"
@@ -4589,6 +5099,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "David Tepper (Hedge fund)",
     "Stephen H Rusckowski (Insider)"
@@ -4638,6 +5149,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Adam Comora (Insider)",
     "Nadeem Nisar (Insider)",
@@ -4689,6 +5201,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Maria Elvira Salazar (Congress)",
     "Philippe Laffont (Hedge fund)"
@@ -4739,6 +5252,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Cleo Fields (Congress)",
     "Dan Loeb (Hedge fund)",
@@ -4792,6 +5306,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Andreas Halvorsen (Hedge fund)",
     "Scott Franklin (Congress)"
@@ -4842,6 +5357,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Adrian Hill (Insider)",
     "Andreas Halvorsen (Hedge fund)"
@@ -4892,6 +5408,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "David J. Taylor (Congress)",
     "David Tepper (Hedge fund)"
@@ -4942,6 +5459,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Andreas Halvorsen (Hedge fund)",
     "Gilbert Ray Cisneros, Jr. (Congress)"
@@ -4991,6 +5509,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Craig Chih-Meng Searle (Insider)",
     "John Sheldon Serafini (Insider)",
@@ -5042,6 +5561,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "April McClain Delaney (Congress)",
     "Dan Loeb (Hedge fund)"
@@ -5091,6 +5611,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Amy E Ard (Insider)",
     "Gary John Niederpruem (Insider)",
@@ -5143,6 +5664,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Dan Loeb (Hedge fund)",
     "William P Wall (Insider)"
@@ -5192,6 +5714,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Frank Morich (Insider)",
     "Johan M. Spoor (Insider)",
@@ -5245,6 +5768,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": false,
    "who": [
     "Michael J. O'Sullivan (Insider)",
     "Richard McCormick (Congress)"
@@ -5295,6 +5819,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Andreas Halvorsen (Hedge fund)",
     "Joseph C Tsai (Insider)",
@@ -5347,6 +5872,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Gilbert Ray Cisneros, Jr. (Congress)",
     "Stanley Druckenmiller (Hedge fund)"
@@ -5397,6 +5923,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Andreas Halvorsen (Hedge fund)",
     "Jason Gechen Zhang (Insider)",
@@ -5447,6 +5974,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Alicia Crispin Copeland (Insider)",
     "Jeannine J Lane (Insider)",
@@ -5500,6 +6028,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Soros Fund Management (Hedge fund)",
     "Thomas Gerard Ondrof (Insider)"
@@ -5550,6 +6079,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Doug Black (Insider)",
     "Seth Klarman (Hedge fund)"
@@ -5600,6 +6130,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Laurel M. Lee (Congress)",
     "Soros Fund Management (Hedge fund)"
@@ -5650,6 +6181,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "John J. McGuire III (Congress)",
     "Soros Fund Management (Hedge fund)"
@@ -5700,6 +6232,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Keith A. Meister (Insider)",
     "Soros Fund Management (Hedge fund)"
@@ -5750,6 +6283,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Robert A Nerbonne (Insider)",
     "Soros Fund Management (Hedge fund)"
@@ -5800,6 +6334,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Gilbert Ray Cisneros, Jr. (Congress)",
     "Maria Elvira Salazar (Congress)",
@@ -5851,6 +6386,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Gilbert Ray Cisneros, Jr. (Congress)",
     "Soros Fund Management (Hedge fund)"
@@ -5900,6 +6436,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Alexander Newsom Darden (Insider)",
     "Gretchen Lynn Holloway (Insider)",
@@ -5950,6 +6487,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Amy Freedman (Insider)",
     "Benjamin Gagnon (Insider)",
@@ -6002,6 +6540,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Nik Mittal (Insider)",
     "Peter Boneparth (Insider)",
@@ -6053,6 +6592,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Luca Savi (Insider)",
     "Soros Fund Management (Hedge fund)"
@@ -6103,6 +6643,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Lip Bu Tan (Insider)",
     "Soros Fund Management (Hedge fund)"
@@ -6152,6 +6693,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Jon E Bortz (Insider)",
     "Mark T Lammas (Insider)",
@@ -6203,6 +6745,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Cleo Fields (Congress)",
     "David J. Taylor (Congress)",
@@ -6254,6 +6797,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Patrick P Gelsinger (Insider)",
     "Soros Fund Management (Hedge fund)"
@@ -6304,6 +6848,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Anthony Carroll (Insider)",
     "Shaker Sadasivam (Insider)",
@@ -6354,6 +6899,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Donald C. Bedell (Insider)",
     "Pamela R Butcher (Insider)",
@@ -6406,6 +6952,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Brian S Posner (Insider)",
     "Soros Fund Management (Hedge fund)"
@@ -6456,6 +7003,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Jonathan L. Jackson (Congress)",
     "Soros Fund Management (Hedge fund)"
@@ -6505,6 +7053,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Anne L Mariucci (Insider)",
     "Charles R. Patton (Insider)",
@@ -6555,6 +7104,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Philip M Kelley (Insider)",
     "Spencer Edward Mullee (Insider)",
@@ -6606,6 +7156,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "David Blair Kirk (Insider)",
     "Soros Fund Management (Hedge fund)"
@@ -6656,6 +7207,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Kim Eugene L. (Insider)",
     "Soros Fund Management (Hedge fund)"
@@ -6706,6 +7258,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Seth Klarman (Hedge fund)",
     "William R Shepard (Insider)"
@@ -6756,6 +7309,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Henry N Nassau (Insider)",
     "Soros Fund Management (Hedge fund)",
@@ -6806,6 +7360,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "BRC Group Holdings, Inc. (Insider)",
     "Joseph A Tato (Insider)",
@@ -6858,6 +7413,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Jawad Chaudhry (Insider)",
     "Soros Fund Management (Hedge fund)",
@@ -6908,6 +7464,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Gregory L Weaver (Insider)",
     "Jerome Benedict Durso (Insider)",
@@ -6958,6 +7515,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "David A. Ritchie (Insider)",
     "Jade Walle (Insider)",
@@ -7008,6 +7566,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Michael Stuart Rosenthal (Insider)",
     "Randall J Weisenburger (Insider)",
@@ -7058,6 +7617,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Carole Ben-Maimon (Insider)",
     "Frank E Thomas (Insider)",
@@ -7111,6 +7671,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Bruce Larmour Crockett (Insider)",
     "Gabriel Girardeau David Marie (Insider)",
@@ -7163,6 +7724,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Jabbok Schlacks (Insider)",
     "W Bryan Hill (Insider)",
@@ -7213,6 +7775,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Amos Genish (Insider)",
     "John Anthony MacDonald (Insider)",
@@ -7263,6 +7826,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Endeavor Blockchain, LLC (Insider)",
     "Joshua Allen Kilgore (Insider)",
@@ -7314,6 +7878,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Donald L Hawks III (Insider)",
     "Raymond F Weldon (Insider)",
@@ -7367,6 +7932,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": false,
    "who": [
     "Gilbert Ray Cisneros, Jr. (Congress)",
     "Mark S Peek (Insider)"
@@ -7416,6 +7982,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Enrique Rodriguez (Insider)",
     "MALONE JOHN C (Insider)",
@@ -7436,6 +8003,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Christopher Lawrence Bennett (Insider)",
     "Rehan Jaffer (Insider)",
@@ -7487,6 +8055,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": false,
    "who": [
     "Gilbert Ray Cisneros, Jr. (Congress)",
     "Kourtney Gibson (Insider)"
@@ -7536,6 +8105,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Damien McDonald (Insider)",
     "Oliver Engert (Insider)",
@@ -7586,6 +8156,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "David Richard Johnson (Insider)",
     "Ira Harris Green Jr (Insider)",
@@ -7637,6 +8208,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": false,
    "who": [
     "Gilbert Ray Cisneros, Jr. (Congress)",
     "Joel S Marcus (Insider)"
@@ -7686,6 +8258,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Darren Sherman (Insider)",
     "David P Hochman (Insider)",
@@ -7737,6 +8310,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Erik A Falk (Insider)",
     "Leonard Potter (Insider)",
@@ -7787,6 +8361,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Patrick S Watson (Insider)",
     "Richard J Harshman (Insider)",
@@ -7837,6 +8412,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Alexander Chmelev (Insider)",
     "Jonathan B. Fairbanks (Insider)",
@@ -7887,6 +8463,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Energy Evolution Master Fund, Ltd. (Insider)",
     "Mason H. Matschke (Insider)",
@@ -7937,6 +8514,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Andrew C Clarke (Insider)",
     "Michael Scott Powell (Insider)",
@@ -7987,6 +8565,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Carita Walker (Insider)",
     "Harrison James Little (Insider)",
@@ -8037,6 +8616,7 @@
    },
    "type": "same",
    "mix": "Congress",
+   "top": false,
    "who": [
     "David J. Taylor (Congress)",
     "Lloyd Doggett (Congress)",
@@ -8087,6 +8667,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Ken Babcock (Insider)",
     "Ron Gusek (Insider)",
@@ -8137,6 +8718,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Douglas R Deason (Insider)",
     "Michael Novogratz (Insider)",
@@ -8187,6 +8769,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Carl L Gordon (Insider)",
     "ORBIMED ADVISORS LLC (Insider)",
@@ -8237,6 +8820,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Landon Parsons (Insider)",
     "Michael Fierman (Insider)",
@@ -8287,6 +8871,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Balaji Kumar (Insider)",
     "Glenn P Marino (Insider)",
@@ -8340,6 +8925,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "ARCH Venture Fund X, L.P. (Insider)",
     "ORBIMED ADVISORS LLC (Insider)",
@@ -8390,6 +8976,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "C Coleman Edmunds (Insider)",
     "Michael Mark Manley (Insider)",
@@ -8440,6 +9027,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Michael Bradley Smith (Insider)",
     "Michael Gillmore (Insider)",
@@ -8490,6 +9078,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Gal Nir Klein (Insider)",
     "Nir Klein (Insider)",
@@ -8540,6 +9129,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "James M. Kapenstein (Insider)",
     "Jeffrey Hirsch (Insider)",
@@ -8590,6 +9180,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Jack M. Farris (Insider)",
     "Nicos Katsoulis (Insider)",
@@ -8641,6 +9232,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": false,
    "who": [
     "James C Fish Jr (Insider)",
     "Lisa C. McClain (Congress)"
@@ -8690,6 +9282,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Helmut Wolfgang Jeggle (Insider)",
     "RA CAPITAL MANAGEMENT, L.P. (Insider)",
@@ -8740,6 +9333,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Adriana Lizzeth Diaz (Insider)",
     "Alejandro Horacio Tizzoni (Insider)",
@@ -8790,6 +9384,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Eric S Rosengren (Insider)",
     "Karyn Polito (Insider)",
@@ -8841,6 +9436,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Carrie L Boer (Insider)",
     "Charles A Williams TR Charles A Williams Trust (Insider)",
@@ -8892,6 +9488,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "C Allen Bradley Jr (Insider)",
     "Thomas G Apel (Insider)",
@@ -8942,6 +9539,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "CHS US Investments LLC (Insider)",
     "Nexus Capital Management LP (Insider)",
@@ -8992,6 +9590,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Blake Nelson (Insider)",
     "Jerry V Swank (Insider)",
@@ -9042,6 +9641,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Matthew Eugene Worley (Insider)",
     "Paul Jay Williams (Insider)",
@@ -9092,6 +9692,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "John Maraganore (Insider)",
     "Paul M Silva (Insider)",
@@ -9144,6 +9745,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Christoph Samuel Ziegler (Insider)",
     "Oliver Rolf Baumann (Insider)",
@@ -9194,6 +9796,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Michael Andrew Sartori (Insider)",
     "Smriti Laxman Popenoe (Insider)",
@@ -9244,6 +9847,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Donald Scott Rogerson (Insider)",
     "Leon Borck (Insider)",
@@ -9295,6 +9899,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": false,
    "who": [
     "Robert C Pohlad (Insider)",
     "Scott Franklin (Congress)"
@@ -9344,6 +9949,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Andrew M Seger (Insider)",
     "Christina M Ryan (Insider)",
@@ -9394,6 +10000,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Charles G Pardee (Insider)",
     "Frederick W Buckman (Insider)",
@@ -9444,6 +10051,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Andrew Dakos (Insider)",
     "Moritz A Sell (Insider)",
@@ -9495,6 +10103,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "AJB Capital, LLC (Insider)",
     "AJB Investment Fund II, LP (Insider)",
@@ -9546,6 +10155,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": false,
    "who": [
     "Dirk J Debbink (Insider)",
     "Gilbert Ray Cisneros, Jr. (Congress)"
@@ -9595,6 +10205,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "David R Epstein (Insider)",
     "Pierre Thadee Victor Kemula (Insider)",
@@ -9645,6 +10256,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Brittany Kaiser (Insider)",
     "Fiorenzo Villani (Insider)",
@@ -9695,6 +10307,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Brent C Jewell (Insider)",
     "Ginger M Jones (Insider)",
@@ -9747,6 +10360,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Daniel J Moorhead (Insider)",
     "Lin Yi-Chien (Insider)",
@@ -9797,6 +10411,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Damian Miguel Mindlin (Insider)",
     "Gustavo Mariani (Insider)",
@@ -9847,6 +10462,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Bruce McAnally (Insider)",
     "Edgar R. Smith III (Insider)",
@@ -9897,6 +10513,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Cesar Nivaldo Gon (Insider)",
     "Fernando Matt Borges Martins (Insider)",
@@ -9947,6 +10564,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Daniel C. Smith (Insider)",
     "Gary M Rodkin (Insider)",
@@ -10003,6 +10621,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Brian J Roney (Insider)",
     "Harold J Meloche (Insider)",
@@ -10055,6 +10674,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "English Christopher T. (Insider)",
     "SOLENDER DANIEL S (Insider)",
@@ -10105,6 +10725,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "667, L.P. (Insider)",
     "Baker Bros. Advisors (GP) LLC (Insider)",
@@ -10155,6 +10776,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Charles T Lauber (Insider)",
     "Daniel L Florness (Insider)",
@@ -10207,6 +10829,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Jordan B. Ruddy (Insider)",
     "Ramin Kamfar (Insider)",
@@ -10257,6 +10880,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Carl L Gordon (Insider)",
     "Erez Chimovits (Insider)",
@@ -10309,6 +10933,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "GOLDENTREE ASSET MANAGEMENT LP (Insider)",
     "GoldenTree Asset Management LLC (Insider)",
@@ -10359,6 +10984,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Alan Rappaport (Insider)",
     "STRACKE THIBAULT CHRISTIAN (Insider)",
@@ -10409,6 +11035,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Angoitia Alfonso De (Insider)",
     "Charles H R Bracken (Insider)",
@@ -10459,6 +11086,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Amit Kumar (Insider)",
     "Arnold M Baskies (Insider)",
@@ -10510,6 +11138,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Jack A. Markell (Insider)",
     "Soros Fund Management (Hedge fund)"
@@ -10560,6 +11189,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "BUFFETT WARREN E (Insider)",
     "Warren Buffett / Greg Abel (Hedge fund)"
@@ -10609,6 +11239,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Carmen M Sabater (Insider)",
     "Daniel S Peyovich (Insider)",
@@ -10659,6 +11290,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Donal L Mulligan (Insider)",
     "Patrick E Allen (Insider)",
@@ -10709,6 +11341,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Bradley J. Wright (Insider)",
     "Rohit Lal (Insider)",
@@ -10759,6 +11392,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Craig Erlich (Insider)",
     "Joey Agree (Insider)",
@@ -10809,6 +11443,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Carmela Thomson (Insider)",
     "Edward J. Goldthorpe (Insider)",
@@ -10859,6 +11494,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Bradley M. Nelson (Insider)",
     "Peter G Leemputte (Insider)",
@@ -10909,6 +11545,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "John Douglas Collier (Insider)",
     "Mary Elizabeth Hunsberger (Insider)",
@@ -10960,6 +11597,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "David J. Taylor (Congress)",
     "David Tepper (Hedge fund)",
@@ -11010,6 +11648,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Eric H. L. So (Insider)",
     "Michael Halstead (Insider)",
@@ -11030,6 +11669,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "De Oliveira Bruno Morand (Insider)",
     "Jeffrey Currie (Insider)",
@@ -11080,6 +11720,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Alexandre Panico (Insider)",
     "Carlos Henrique Villela Pedras (Insider)",
@@ -11133,6 +11774,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "David Stinnett (Insider)",
     "Mary D Petryszyn (Insider)",
@@ -11183,6 +11825,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Eugene S Stark (Insider)",
     "Jeffrey W Priest (Insider)",
@@ -11233,6 +11876,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Andrej Jonovic (Insider)",
     "Avenue Capital Management II, L.P. (Insider)",
@@ -11285,6 +11929,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Bessie Ross Wills (Insider)",
     "Jon Louis Girod (Insider)",
@@ -11335,6 +11980,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Chan Galbato (Insider)",
     "James A Mitarotonda (Insider)",
@@ -11386,6 +12032,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Andres Campos Chevallier (Insider)",
     "Luis Campos (Insider)",
@@ -11436,6 +12083,7 @@
    },
    "type": "same",
    "mix": "Congress",
+   "top": false,
    "who": [
     "Dan Newhouse (Congress)",
     "Gilbert Ray Cisneros, Jr. (Congress)",
@@ -11486,6 +12134,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Koert Erhardt (Insider)",
     "Nikolaos Karellis (Insider)",
@@ -11536,6 +12185,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Eric Scott Langan (Insider)",
     "Johnson Martin Elaine (Insider)",
@@ -11586,6 +12236,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Patricia A Bradford (Insider)",
     "Robert J Bitterman (Insider)",
@@ -11636,6 +12287,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "David Richard Gaboury (Insider)",
     "Laurel J Krzeminski (Insider)",
@@ -11687,6 +12339,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Lachlan K Murdoch (Insider)",
     "Stanley Druckenmiller (Hedge fund)"
@@ -11736,6 +12389,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Alan D. Sobel (Insider)",
     "Phillip P. Chan (Insider)",
@@ -11786,6 +12440,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Damon DeSantis (Insider)",
     "Hal Kravitz (Insider)",
@@ -11836,6 +12491,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Joseph Patrick Daly (Insider)",
     "Michael Anthony Loh (Insider)",
@@ -11886,6 +12542,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "ADAR1 Capital Management, LLC (Insider)",
     "Christopher Thomas Giordano (Insider)",
@@ -11938,6 +12595,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Anna T Locke (Insider)",
     "Soros Fund Management (Hedge fund)"
@@ -11987,6 +12645,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Brooke Carillo (Insider)",
     "Christopher J Abate (Insider)",
@@ -12037,6 +12696,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Jason H. Karp (Insider)",
     "Jeffrey Michael Yurcisin (Insider)",
@@ -12087,6 +12747,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Lawrence Erik Kurzius (Insider)",
     "Paul A Keel (Insider)",
@@ -12137,6 +12798,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Gregory S Bennett (Insider)",
     "Russell Devendorf (Insider)",
@@ -12188,6 +12850,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": false,
    "who": [
     "CASCADE INVESTMENT, L.L.C. (Insider)",
     "GATES WILLIAM H III (Insider)",
@@ -12238,6 +12901,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "H Sanford Riley (Insider)",
     "Marc Sheinbaum (Insider)",
@@ -12290,6 +12954,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Aaron Green (Insider)",
     "Jeffrey Yu (Insider)",
@@ -12340,6 +13005,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Arsenault Denis J. (Insider)",
     "James Cacioppo (Insider)",
@@ -12390,6 +13056,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "John Mccartney (Insider)",
     "Matthew Reade Miller (Insider)",
@@ -12440,6 +13107,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Christian Mulvihill (Insider)",
     "Dale Irwin (Insider)",
@@ -12461,6 +13129,7 @@
    },
    "type": "same",
    "mix": "Congress",
+   "top": false,
    "who": [
     "Jared Moskowitz (Congress)",
     "John J. McGuire III (Congress)",
@@ -12512,6 +13181,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Soros Fund Management (Hedge fund)",
     "Thomas H. Kean, Jr. (Congress)"
@@ -12562,6 +13232,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": false,
    "who": [
     "Paula Rosput Reynolds (Insider)",
     "Thomas H. Kean, Jr. (Congress)"
@@ -12611,6 +13282,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "John B Williamson Iii (Insider)",
     "Paul W Nester (Insider)",
@@ -12661,6 +13333,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Ault & Company, Inc. (Insider)",
     "Henry Carl Nisser (Insider)",
@@ -12714,6 +13387,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "John Boozman (Congress)",
     "Soros Fund Management (Hedge fund)"
@@ -12764,6 +13438,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Andreas Halvorsen (Hedge fund)",
     "Gilbert Ray Cisneros, Jr. (Congress)",
@@ -12814,6 +13489,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Alain Attal (Insider)",
     "James Grube (Insider)",
@@ -12866,6 +13542,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": false,
    "who": [
     "Gerald Johnson (Insider)",
     "Gilbert Ray Cisneros, Jr. (Congress)"
@@ -12916,6 +13593,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": true,
    "who": [
     "Andrew C Florance (Insider)",
     "Gilbert Ray Cisneros, Jr. (Congress)"
@@ -12965,6 +13643,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Brenda M Hall (Insider)",
     "John A Vaccaro (Insider)",
@@ -13015,6 +13694,7 @@
    },
    "type": "same",
    "mix": "Congress",
+   "top": false,
    "who": [
     "Dan Newhouse (Congress)",
     "Gilbert Ray Cisneros, Jr. (Congress)",
@@ -13066,6 +13746,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Dan Loeb (Hedge fund)",
     "Gilbert Ray Cisneros, Jr. (Congress)"
@@ -13117,6 +13798,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress + Insiders",
+   "top": true,
    "who": [
     "Bor-Zen Tien (Insider)",
     "Che-Chia Wei (Insider)",
@@ -13173,6 +13855,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "John Alan Young (Insider)",
     "Sandeep Mathrani (Insider)",
@@ -13223,6 +13906,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Henrik Kuhl (Insider)",
     "Neil Glat (Insider)",
@@ -13273,6 +13957,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Carl M Porto (Insider)",
     "Eric J Dale (Insider)",
@@ -13325,6 +14010,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Fernando Musa (Insider)",
     "Stanley Druckenmiller (Hedge fund)"
@@ -13374,6 +14060,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Douglas Forsyth (Insider)",
     "Jon Faiz Kayyem (Insider)",
@@ -13425,6 +14112,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": false,
    "who": [
     "Gilbert Ray Cisneros, Jr. (Congress)",
     "Peter Francis Minan (Insider)"
@@ -13475,6 +14163,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": false,
    "who": [
     "Gilbert Ray Cisneros, Jr. (Congress)",
     "Robert A Mccabe Jr (Insider)"
@@ -13525,6 +14214,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Andreas Halvorsen (Hedge fund)",
     "Rajat Taneja (Insider)"
@@ -13575,6 +14265,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Gilbert Ray Cisneros, Jr. (Congress)",
     "Soros Fund Management (Hedge fund)"
@@ -13625,6 +14316,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": true,
    "who": [
     "Gilbert Ray Cisneros, Jr. (Congress)",
     "J Lindsey Alley (Insider)"
@@ -13675,6 +14367,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": false,
    "who": [
     "Craig A Langel (Insider)",
     "Gilbert Ray Cisneros, Jr. (Congress)"
@@ -13724,6 +14417,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Apeiron Investment Group Ltd. (Insider)",
     "Christian Angermayer (Insider)",
@@ -13775,6 +14469,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Craig Arnold (Insider)",
     "Soros Fund Management (Hedge fund)"
@@ -13824,6 +14519,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Avishai Abrahami (Insider)",
     "Lior Shemesh (Insider)",
@@ -13877,6 +14573,7 @@
    },
    "type": "same",
    "mix": "Congress",
+   "top": false,
    "who": [
     "Cleo Fields (Congress)",
     "John J. McGuire III (Congress)",
@@ -13928,6 +14625,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Michael A. Rulli (Congress)",
     "Philippe Laffont (Hedge fund)",
@@ -13978,6 +14676,7 @@
    },
    "type": "same",
    "mix": "Congress",
+   "top": false,
    "who": [
     "Cleo Fields (Congress)",
     "Ed Case (Congress)",
@@ -14028,6 +14727,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Gary C Evans (Insider)",
     "Jon R Marinelli (Insider)",
@@ -14078,6 +14778,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Anthony James Culverwell (Insider)",
     "Denise P. Carter (Insider)",
@@ -14129,6 +14830,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Jon Stenberg (Insider)",
     "Michael Philip Harwood (Insider)",
@@ -14179,6 +14881,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "David Kline (Insider)",
     "Matthew F. McLaughlin (Insider)",
@@ -14229,6 +14932,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Barry Phelps (Insider)",
     "David Meniane (Insider)",
@@ -14279,6 +14983,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Christopher P Calvert (Insider)",
     "Glenn W Stetson (Insider)",
@@ -14332,6 +15037,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Mark J Barrenechea (Insider)",
     "Robert W. Eddy (Insider)",
@@ -14383,6 +15089,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Cory Gilbert (Insider)",
     "Dwayne L. Hyzak (Insider)",
@@ -14435,6 +15142,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Allen Barbieri (Insider)",
     "David Moatazedi (Insider)",
@@ -14488,6 +15196,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Force Andrew Hudson La III (Insider)",
     "Soros Fund Management (Hedge fund)"
@@ -14537,6 +15246,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Roger A. Atkinson (Insider)",
     "WINMILL & CO. INC (Insider)",
@@ -14588,6 +15298,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": true,
    "who": [
     "David C Habiger (Insider)",
     "Edward J Ludwig (Insider)",
@@ -14640,6 +15351,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Brian C Cox (Insider)",
     "George P Sakellaris (Insider)",
@@ -14691,6 +15403,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Matthew Wilks (Insider)",
     "THRC Management, LLC (Insider)",
@@ -14741,6 +15454,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Claudia Janez (Insider)",
     "David Michael Satterfield (Insider)",
@@ -14791,6 +15505,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "James A Briggs (Insider)",
     "James Peter Flynn (Insider)",
@@ -14842,6 +15557,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Dan Loeb (Hedge fund)",
     "Rex D Geveden (Insider)"
@@ -14891,6 +15607,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Ashley McEvoy (Insider)",
     "Elizabeth H Weatherman (Insider)",
@@ -14941,6 +15658,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Benad Goldwasser (Insider)",
     "Moshe Arkin (Insider)",
@@ -14991,6 +15709,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Ramiro Guerrero (Insider)",
     "Stan Smith (Insider)",
@@ -15041,6 +15760,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Benefit Street Partners LLC (Insider)",
     "Matthew T. Winkler (Insider)",
@@ -15091,6 +15811,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Anthony Cappell (Insider)",
     "John Mazarakis (Insider)",
@@ -15141,6 +15862,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Bruce Brown (Insider)",
     "Gregory W Haskell (Insider)",
@@ -15192,6 +15914,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Christopher F Baron (Insider)",
     "Michael J Perdue (Insider)",
@@ -15242,6 +15965,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Eugene I Davis (Insider)",
     "Felicia DellaFortuna (Insider)",
@@ -15293,6 +16017,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "James G Berbee (Insider)",
     "Soros Fund Management (Hedge fund)"
@@ -15343,6 +16068,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": true,
    "who": [
     "David J. Taylor (Congress)",
     "Michael Thomas Miller (Insider)"
@@ -15392,6 +16118,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Brian J. Cobb (Insider)",
     "Bruce Kenneth Hounsell (Insider)",
@@ -15442,6 +16169,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Michael B. Denny (Insider)",
     "Murray Hamilton Edwards (Insider)",
@@ -15493,6 +16221,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Dan Loeb (Hedge fund)",
     "Eric Stanton Weiss (Insider)"
@@ -15543,6 +16272,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Rajesh Kalathur (Insider)",
     "Soros Fund Management (Hedge fund)"
@@ -15592,6 +16322,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Evan S. Lederman (Insider)",
     "Gary L. Hill (Insider)",
@@ -15642,6 +16373,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Mazarakis John (Insider)",
     "Scott Gordon (Insider)",
@@ -15692,6 +16424,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Feng Huang (Insider)",
     "Funa Li (Insider)",
@@ -15742,6 +16475,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Jonathan Michael Nelson (Insider)",
     "Joseph F Grimaldo (Insider)",
@@ -15794,6 +16528,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "David Zawitz (Insider)",
     "Jayson Rieger (Insider)",
@@ -15845,6 +16580,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Amit Ashvin Mehta (Insider)",
     "Joshua Peter Foster (Insider)",
@@ -15895,6 +16631,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Andrew Booth (Insider)",
     "John S. Montalbano (Insider)",
@@ -15945,6 +16682,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Aleta W. Richards (Insider)",
     "David A Schawk (Insider)",
@@ -15995,6 +16733,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Fran Schulz (Insider)",
     "Lance Willsey (Insider)",
@@ -16046,6 +16785,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "David R. Horn (Insider)",
     "Joshua Levine (Insider)",
@@ -16067,6 +16807,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Avigal Soreq (Insider)",
     "Ezra Uzi Yemin (Insider)",
@@ -16119,6 +16860,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Ashley B Duffie (Insider)",
     "Chuck Kyrish (Insider)",
@@ -16169,6 +16911,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Anthony Leon Wood Jr. (Insider)",
     "Benjamin Wood (Insider)",
@@ -16222,6 +16965,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Hung-Wen Chen (Insider)",
     "Peter Kuan-How Lin (Insider)",
@@ -16272,6 +17016,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Jeffrey Harmon (Insider)",
     "Neal Harmon (Insider)",
@@ -16322,6 +17067,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Brent Ness (Insider)",
     "David K Neal (Insider)",
@@ -16373,6 +17119,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Dan Newhouse (Congress)",
     "David Tepper (Hedge fund)"
@@ -16423,6 +17170,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Gilbert Ray Cisneros, Jr. (Congress)",
     "Soros Fund Management (Hedge fund)"
@@ -16473,6 +17221,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "April McClain Delaney (Congress)",
     "Dan Loeb (Hedge fund)"
@@ -16523,6 +17272,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Dan Loeb (Hedge fund)",
     "John M Hinshaw (Insider)"
@@ -16573,6 +17323,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "April McClain Delaney (Congress)",
     "Dan Loeb (Hedge fund)"
@@ -16623,6 +17374,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Robert A Mccabe Jr (Insider)",
     "Soros Fund Management (Hedge fund)"
@@ -16673,6 +17425,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Josh Gottheimer (Congress)",
     "Stanley Druckenmiller (Hedge fund)"
@@ -16723,6 +17476,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Cleo Fields (Congress)",
     "David J. Taylor (Congress)",
@@ -16775,6 +17529,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Andreas Halvorsen (Hedge fund)",
     "Dan Newhouse (Congress)",
@@ -16826,6 +17581,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Andreas Halvorsen (Hedge fund)",
     "David Tepper (Hedge fund)",
@@ -16878,6 +17634,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Gilbert Ray Cisneros, Jr. (Congress)",
     "Soros Fund Management (Hedge fund)"
@@ -16928,6 +17685,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Gilbert Ray Cisneros, Jr. (Congress)",
     "Stanley Druckenmiller (Hedge fund)"
@@ -16978,6 +17736,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Atlantic (Lux) S.a r.l. General (Insider)",
     "GAP COINVESTMENTS IV, LLC (Insider)",
@@ -17029,6 +17788,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Benjamin Gagnon (Insider)",
     "Soros Fund Management (Hedge fund)"
@@ -17079,6 +17839,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Lip Bu Tan (Insider)",
     "Philippe Laffont (Hedge fund)",
@@ -17130,6 +17891,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Andreas Halvorsen (Hedge fund)",
     "Lee S Ainslie Iii (Insider)"
@@ -17179,6 +17941,7 @@
    },
    "type": "same",
    "mix": "Hedge funds",
+   "top": false,
    "who": [
     "Dan Loeb (Hedge fund)",
     "Philippe Laffont (Hedge fund)",
@@ -17230,6 +17993,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Peter R Huntsman (Insider)",
     "Soros Fund Management (Hedge fund)"
@@ -17280,6 +18044,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Dan Newhouse (Congress)",
     "Soros Fund Management (Hedge fund)"
@@ -17330,6 +18095,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Silvestre Vila Moret (Insider)",
     "Stanley Druckenmiller (Hedge fund)"
@@ -17380,6 +18146,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Ralph Lewis Ropp (Insider)",
     "Soros Fund Management (Hedge fund)"
@@ -17430,6 +18197,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "April McClain Delaney (Congress)",
     "Stanley Druckenmiller (Hedge fund)"
@@ -17480,6 +18248,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Andreas Halvorsen (Hedge fund)",
     "Michael E Maroone (Insider)",
@@ -17531,6 +18300,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "ENTERLINE LARRY L (Insider)",
     "Keller Stephen (Insider)",
@@ -17583,6 +18353,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "RA CAPITAL MANAGEMENT, L.P. (Insider)",
     "Soros Fund Management (Hedge fund)"
@@ -17633,6 +18404,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Roger W Crandall (Insider)",
     "Soros Fund Management (Hedge fund)"
@@ -17683,6 +18455,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Christine A Leahy (Insider)",
     "David W Nelms (Insider)",
@@ -17733,6 +18506,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Diane Poillon (Insider)",
     "Julian Forrest Barnwell Jr. (Insider)",
@@ -17784,6 +18558,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Bradley D Tilden (Insider)",
     "David Tepper (Hedge fund)"
@@ -17834,6 +18609,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "David M. Wehner (Insider)",
     "Stanley Druckenmiller (Hedge fund)"
@@ -17884,6 +18660,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Robert V Gunderson JR (Insider)",
     "Soros Fund Management (Hedge fund)"
@@ -17933,6 +18710,7 @@
    },
    "type": "same",
    "mix": "Hedge funds",
+   "top": false,
    "who": [
     "Andreas Halvorsen (Hedge fund)",
     "David Tepper (Hedge fund)",
@@ -17986,6 +18764,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Gilbert Ray Cisneros, Jr. (Congress)",
     "Philippe Laffont (Hedge fund)",
@@ -18038,6 +18817,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Andreas Halvorsen (Hedge fund)",
     "Jerome Benedict Durso (Insider)"
@@ -18088,6 +18868,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "Gilbert Ray Cisneros, Jr. (Congress)",
     "Philippe Laffont (Hedge fund)"
@@ -18138,6 +18919,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Congress",
+   "top": false,
    "who": [
     "David J. Taylor (Congress)",
     "Soros Fund Management (Hedge fund)"
@@ -18188,6 +18970,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Jerrold B Grossman (Insider)",
     "Stanley Druckenmiller (Hedge fund)"
@@ -18237,6 +19020,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Keith Pascal (Insider)",
     "Narinder Singh (Insider)",
@@ -18287,6 +19071,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Artie Starrs (Insider)",
     "Daniel J Nova (Insider)",
@@ -18337,6 +19122,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Devdatt Kurdikar (Insider)",
     "Jacob Elguicze (Insider)",
@@ -18388,6 +19174,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "OLIVER ERIC L (Insider)",
     "SoftVest GP I, LLC (Insider)",
@@ -18439,6 +19226,7 @@
    },
    "type": "cross",
    "mix": "Hedge funds + Insiders",
+   "top": false,
    "who": [
     "Seth Klarman (Hedge fund)",
     "William R Shepard (Insider)"
@@ -18489,6 +19277,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": false,
    "who": [
     "Jerry Moran (Congress)",
     "Maria Elvira Salazar (Congress)",
@@ -18539,6 +19328,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Baris Oran (Insider)",
     "Jaime Hill (Insider)",
@@ -18593,6 +19383,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Charles Fitzgerald (Insider)",
     "Mark Okey Decker Jr (Insider)",
@@ -18643,6 +19434,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Andrew Rechtschaffen (Insider)",
     "Harry Brandler (Insider)",
@@ -18666,6 +19458,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Albert Bourla (Insider)",
     "Mortimer J Buckley (Insider)",
@@ -18716,6 +19509,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Gary S. Stetz (Insider)",
     "Gary S. Stetz II (Insider)",
@@ -18768,6 +19562,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Kevin P Clark (Insider)",
     "Paul M Meister (Insider)",
@@ -18818,6 +19613,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Ira C. Kaplan (Insider)",
     "Natalia Noblet (Insider)",
@@ -18868,6 +19664,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Curtland E Fields (Insider)",
     "Leopold W Montanaro (Insider)",
@@ -18918,6 +19715,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Bradley T Camden (Insider)",
     "Carl Thomas Evans Jr. (Insider)",
@@ -18969,6 +19767,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Dov Elefant (Insider)",
     "Jeffrey Gerald Mifek (Insider)",
@@ -19021,6 +19820,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Alister Cowan (Insider)",
     "Joseph T. Martinko (Insider)",
@@ -19073,6 +19873,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Blaine Scott White (Insider)",
     "Blaine Scott White II (Insider)",
@@ -19123,6 +19924,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Dharmesh Shah (Insider)",
     "Gerald Dischler (Insider)",
@@ -19173,6 +19975,7 @@
    },
    "type": "same",
    "mix": "Congress",
+   "top": false,
    "who": [
     "Cleo Fields (Congress)",
     "David J. Taylor (Congress)",
@@ -19225,6 +20028,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Jeffrey N Simmons (Insider)",
     "Paul Herendeen (Insider)",
@@ -19276,6 +20080,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Cormorant Private Healthcare Fund VI, LP (Insider)",
     "Jason A Keyes (Insider)",
@@ -19327,6 +20132,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Carl A Merton (Insider)",
     "Denise M Faltischek (Insider)",
@@ -19377,6 +20183,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Christopher D Adams (Insider)",
     "Eric M Sprink (Insider)",
@@ -19427,6 +20234,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Christopher Viehbacher (Insider)",
     "David Charles Lubner (Insider)",
@@ -19481,6 +20289,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Joseph J Tabacco Jr (Insider)",
     "Marcus Lemonis (Insider)",
@@ -19531,6 +20340,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "FHMLS XI, L.P. (Insider)",
     "Green Jeremy (Insider)",
@@ -19581,6 +20391,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Andre J Hawaux (Insider)",
     "Edna Morris (Insider)",
@@ -19631,6 +20442,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "2000 Universal Holdings LLC (Insider)",
     "Charles William Griege Jr. (Insider)",
@@ -19683,6 +20495,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Josh Mandel-Brehm (Insider)",
     "Kelly Gold (Insider)",
@@ -19734,6 +20547,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Alison Gaut Vasquez (Insider)",
     "Edward Chipman Earle (Insider)",
@@ -19785,6 +20599,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Charles E. Patterson Ii (Insider)",
     "Glen W Fuller (Insider)",
@@ -19835,6 +20650,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Andrew G Skehan (Insider)",
     "Betsy Mercado (Insider)",
@@ -19889,6 +20705,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": false,
    "who": [
     "Ronna R. McDaniel (Insider)",
     "Virginia Foxx (Congress)"
@@ -19938,6 +20755,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "George J Sliman III (Insider)",
     "Ronald G Barnes (Insider)",
@@ -19993,6 +20811,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": false,
    "who": [
     "Gregory R Allen (Insider)",
     "Robert E. Latta (Congress)"
@@ -20042,6 +20861,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Sharon Mccollam (Insider)",
     "Susan Morris (Insider)",
@@ -20092,6 +20912,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Dan S Suesskind (Insider)",
     "Erez Meltzer (Insider)",
@@ -20142,6 +20963,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Avoro Ventures LLC (Insider)",
     "David Parrot (Insider)",
@@ -20192,6 +21014,7 @@
    },
    "type": "same",
    "mix": "Congress",
+   "top": false,
    "who": [
     "David J. Taylor (Congress)",
     "Jared Moskowitz (Congress)",
@@ -20242,6 +21065,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Donna Lucas (Insider)",
     "Judson Teichert Riggs (Insider)",
@@ -20295,6 +21119,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Matthew James Smith (Insider)",
     "Michael Vitale (Insider)",
@@ -20346,6 +21171,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Jason David Sawyer (Insider)",
     "Jeff LeBlanc (Insider)",
@@ -20396,6 +21222,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Conn Q. Davis (Insider)",
     "Herbert Hughes (Insider)",
@@ -20446,6 +21273,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Allyson Katz Schlesinger (Insider)",
     "Dennis E. Gibney (Insider)",
@@ -20503,6 +21331,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Catherine R Clay (Insider)",
     "Martina Cheung (Insider)",
@@ -20553,6 +21382,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "David G Whalen (Insider)",
     "De La Mesa Manuel J Perez (Insider)",
@@ -20605,6 +21435,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": true,
    "who": [
     "Gilbert Ray Cisneros, Jr. (Congress)",
     "John P Brase (Insider)"
@@ -20654,6 +21485,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Andrew M Seger (Insider)",
     "Christina M Ryan (Insider)",
@@ -20706,6 +21538,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Brinza International Corp (Insider)",
     "Diez Ramirez Alfredo Jose (Insider)",
@@ -20758,6 +21591,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Schneeberger Daniel (Insider)",
     "Vivo Opportunity Cayman Fund, L.P. (Insider)",
@@ -20796,6 +21630,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Barbara Ann Sugg (Insider)",
     "Charles Ray Wesley IV (Insider)",
@@ -20846,6 +21681,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "AJB Capital, LLC (Insider)",
     "AJB Investment Fund II, LP (Insider)",
@@ -20896,6 +21732,7 @@
    },
    "type": "same",
    "mix": "Congress",
+   "top": false,
    "who": [
     "Gilbert Ray Cisneros, Jr. (Congress)",
     "John Boozman (Congress)",
@@ -20946,6 +21783,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Derek Todd Green (Insider)",
     "Patrick P Gelsinger (Insider)",
@@ -20997,6 +21835,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": true,
    "who": [
     "Daniel J Starks (Insider)",
     "Gilbert Ray Cisneros, Jr. (Congress)",
@@ -21049,6 +21888,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Andrew Dakos (Insider)",
     "Moritz A Sell (Insider)",
@@ -21099,6 +21939,7 @@
    },
    "type": "same",
    "mix": "Congress",
+   "top": false,
    "who": [
     "Daniel Meuser (Congress)",
     "Gilbert Ray Cisneros, Jr. (Congress)",
@@ -21150,6 +21991,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": false,
    "who": [
     "Frank A Damelio (Insider)",
     "Gilbert Ray Cisneros, Jr. (Congress)",
@@ -21201,6 +22043,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Enric Asuncion Escorsa (Insider)",
     "Francisco Jose Riberas Mera (Insider)",
@@ -21252,6 +22095,7 @@
    },
    "type": "same",
    "mix": "Congress",
+   "top": false,
    "who": [
     "David J. Taylor (Congress)",
     "Gary C. Peters (Congress)",
@@ -21302,6 +22146,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "AR Global Investments, LLC (Insider)",
     "Bellevue Capital Partners, LLC (Insider)",
@@ -21353,6 +22198,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": true,
    "who": [
     "Gilbert Ray Cisneros, Jr. (Congress)",
     "Phong Le (Insider)"
@@ -21403,6 +22249,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": false,
    "who": [
     "Alejandro Nicolas Aguzin (Insider)",
     "Gilbert Ray Cisneros, Jr. (Congress)",
@@ -21454,6 +22301,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": true,
    "who": [
     "Gilbert Ray Cisneros, Jr. (Congress)",
     "Gregory R. Adelson (Insider)",
@@ -21505,6 +22353,7 @@
    },
    "type": "cross",
    "mix": "Congress + Insiders",
+   "top": false,
    "who": [
     "Gilbert Ray Cisneros, Jr. (Congress)",
     "Richard F Wallman (Insider)"
@@ -21554,6 +22403,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Karl-Thomas Neumann (Insider)",
     "Winfried Vahland (Insider)",
@@ -21604,6 +22454,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Bruce McAnally (Insider)",
     "Edgar R. Smith III (Insider)",
@@ -21654,6 +22505,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Alan Sebulsky (Insider)",
     "RA Capital Nexus Fund III, L.P. (Insider)",
@@ -21704,6 +22556,7 @@
    },
    "type": "same",
    "mix": "Insiders",
+   "top": false,
    "who": [
     "Keith Barr (Insider)",
     "Marcella Shinder (Insider)",
@@ -21754,6 +22607,9 @@
     "all": {
      "n": 0
     },
+    "top": {
+     "n": 0
+    },
     "cross": {
      "n": 0
     },
@@ -21764,6 +22620,9 @@
    },
    "3m": {
     "all": {
+     "n": 0
+    },
+    "top": {
      "n": 0
     },
     "cross": {
@@ -21778,6 +22637,9 @@
     "all": {
      "n": 0
     },
+    "top": {
+     "n": 0
+    },
     "cross": {
      "n": 0
     },
@@ -21788,6 +22650,9 @@
    },
    "12m": {
     "all": {
+     "n": 0
+    },
+    "top": {
      "n": 0
     },
     "cross": {
