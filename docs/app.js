@@ -1,6 +1,6 @@
 "use strict";
 
-const SOURCES = { funds: "Hedge funds", congress: "Congress", insiders: "Insiders" };
+const SOURCES = { funds: "Hedge funds", congress: "Congress", insiders: "Insiders", overlap: "Overlap" };
 const STALE_HOURS = 50; // a daily job that missed two runs
 
 // ---------------------------------------------------------------- helpers
@@ -211,6 +211,73 @@ function renderInsiders(d) {
   clus.innerHTML = `<thead><tr><th>Company</th><th class="num">Insiders</th><th class="num">Total bought</th><th>Last buy</th><th>Who</th></tr></thead><tbody>${(d.clusters || []).map((c) => `<tr><td>${c.ticker ? `<span class="tick">${esc(c.ticker)}</span>` : ""}<span class="asset">${esc(c.issuer)}</span></td><td class="num">${c.insiders}</td><td class="num">${money(c.value)}</td><td class="nowrap">${fmtDate(c.last_date)}</td><td class="small">${c.names.map(esc).join("; ")}</td></tr>`).join("") || `<tr><td colspan="5" class="muted">No cluster buys in this window.</td></tr>`}</tbody>`;
 }
 
+// ---------------------------------------------------------------- overlap
+const GROUP_WORDS = { fund: ["hedge fund", "hedge funds"], congress: ["member of Congress", "members of Congress"], insider: ["insider", "insiders"] };
+const GROUP_SHORT = { fund: "Fund", congress: "Congress", insider: "Insider" };
+function groupChips(groups, markCross = true) {
+  const order = ["fund", "congress", "insider"];
+  const chips = order.filter((g) => groups[g]).map((g) => `<span class="chip">${groups[g]} ${GROUP_WORDS[g][groups[g] > 1 ? 1 : 0]}</span>`);
+  if (markCross && Object.keys(groups).length >= 2) chips.unshift(`<span class="chip x" title="People from different groups made the same move">Cross-group</span>`);
+  return `<span class="chips">${chips.join("")}</span>`;
+}
+const dirLabel = (d) => (d === "buy" ? `<span class="dir up">▲ Buying</span>` : `<span class="dir down">▼ Selling</span>`);
+const company = (o) => `<span class="tick">${esc(o.ticker)}</span><span class="asset" title="${esc(o.company)}">${esc(o.company)}</span>`;
+const range = (a, b) => (a === b ? fmtDate(a) : `${fmtDate(a)} – ${fmtDate(b)}`);
+function peopleTable(people, withDir) {
+  return `<div class="table-scroll"><table class="data mini people"><thead><tr><th>Group</th><th>Person</th><th>Role / seat</th>${withDir ? "<th>Move</th>" : ""}<th>Dates</th><th>What they did</th><th class="num">Est. $</th><th></th></tr></thead><tbody>${people.map((p) => `<tr>
+    <td class="p-g">${GROUP_SHORT[p.g] || esc(p.g)}</td><td class="p-who"><b>${esc(p.who)}</b></td><td class="small p-sub">${esc(p.sub)}</td>
+    ${withDir ? `<td class="p-dir">${dirLabel(p.dir)}</td>` : ""}
+    <td class="nowrap p-dates">${range(p.start, p.end)}${p.g === "fund" ? ` <span class="muted small">(quarter)</span>` : ""}</td>
+    <td class="small p-what">${esc(p.detail)}</td><td class="num p-val">${money(p.value)}</td>
+    <td class="nowrap p-link">${p.url ? `<a href="${safeUrl(p.url)}" target="_blank" rel="noopener">Source ↗</a>` : ""}</td></tr>`).join("")}</tbody></table></div>`;
+}
+function wireExpanders(table) {
+  table.querySelectorAll(".expander").forEach((btn) => btn.addEventListener("click", () => {
+    const row = document.getElementById(btn.getAttribute("aria-controls"));
+    const open = btn.getAttribute("aria-expanded") === "true";
+    btn.setAttribute("aria-expanded", String(!open));
+    row.hidden = open;
+  }));
+}
+function renderOverlap(d) {
+  const same = document.getElementById("overlap-same");
+  const conf = document.getElementById("overlap-conflicts");
+  if (!d) { same.innerHTML = `<tr><td class="muted">Overlap data is not available yet.</td></tr>`; return; }
+  const cov = d.coverage || {};
+  const qEnd = cov.fund_quarter;
+  document.getElementById("overlap-lede").textContent =
+    `Companies that several tracked people bought, or sold, around the same time, across hedge funds, Congress and company insiders. ` +
+    (qEnd ? `Hedge-fund moves are dated to their whole quarter (${quarter(qEnd)}). ` : "") +
+    (cov.insiders_from ? `Insider history starts ${fmtDate(cov.insiders_from)}.` : "");
+  document.getElementById("overlap-method").textContent =
+    `Listed when ${d.rules.min_actors}+ people made the same move, or ${d.rules.min_groups}+ people from different groups did. Cross-group overlaps rank first. Insider sales count only if $100K+ and not pre-scheduled; fund adds/trims only if ±10% or more.`;
+  let win = "90", dirF = "all";
+  const draw = () => {
+    const w = d.windows[win];
+    if (!w) return;
+    const items = w.same.filter((o) => dirF === "all" || o.dir === dirF);
+    same.innerHTML = `<thead><tr><th class="num">#</th><th>Company</th><th>Move</th><th class="num">People</th><th>Who</th><th>Dates</th><th class="num">Est. $</th><th></th></tr></thead><tbody>${items.map((o, i) => `<tr>
+      <td class="num c-rank">${i + 1}</td><td class="c-co">${company(o)}</td><td class="c-dir">${dirLabel(o.dir)}</td><td class="num c-n" data-unit="people">${o.actors}</td>
+      <td class="c-who">${groupChips(o.groups)}</td><td class="nowrap c-dates">${range(o.start, o.end)}</td><td class="num c-val">${money(o.value)}</td>
+      <td class="c-btn"><button class="expander" aria-expanded="false" aria-controls="ovs-${i}">People</button></td></tr>
+      <tr class="detail" id="ovs-${i}" hidden><td colspan="8">${peopleTable(o.people, false)}</td></tr>`).join("") ||
+      `<tr><td colspan="8" class="muted">No overlaps in this window.</td></tr>`}</tbody>`;
+    wireExpanders(same);
+    conf.innerHTML = `<thead><tr><th>Company</th><th>Buying</th><th>Selling</th><th>Dates</th><th class="num">Est. $ bought / sold</th><th></th></tr></thead><tbody>${w.conflicts.map((c, i) => `<tr>
+      <td class="c-co">${company(c)}</td>
+      <td class="c-buy"><span class="up dir">▲ ${c.buyers} buying</span> ${groupChips(c.buy_groups, false)}</td>
+      <td class="c-sell"><span class="down dir">▼ ${c.sellers} selling</span> ${groupChips(c.sell_groups, false)}</td>
+      <td class="nowrap c-dates">${range(c.start, c.end)}</td><td class="num c-val">${money(c.buy_value)} / ${money(c.sell_value)}</td>
+      <td class="c-btn"><button class="expander" aria-expanded="false" aria-controls="ovc-${i}">People</button></td></tr>
+      <tr class="detail" id="ovc-${i}" hidden><td colspan="6">${peopleTable(c.people, true)}</td></tr>`).join("") ||
+      `<tr><td colspan="6" class="muted">No conflicts in this window.</td></tr>`}</tbody>`;
+    wireExpanders(conf);
+  };
+  segmented("ov-window", (f) => { win = f; draw(); });
+  segmented("ov-dir", (f) => { dirF = f; draw(); });
+  draw();
+}
+
 // ---------------------------------------------------------------- UI plumbing
 function segmented(id, onChange) {
   const group = document.getElementById(id);
@@ -263,8 +330,9 @@ function setupTooltip() {
 (async function main() {
   setupTabs();
   setupTooltip();
-  const [status, funds, congress, insiders] = await Promise.all(["status", "funds", "congress", "insiders"].map(load));
+  const [status, funds, congress, insiders, overlap] = await Promise.all(["status", "funds", "congress", "insiders", "overlap"].map(load));
   renderStatus(status);
+  renderOverlap(overlap);
   renderFunds(funds);
   renderCongress(congress);
   renderInsiders(insiders);

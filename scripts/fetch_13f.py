@@ -3,10 +3,11 @@ from __future__ import annotations
 
 import datetime as dt
 import logging
+import re
 import xml.etree.ElementTree as ET
 from collections import defaultdict
 
-from common import CONFIG_DIR, Http, iso, parse_date, read_json, sec_http, today, utcnow
+from common import CACHE_DIR, CONFIG_DIR, Http, iso, parse_date, read_json, sec_http, today, utcnow
 from tickers import TickerMap
 
 log = logging.getLogger("13f")
@@ -16,6 +17,10 @@ STALE_AFTER_DAYS = 200          # a 13F is due 45 days after each quarter end
 MIN_MOVE_PCT = 1.0              # ignore share-count changes smaller than this
 TOP_N = 10
 MOVES_N = 12
+OVERLAP_MIN_PCT = 10.0          # adds/trims smaller than this are not counted as a buy/sell signal
+NON_COMPANY_TYPES = {"Mutual Fund", "ETP", "Open-End Fund", "Closed-End Fund", "Unit", "Warrant",
+                     "Right", "Option", "Index"}
+FUND_NAME_RE = re.compile(r"\b(ETF|SPDR|ISHARES|SELECT SECTOR|PROSHARES|DIREXION|INVESCO QQQ|VANECK|INDEX F(UN)?DS?)\b", re.I)
 
 
 def _local(tag: str) -> str:
@@ -90,7 +95,7 @@ def compare(cur: dict[tuple, dict], prev: dict[tuple, dict]) -> list[dict]:
             action, pct = "Sold out", -100.0
         moves.append({
             "action": action, "cusip": key[0], "put_call": key[1],
-            "issuer": ref["issuer"], "title": ref["title"],
+            "issuer": ref["issuer"], "title": ref["title"], "sh_type": ref.get("sh_type", ""),
             "shares_before": before, "shares_after": after,
             "share_change_pct": None if pct is None else round(pct, 1),
             "est_value_change": round((after - before) * price),
@@ -203,7 +208,9 @@ def build_fund(http: Http, tickers: TickerMap, cfg: dict) -> dict:
 
     top = sorted(cur.values(), key=lambda h: h["value"], reverse=True)[:TOP_N]
     moves = compare(cur, prev) if prev else []
-    tickers.resolve([h["cusip"] for h in top] + [m["cusip"] for m in moves[:MOVES_N]])
+    signal_moves = [m for m in moves if is_signal(m)]
+    tickers.resolve([h["cusip"] for h in top] + [m["cusip"] for m in moves[:MOVES_N]]
+                    + [m["cusip"] for m in signal_moves])
 
     counts = defaultdict(int)
     for m in moves:
@@ -227,7 +234,9 @@ def build_fund(http: Http, tickers: TickerMap, cfg: dict) -> dict:
                 "weight_after": round(m["value_after"] / total * 100, 2) if total else 0,
                 "weight_before": round(m["value_before"] / prev_total * 100, 2) if prev_total else 0}
 
+    actions = fund_actions(cfg, cik, cur_p, signal_moves, tickers)
     return {
+        "_actions": actions,
         "cik": cik, "manager": cfg["manager"], "firm": cfg["firm"], "note": cfg.get("note", ""),
         "filer_name": name, "period": cur_p, "prev_period": prev_p, "filed": filed,
         "stale": bool(period_date and (today() - period_date).days > STALE_AFTER_DAYS),
@@ -240,22 +249,59 @@ def build_fund(http: Http, tickers: TickerMap, cfg: dict) -> dict:
     }
 
 
+def is_signal(m: dict) -> bool:
+    if m["put_call"] or m.get("sh_type") == "PRN" or FUND_NAME_RE.search(m["issuer"]):
+        return False
+    if m["action"] in ("Added", "Reduced"):
+        return abs(m["share_change_pct"] or 0) >= OVERLAP_MIN_PCT
+    return True
+
+
+def quarter_start(period_end: dt.date) -> dt.date:
+    m = period_end.month - 2
+    return dt.date(period_end.year, m, 1) if m >= 1 else dt.date(period_end.year - 1, m + 12, 1)
+
+
+def fund_actions(cfg: dict, cik: int, period: str, moves: list[dict], tickers: TickerMap) -> list[dict]:
+    """Buy/sell actions for the overlap view. A 13F only says the change happened
+    sometime in the quarter, so each action spans the whole quarter."""
+    end = parse_date(period)
+    start = quarter_start(end)
+    out = []
+    for m in moves:
+        t = tickers.get(m["cusip"])
+        if not t or tickers.security_type(m["cusip"]) in NON_COMPANY_TYPES:
+            continue
+        pct = "" if m["share_change_pct"] is None or m["action"] == "Sold out" else f" {m['share_change_pct']:+.0f}%"
+        out.append({
+            "g": "fund", "id": f"fund:{cik}", "who": cfg["manager"], "sub": cfg["firm"],
+            "ticker": t, "name": m["issuer"], "dir": "buy" if m["action"] in ("New", "Added") else "sell",
+            "start": iso(start), "end": iso(end), "value": abs(m["est_value_change"]),
+            "detail": f"{m['action']}{pct} in Q{(end.month - 1) // 3 + 1} {end.year}",
+            "url": f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={cik}&type=13F-HR",
+        })
+    return out
+
+
 def run(previous: dict | None = None) -> dict:
     cfg = read_json(CONFIG_DIR / "funds.json")["funds"]
     http = sec_http()
     tickers = TickerMap()
     prev_by_cik = {f["cik"]: f for f in (previous or {}).get("funds", [])}
-    funds, errors = [], []
+    prev_actions = read_json(CACHE_DIR / "actions_funds.json", []) or []
+    funds, errors, actions = [], [], []
     for rank, c in enumerate(cfg, 1):
         try:
             f = build_fund(http, tickers, c)
         except Exception as e:  # noqa: BLE001 - keep last good copy of this fund
             log.exception("fund %s failed", c["firm"])
             errors.append(f"{c['firm']}: {e}")
+            actions += [a for a in prev_actions if a["id"] == f"fund:{int(c['cik'])}"]
             f = prev_by_cik.get(int(c["cik"]))
             if not f:
                 continue
             f = {**f, "fetch_error": str(e)}
+        actions += f.pop("_actions", [])
         f["rank"] = rank
         funds.append(f)
         log.info("13F %-28s period=%s positions=%s moves=%s", c["firm"], f["period"], f["positions"], len(f["moves"]))
@@ -263,7 +309,7 @@ def run(previous: dict | None = None) -> dict:
     if len(funds) < max(1, len(cfg) // 2):
         raise RuntimeError(f"only {len(funds)}/{len(cfg)} funds available: {errors}")
     return {"generated_at": iso(utcnow()), "funds": funds, "errors": errors,
-            "requests": http.request_count}
+            "requests": http.request_count, "actions": actions}
 
 
 if __name__ == "__main__":

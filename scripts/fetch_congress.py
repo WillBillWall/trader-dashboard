@@ -35,6 +35,7 @@ MAX_HOLD_DAYS = 365        # returns measured over at most one year
 MIN_SCORED = 5             # minimum scored purchases to enter the leaderboard
 MAX_NEW_PDFS_PER_RUN = 800 # bounds runtime; remaining filings are picked up next run
 TOP_N = 10
+OVERLAP_DAYS = 180         # trades kept for the cross-group overlap view
 
 TYPE_NAMES = {"P": "Purchase", "S": "Sale", "S (partial)": "Sale (partial)", "E": "Exchange"}
 TX_RE = re.compile(
@@ -466,6 +467,7 @@ def run(previous: dict | None = None) -> dict:
 
     latest = sorted(all_trades, key=lambda t: (t["filed"] or "", t["tx_date"] or ""), reverse=True)[:75]
     return {
+        "actions": congress_actions(all_trades, asof),
         "generated_at": iso(utcnow()), "asof": iso(asof),
         "method": {"window_days": WINDOW_DAYS, "min_hold_days": MIN_HOLD_DAYS,
                    "max_hold_days": MAX_HOLD_DAYS, "min_scored": MIN_SCORED, "benchmark": "SPY"},
@@ -475,6 +477,31 @@ def run(previous: dict | None = None) -> dict:
         "stats": dict(stats), "price_lookups": prices.lookups, "price_failures": prices.failures,
         "errors": errors, "requests": http.request_count,
     }
+
+
+def congress_actions(trades: list[dict], asof: dt.date) -> list[dict]:
+    """Stock buys/sells of the last OVERLAP_DAYS for the overlap view."""
+    since = asof - dt.timedelta(days=OVERLAP_DAYS)
+    out = []
+    for t in trades:
+        d = parse_date(t.get("tx_date"))
+        if t.get("asset_type") != "ST" or not t.get("ticker") or not d or d < since:
+            continue
+        if t["type"] == "Purchase":
+            direction = "buy"
+        elif (t["type"] or "").startswith("Sale"):
+            direction = "sell"
+        else:
+            continue
+        seat = f"Sen. {t['state_dst']}" if t["chamber"] == "Senate" else t["state_dst"]
+        out.append({
+            "g": "congress", "id": f"congress:{t['member']}|{t['chamber']}", "who": t["member"],
+            "sub": f"{t.get('party') or '–'} · {seat}", "ticker": t["ticker"], "name": t["asset"],
+            "dir": direction, "start": t["tx_date"], "end": t["tx_date"], "value": round(midpoint(t)),
+            "detail": f"{t['type']} {t['amount_text']}" + (f" ({t['owner']})" if t.get("owner") not in (None, "", "Self") else ""),
+            "url": t["url"],
+        })
+    return out
 
 
 def dedupe_amendments(trades: list[dict]) -> list[dict]:

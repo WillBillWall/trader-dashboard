@@ -59,6 +59,7 @@
 }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0; background: var(--page); color: var(--ink);
@@ -104,6 +105,13 @@ code { font-size: 13px; background: var(--accent-wash); padding: 1px 4px; border
 .seg button { appearance: none; border: 0; background: none; font: inherit; font-size: 13px; padding: 5px 12px; color: var(--ink-2); cursor: pointer; }
 .seg button + button { border-left: 1px solid var(--border); }
 .seg button[aria-pressed="true"] { background: var(--accent-wash); color: var(--ink); font-weight: 600; }
+
+/* filter row + group chips */
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.chip { display: inline-block; font-size: 12px; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--border); background: var(--page); white-space: nowrap; }
+.chip.x { border-color: var(--series-1); color: var(--ink); font-weight: 600; }
+.dir { font-weight: 600; white-space: nowrap; }
 
 /* panels + cards */
 .panel { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px; margin-bottom: 16px; box-shadow: var(--shadow); }
@@ -164,6 +172,40 @@ table.mini td, table.mini th { padding: 5px 6px; }
 .expander { appearance: none; border: 1px solid var(--border); background: var(--surface); color: var(--ink); border-radius: 6px; font: inherit; font-size: 12px; padding: 2px 8px; cursor: pointer; white-space: nowrap; }
 tr.detail td { background: var(--page); padding: 8px 12px 14px; }
 tr.detail:hover td { background: var(--page) !important; }
+
+/* overlap tables become stacked cards on phones */
+@media (max-width: 640px) {
+  table.stack > thead { display: none; }
+  table.stack, table.stack > tbody { display: block; }
+  table.stack > tbody > tr:not(.detail) {
+    display: grid; grid-template-columns: 22px 1fr auto; gap: 6px 10px; align-items: start;
+    padding: 12px 0; border-bottom: 1px solid var(--grid);
+    grid-template-areas: "rank co dir" ". who who" ". n val" ". dates btn";
+  }
+  table.stack > tbody > tr > td { display: block; padding: 0; border: 0; text-align: left; }
+  table.stack > tbody > tr.detail { display: block; }
+  table.stack > tbody > tr.detail > td { display: block; padding: 8px 0 12px; }
+  table.stack tbody tr:hover td { background: none; }
+  table.stack .c-rank { grid-area: rank; } table.stack .c-co { grid-area: co; } table.stack .c-dir { grid-area: dir; }
+  table.stack .c-who { grid-area: who; } table.stack .c-n { grid-area: n; } table.stack .c-val { grid-area: val; text-align: right; }
+  table.stack .c-dates { grid-area: dates; color: var(--ink-2); } table.stack .c-btn { grid-area: btn; justify-self: end; }
+  table.stack .c-n::after { content: " " attr(data-unit); color: var(--ink-2); }
+  table.stack.conf > tbody > tr:not(.detail) { grid-template-columns: 1fr auto; grid-template-areas: "co btn" "buy buy" "sell sell" "dates val"; }
+  table.stack .c-buy { grid-area: buy; } table.stack .c-sell { grid-area: sell; }
+  table.stack .asset { max-width: none; white-space: normal; }
+  table.people > thead { display: none; }
+  table.people, table.people > tbody { display: block; }
+  table.people > tbody > tr {
+    display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; padding: 10px 0; border-bottom: 1px solid var(--grid);
+    grid-template-areas: "g val" "who dir" "sub sub" "what what" "dates link";
+  }
+  table.people > tbody > tr > td { display: block; padding: 0; border: 0; text-align: left; white-space: normal; }
+  table.people .p-g { grid-area: g; font-size: 12px; color: var(--ink-2); text-transform: uppercase; letter-spacing: .04em; }
+  table.people .p-who { grid-area: who; } table.people .p-dir { grid-area: dir; text-align: right; }
+  table.people .p-sub { grid-area: sub; color: var(--ink-2); } table.people .p-what { grid-area: what; }
+  table.people .p-dates { grid-area: dates; color: var(--ink-2); } table.people .p-val { grid-area: val; text-align: right; }
+  table.people .p-link { grid-area: link; text-align: right; }
+}
 
 .prose p { max-width: 90ch; margin: 4px 0 12px; }
 .prose h3 { margin-top: 14px; }

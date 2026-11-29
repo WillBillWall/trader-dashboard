@@ -1,8 +1,9 @@
-"""Corporate insiders' open-market purchases from SEC Form 4 filings.
+"""Corporate insiders' open-market trades from SEC Form 4 filings.
 
 Each run reads the EDGAR daily form index for days not yet processed, fetches
-every Form 4 filed that day, and keeps only open-market purchases (code "P").
-Results accumulate in a rolling cache so a normal daily run is ~1-2k requests.
+every Form 4 filed that day, and keeps open-market purchases (code "P") and
+sizeable discretionary sales (code "S", not under a 10b5-1 plan). Each filing
+day is stored in its own small file, so daily commits stay small.
 """
 from __future__ import annotations
 
@@ -20,9 +21,13 @@ from prices import Prices
 log = logging.getLogger("insiders")
 
 IDX_URL = "https://www.sec.gov/Archives/edgar/daily-index/{y}/QTR{q}/form.{ymd}.idx"
-CACHE_FILE = CACHE_DIR / "form4_purchases.json"
-KEEP_DAYS = 45          # ranking window is 30 days; keep a margin, keep the repo small
-BACKFILL_DAYS = int(os.environ.get("INSIDER_BACKFILL_DAYS", "30"))
+DAY_DIR = CACHE_DIR / "form4"            # one JSON file per filing day
+INDEX_FILE = DAY_DIR / "index.json"
+LEGACY_FILE = CACHE_DIR / "form4_purchases.json"
+CACHE_VERSION = 2                        # v2 added sales; bumping it re-processes history
+KEEP_DAYS = 185                          # overlap view looks back up to 180 days
+BACKFILL_DAYS = int(os.environ.get("INSIDER_BACKFILL_DAYS", "30"))  # older history accrues day by day
+SALE_MIN_VALUE = 100_000                 # per filing; smaller sales are routine noise
 REQUEST_BUDGET = int(os.environ.get("INSIDER_REQUEST_BUDGET", "30000"))
 WORKERS = 4
 RANK_WINDOW_DAYS = 30
@@ -103,14 +108,20 @@ def parse_form4(xml_text: str, accession: str = "", filed: str = "") -> list[dic
     first = owners[0] if owners else None
     role, exec_ = role_of(_find(first, "reportingOwnerRelationship"))
     plan = _flag(_val(root, "aff10b5One"))
-    out = []
+    buys, sells = [], []
     table = _find(root, "nonDerivativeTable")
     for tx in (table if table is not None else []):
         if _local(tx.tag) != "nonDerivativeTransaction":
             continue
-        if _val(tx, "transactionCoding", "transactionCode") != "P":
-            continue
-        if _val(tx, "transactionAmounts", "transactionAcquiredDisposedCode") not in ("A", ""):
+        code = _val(tx, "transactionCoding", "transactionCode")
+        acq = _val(tx, "transactionAmounts", "transactionAcquiredDisposedCode")
+        if code == "P":
+            if acq not in ("A", ""):
+                continue
+        elif code == "S":
+            if acq not in ("D", "") or plan:      # pre-scheduled 10b5-1 sales carry no signal
+                continue
+        else:
             continue
         try:
             shares = float(_val(tx, "transactionAmounts", "transactionShares") or 0)
@@ -120,7 +131,8 @@ def parse_form4(xml_text: str, accession: str = "", filed: str = "") -> list[dic
         if shares <= 0 or price <= 0:
             continue
         after = _val(tx, "postTransactionAmounts", "sharesOwnedFollowingTransaction")
-        out.append({
+        (buys if code == "P" else sells).append({
+            "dir": "buy" if code == "P" else "sell",
             "accession": accession, "filed": filed,
             "issuer_cik": _val(issuer, "issuerCik").lstrip("0"), "issuer": _val(issuer, "issuerName"),
             "ticker": ticker if TICKER_OK.match(ticker) else None,
@@ -133,7 +145,9 @@ def parse_form4(xml_text: str, accession: str = "", filed: str = "") -> list[dic
             "direct": _val(tx, "ownershipNature", "directOrIndirectOwnership") != "I",
             "plan_10b5_1": plan,
         })
-    return out
+    if sum(r["value"] for r in sells) < SALE_MIN_VALUE:
+        sells = []
+    return buys + sells
 
 
 # ---------------------------------------------------------------- fetching
@@ -202,6 +216,8 @@ def _safe_fetch(http, path):
 def aggregate(purchases: list[dict], since: dt.date) -> list[dict]:
     groups: dict[tuple, dict] = {}
     for p in purchases:
+        if p.get("dir", "buy") != "buy":
+            continue
         d = parse_date(p["tx_date"])
         # no ticker = not exchange-listed (private funds/BDCs): not something one can follow
         if not d or d < since or p["plan_10b5_1"] or not p["ticker"] or p["ticker"] in NO_TICKER:
@@ -296,14 +312,61 @@ def add_returns(rows: list[dict], prices: Prices) -> None:
                     g["return_pct"] = r
 
 
+# ---------------------------------------------------------------- storage
+
+def load_index() -> dict[str, int]:
+    idx = read_json(INDEX_FILE, {}) or {}
+    if idx.get("version") != CACHE_VERSION:
+        return {}
+    return idx.get("days", {})
+
+
+def save_index(days: dict[str, int]) -> None:
+    write_json(INDEX_FILE, {"version": CACHE_VERSION, "days": dict(sorted(days.items()))}, indent=0)
+
+
+def load_trades(days: dict[str, int]) -> list[dict]:
+    out = []
+    for day, n in sorted(days.items()):
+        if n:
+            out += read_json(DAY_DIR / f"{day}.json", []) or []
+    return out
+
+
+def insider_actions(trades: list[dict]) -> list[dict]:
+    """Buy/sell actions for the overlap view (one per transaction)."""
+    out, seen = [], set()
+    for t in trades:
+        if not t.get("ticker") or t["ticker"] in NO_TICKER or (t["dir"] == "buy" and t["plan_10b5_1"]):
+            continue
+        if not t["is_exec"]:   # affiliated fund entities report the same trade separately
+            sig = (t["issuer_cik"], t["dir"], t["tx_date"], round(t["value"]))
+            if sig in seen:
+                continue
+            seen.add(sig)
+        acc = t["accession"]
+        out.append({
+            "g": "insider", "id": f"insider:{t['owner_cik'] or t['owner']}",
+            "who": person_name(t["owner"]) if t["is_exec"] else t["owner"], "sub": t["role"],
+            "ticker": t["ticker"], "name": t["issuer"], "dir": t["dir"],
+            "start": t["tx_date"], "end": t["tx_date"], "value": round(t["value"]),
+            "detail": f"{'Bought' if t['dir'] == 'buy' else 'Sold'} {t['shares']:,.0f} sh @ ${t['price']:,.2f}",
+            "url": f"https://www.sec.gov/Archives/edgar/data/{t['issuer_cik']}/{acc.replace('-', '')}/{acc}-index.htm",
+        })
+    return out
+
+
 # ---------------------------------------------------------------- main
 
 def run(previous: dict | None = None) -> dict:
     asof = today()
     http = sec_http()
-    state = read_json(CACHE_FILE, {"days": {}, "purchases": []}) or {"days": {}, "purchases": []}
-    days_done: dict[str, int] = state["days"]
-    purchases: list[dict] = state["purchases"]
+    days_done = load_index()
+    if not days_done and DAY_DIR.exists():          # version change: start over
+        for f in DAY_DIR.glob("*.json"):
+            f.unlink()
+    if LEGACY_FILE.exists():
+        LEGACY_FILE.unlink()
     errors: list[str] = []
     notes: list[str] = []
 
@@ -329,25 +392,30 @@ def run(previous: dict | None = None) -> dict:
         except HttpError as e:
             errors.append(f"{key}: {e}")
             break  # keep order: do not skip a day, retry next run
-        purchases += got
+        if got:
+            write_json(DAY_DIR / f"{key}.json", got, indent=None)
         days_done[key] = len(got)
-        write_json(CACHE_FILE, {"days": days_done, "purchases": purchases}, indent=None)
+        save_index(days_done)
         d += dt.timedelta(days=1)
 
-    # prune old data
+    # prune days that fell out of the window
     keep_from = (asof - dt.timedelta(days=KEEP_DAYS)).isoformat()
-    days_done = {k: v for k, v in days_done.items() if k >= keep_from}
-    seen, uniq = set(), []
-    for p in purchases:
-        k = (p["accession"], p["owner_cik"], p["tx_date"], p["shares"], p["price"])
-        if p["filed"] >= keep_from and k not in seen:
-            seen.add(k)
-            uniq.append(p)
-    write_json(CACHE_FILE, {"days": dict(sorted(days_done.items())), "purchases": uniq}, indent=None)
+    for k in [k for k in days_done if k < keep_from]:
+        days_done.pop(k)
+        (DAY_DIR / f"{k}.json").unlink(missing_ok=True)
+    save_index(days_done)
 
-    covered = sorted(k for k in days_done if k >= (asof - dt.timedelta(days=RANK_WINDOW_DAYS)).isoformat())
+    seen, trades = set(), []
+    for t in load_trades(days_done):
+        t.setdefault("dir", "buy")
+        k = (t["accession"], t["owner_cik"], t["dir"], t["tx_date"], t["shares"], t["price"])
+        if k not in seen:
+            seen.add(k)
+            trades.append(t)
+
     since = asof - dt.timedelta(days=RANK_WINDOW_DAYS)
-    groups = aggregate(uniq, since)
+    covered = sorted(k for k in days_done if k >= since.isoformat())
+    groups = aggregate(trades, since)
     top_all = groups[:TOP_N]
     top_exec = [g for g in groups if g["is_exec"]][:TOP_N]
     clus = clusters(groups)
@@ -357,12 +425,18 @@ def run(previous: dict | None = None) -> dict:
         last = prices.latest(c["ticker"]) if c["ticker"] else None
         c["last_price"] = round(last[1], 2) if last else None
 
+    all_days = sorted(days_done)
     return {
         "generated_at": iso(utcnow()), "asof": iso(asof), "window_days": RANK_WINDOW_DAYS,
         "coverage": {"from": covered[0] if covered else None, "to": covered[-1] if covered else None,
                      "days": len(covered)},
+        "history_from": all_days[0] if all_days else None,
         "top_all": top_all, "top_exec": top_exec, "clusters": clus,
-        "purchases_in_window": sum(1 for p in uniq if (parse_date(p["tx_date"]) or dt.date.min) >= since),
+        "purchases_in_window": sum(1 for p in trades if p["dir"] == "buy"
+                                   and (parse_date(p["tx_date"]) or dt.date.min) >= since),
+        "sales_in_window": sum(1 for p in trades if p["dir"] == "sell"
+                               and (parse_date(p["tx_date"]) or dt.date.min) >= since),
+        "actions": insider_actions(trades),
         "errors": errors, "notes": notes, "requests": http.request_count,
     }
 

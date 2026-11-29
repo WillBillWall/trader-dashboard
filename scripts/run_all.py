@@ -17,7 +17,8 @@ import time
 import fetch_13f
 import fetch_congress
 import fetch_insiders
-from common import DATA_DIR, iso, read_json, setup_logging, utcnow, write_json
+import overlap
+from common import CACHE_DIR, DATA_DIR, iso, read_json, setup_logging, utcnow, write_json
 
 log = logging.getLogger("run_all")
 
@@ -25,6 +26,7 @@ SOURCES = {
     "funds": fetch_13f.run,
     "congress": fetch_congress.run,
     "insiders": fetch_insiders.run,
+    "overlap": overlap.run,          # must run last: combines the others' actions
 }
 
 
@@ -44,6 +46,9 @@ def validate(name: str, d: dict, prev: dict | None) -> str | None:
             return "no days of Form 4 data"
         if prev and prev.get("top_all") and not d.get("top_all"):
             return "insider list unexpectedly empty"
+    elif name == "overlap":
+        if not d.get("windows") or not d.get("actions_count"):
+            return "no overlap data"
     return None
 
 
@@ -64,6 +69,9 @@ def main(argv: list[str]) -> int:
             reason = validate(name, data, prev)
             if reason:
                 raise ValueError(f"validation failed: {reason}")
+            actions = data.pop("actions", None)   # inputs for the overlap view, kept out of the page data
+            if actions is not None:
+                write_json(CACHE_DIR / f"actions_{name}.json", actions, indent=None)
             write_json(DATA_DIR / f"{name}.json", data)
             st.update(ok=True, last_success=st["last_attempt"], error=None,
                       warnings=data.get("errors") or [], notes=data.get("notes") or [])

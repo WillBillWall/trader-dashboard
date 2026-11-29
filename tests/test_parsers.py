@@ -159,3 +159,60 @@ def test_price_parsing_and_windows():
     r = p.window_return("TEST", d0, d0 + dt.timedelta(days=10))
     assert r and abs(r[2] - 0.2) < 1e-9
     assert yahoo_symbol("BRK.B") == "BRK-B" and yahoo_symbol("bad ticker") is None
+
+
+# ---------------------------------------------------------------- overlap
+
+import overlap  # noqa: E402
+
+
+def _act(g, who, ticker, d, start, end=None, value=1000):
+    return {"g": g, "id": f"{g}:{who}", "who": who, "sub": "", "ticker": ticker, "name": ticker,
+            "dir": d, "start": start, "end": end or start, "value": value, "detail": "", "url": None}
+
+
+def test_overlap_same_direction_and_conflicts():
+    cmap = {"GOOG": [1652044, "Alphabet Inc."], "GOOGL": [1652044, "Alphabet Inc."],
+            "SPY": [884394, "SPDR S&P 500 ETF TRUST"]}
+    asof = dt.date(2026, 11, 29)
+    acts = [
+        _act("fund", "Fund A", "GOOGL", "buy", "2026-07-01", "2026-09-30"),   # quarter-dated
+        _act("congress", "Rep B", "GOOG", "buy", "2026-11-10"),               # other share class
+        _act("insider", "Ins C", "XYZ", "sell", "2026-11-01"),
+        _act("insider", "Ins D", "XYZ", "sell", "2026-11-02"),
+        _act("insider", "Ins E", "XYZ", "sell", "2026-11-03"),
+        _act("congress", "Rep F", "XYZ", "buy", "2026-11-05"),
+        _act("congress", "Rep B", "SPY", "buy", "2026-11-10"),               # ETF: ignored
+        _act("congress", "Rep G", "SPY", "buy", "2026-11-11"),
+        _act("fund", "Fund H", "SPY", "buy", "2026-07-01", "2026-09-30"),
+    ]
+    w90 = overlap.compute(acts, cmap, asof, 90)
+    by = {(o["ticker"], o["dir"]): o for o in w90["same"]}
+    goog = next(o for o in w90["same"] if o["company"] == "Alphabet Inc.")
+    assert goog["actors"] == 2 and set(goog["groups"]) == {"fund", "congress"}   # GOOG+GOOGL merged
+    assert by[("XYZ", "sell")]["actors"] == 3                                    # 3 people, one group
+    assert w90["same"][0]["company"] == "Alphabet Inc."                          # cross-group ranks first
+    assert not any("SPDR" in o["company"] for o in w90["same"])
+    assert w90["conflicts"][0]["ticker"] == "XYZ" and w90["conflicts"][0]["sellers"] == 3
+    # 30-day window ends after the fund's quarter: Alphabet is then a single person -> not listed
+    w30 = overlap.compute(acts, cmap, asof, 30)
+    assert not any(o["company"] == "Alphabet Inc." for o in w30["same"])
+
+
+def test_form4_sales_filtered():
+    base = (FIX / "form4_sample.xml").read_text()
+    big = base.replace("<value>500</value>", "<value>10000</value>")          # $260K sale
+    rows = fi.parse_form4(big, "a", "2026-11-21")
+    assert {r["dir"] for r in rows} == {"buy", "sell"}
+    planned = big.replace("<aff10b5One>0</aff10b5One>", "<aff10b5One>1</aff10b5One>")
+    assert {r["dir"] for r in fi.parse_form4(planned, "a", "2026-11-21")} == {"buy"}
+
+
+def test_fund_signal_filter():
+    m = {"put_call": "", "sh_type": "SH", "issuer": "ACME CORP", "action": "Added", "share_change_pct": 4.0}
+    assert not fetch_13f.is_signal(m)                       # small add is noise
+    assert fetch_13f.is_signal({**m, "share_change_pct": 25.0})
+    assert not fetch_13f.is_signal({**m, "action": "New", "put_call": "Put"})
+    assert not fetch_13f.is_signal({**m, "action": "New", "issuer": "SPDR S&P 500 ETF TR"})
+    assert fetch_13f.quarter_start(dt.date(2026, 9, 30)) == dt.date(2026, 7, 1)
+    assert fetch_13f.quarter_start(dt.date(2026, 3, 31)) == dt.date(2026, 1, 1)

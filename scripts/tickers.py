@@ -34,7 +34,7 @@ class TickerMap:
         if not e:
             return False
         if e.get("t"):
-            return True
+            return "st" in e          # older entries lack the security type; refresh once
         at = dt.date.fromisoformat(e.get("at", "2000-01-01"))
         return (today() - at).days < RETRY_MISSING_AFTER_DAYS
 
@@ -52,18 +52,23 @@ class TickerMap:
                 self.disabled = True
                 return
             for c, item in zip(chunk, resp):
-                ticker = None
+                ticker, stype = None, None
                 for d in item.get("data") or []:
                     if d.get("ticker") and d.get("marketSector") == "Equity":
                         ticker = d["ticker"].replace("/", ".")
+                        stype = d.get("securityType2") or d.get("securityType")
                         break
-                self.cache[c] = {"t": ticker, "at": today().isoformat()}
+                self.cache[c] = {"t": ticker, "st": stype, "at": today().isoformat()}
                 self.dirty = True
             time.sleep(self.pause)
 
     def get(self, cusip: str) -> str | None:
         e = self.cache.get(cusip)
         return e.get("t") if e else None
+
+    def security_type(self, cusip: str) -> str | None:
+        e = self.cache.get(cusip)
+        return e.get("st") if e else None
 
     def save(self) -> None:
         if self.dirty:

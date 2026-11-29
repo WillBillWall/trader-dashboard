@@ -19,14 +19,40 @@
   </header>
 
   <nav class="tabs" role="tablist" aria-label="Sections">
-    <button role="tab" id="t-funds" aria-controls="tab-funds" aria-selected="true">Hedge funds</button>
+    <button role="tab" id="t-overlap" aria-controls="tab-overlap" aria-selected="true">Overlap</button>
+    <button role="tab" id="t-funds" aria-controls="tab-funds" aria-selected="false">Hedge funds</button>
     <button role="tab" id="t-congress" aria-controls="tab-congress" aria-selected="false">Congress</button>
     <button role="tab" id="t-insiders" aria-controls="tab-insiders" aria-selected="false">Insiders</button>
     <button role="tab" id="t-about" aria-controls="tab-about" aria-selected="false">Method &amp; status</button>
   </nav>
 
   <main>
-    <section id="tab-funds" role="tabpanel" aria-labelledby="t-funds">
+    <section id="tab-overlap" role="tabpanel" aria-labelledby="t-overlap">
+      <p class="lede" id="overlap-lede"></p>
+      <div class="filters">
+        <div class="seg" role="group" aria-label="Time window" id="ov-window">
+          <button aria-pressed="false" data-f="30">30 days</button>
+          <button aria-pressed="true" data-f="90">90 days</button>
+          <button aria-pressed="false" data-f="180">180 days</button>
+        </div>
+        <div class="seg" role="group" aria-label="Direction" id="ov-dir">
+          <button aria-pressed="true" data-f="all">All</button>
+          <button aria-pressed="false" data-f="buy">Buying</button>
+          <button aria-pressed="false" data-f="sell">Selling</button>
+        </div>
+      </div>
+      <div class="panel">
+        <h2>Same move, same time</h2>
+        <p class="muted small" id="overlap-method"></p>
+        <div class="table-scroll"><table class="data stack" id="overlap-same"></table></div>
+      </div>
+      <div class="panel">
+        <h2>Conflicts <span class="muted small">(some buying while others sell)</span></h2>
+        <div class="table-scroll"><table class="data stack conf" id="overlap-conflicts"></table></div>
+      </div>
+    </section>
+
+    <section id="tab-funds" role="tabpanel" aria-labelledby="t-funds" hidden>
       <p class="lede" id="funds-lede"></p>
       <div id="funds" class="cards"><p class="muted">Loading…</p></div>
     </section>
@@ -77,6 +103,8 @@
       </div>
       <div class="panel prose">
         <h2>How it works</h2>
+        <h3>Overlap</h3>
+        <p>The Overlap tab links all three groups by <b>company</b> (matched by SEC ID, so GOOG and GOOGL count as Alphabet), <b>direction</b> (buy or sell) and <b>time</b>. It lists a company when 3 or more tracked people made the same move in the chosen window, or when 2 or more people from <i>different</i> groups did. Cross-group overlaps rank first. A hedge fund's 13F only shows the change across a quarter, so its move counts for the whole quarter. Fund adds and trims count only if the share count changed by 10% or more. Insider sales count only if they total $100K+ per filing and weren't pre-scheduled (10b5-1). "Conflicts" are companies where some tracked people bought while others sold.</p>
         <h3>Hedge funds (SEC Form 13F)</h3>
         <p>Funds managing over $100M must report their US stock holdings within 45 days of each quarter end. We compare each manager's latest 13F with the previous quarter. "Est. $" is the change in shares × the quarter-end price. 13Fs show long US positions only: no shorts, cash, bonds or foreign stocks. The manager list is hand-picked for long public track records; edit <code>config/funds.json</code> to change it.</p>
         <h3>Congress (STOCK Act)</h3>
