@@ -10,6 +10,7 @@ job refreshes the data every day and GitHub Pages serves the page.
 | Congress | House Clerk PDFs + Senate eFD (STOCK Act) | ≤45 days after the trade | best money-weighted return of stock purchases vs the S&P 500, last 12 months |
 | Insiders | SEC Form 4 (EDGAR) | ≤2 business days | largest open-market purchases, last 30 days |
 | **Track record** | all of the above + SEC bulk insider datasets | — | backtest: buy each consensus (3+ people, or 2+ groups, in 90 days) the day after it became public; returns after 1/3/6/12 months vs the S&P 500, plus a live log from the first run on |
+| **Watchlist** | all of the above | — | forward-only scorecard of people/pairs chosen in advance (`config/watchlist.json`); picks logged when public, never revised |
 | **Overlap** | all of the above | — | companies 3+ people bought (or sold) in the same 30/90/180-day window, or 2+ people from different groups; plus "conflicts" where some buy while others sell |
 
 ## One-time setup

@@ -1,0 +1,21 @@
+{
+  "_comment": "Forward watchlist: each entry is tracked only from its 'since' date on, so results can't benefit from hindsight. To add an entry, append it with today's date; don't change existing entries or their dates (that would reintroduce hindsight). Names must match the dashboard (Congress: official name; funds: the 'manager' in funds.json). Types: person, person_exec (person + the same company's CEO/CFO/President buying within 90 days), pair (both buy the same company within 90 days), top_combo (any member of Congress + that company's CEO/CFO/President).",
+  "entries": [
+    {"id": "klarman", "type": "person", "who": "Seth Klarman", "label": "Seth Klarman (Baupost)", "since": "2026-11-29",
+     "why": "Only individual whose picks beat the S&P 500 in both of the past 2 years (luck can't be ruled out)."},
+    {"id": "fetterman", "type": "person", "who": "John Fetterman", "label": "John Fetterman", "since": "2026-11-29",
+     "why": "Requested. Only 6 buys in the past 2 years: too few to judge."},
+    {"id": "berkshire", "type": "person", "who": "Warren Buffett / Greg Abel", "label": "Berkshire Hathaway", "since": "2026-11-29",
+     "why": "Requested. Past 2 years: 35% of buys beat the S&P 500 over 6 months (13F delays hurt)."},
+    {"id": "berkshire-fetterman", "type": "pair", "a": "Warren Buffett / Greg Abel", "b": "John Fetterman", "label": "Berkshire + Fetterman, same stock", "since": "2026-11-29",
+     "why": "Requested. Happened 3 times in the past 2 years."},
+    {"id": "fetterman-ceo", "type": "person_exec", "who": "John Fetterman", "label": "Fetterman + company CEO/CFO/President", "since": "2026-11-29",
+     "why": "Requested. Never happened in the past 2 years."},
+    {"id": "druckenmiller-ceo", "type": "person_exec", "who": "Stanley Druckenmiller", "label": "Druckenmiller + company CEO/CFO/President", "since": "2026-11-29",
+     "why": "Past 2 years: 70% beat the S&P 500 over 6 months (10 cases), but lagged over 12 months."},
+    {"id": "soros-ceo", "type": "person_exec", "who": "Soros Fund Management", "label": "Soros Fund + company CEO/CFO/President", "since": "2026-11-29",
+     "why": "Past 2 years: 64 cases, 56% beat the S&P 500 over 6 months."},
+    {"id": "top-combo", "type": "top_combo", "label": "★ Top combo: any member of Congress + company CEO/CFO/President", "since": "2026-11-29",
+     "why": "The backtest's best combination: typical pick beat the S&P 500 over 12 months in both years."}
+  ]
+}

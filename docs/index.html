@@ -21,6 +21,7 @@
   <nav class="tabs" role="tablist" aria-label="Sections">
     <button role="tab" id="t-overlap" aria-controls="tab-overlap" aria-selected="true">Overlap</button>
     <button role="tab" id="t-track" aria-controls="tab-track" aria-selected="false">Track record</button>
+    <button role="tab" id="t-watch" aria-controls="tab-watch" aria-selected="false">Watchlist</button>
     <button role="tab" id="t-funds" aria-controls="tab-funds" aria-selected="false">Hedge funds</button>
     <button role="tab" id="t-congress" aria-controls="tab-congress" aria-selected="false">Congress</button>
     <button role="tab" id="t-insiders" aria-controls="tab-insiders" aria-selected="false">Insiders</button>
@@ -94,6 +95,28 @@
         <p><b>No peeking:</b> each signal uses only filings that were public on that day. Late Congress reports and quarterly 13Fs count from their filing date, not their trade date.</p>
         <p><b>What could make it look better than reality:</b> (1) the 10 hedge funds were chosen in 2026 for their reputations; (2) stocks that were delisted can lack prices and drop out; (3) no trading costs or taxes; (4) two years is a short and specific market period. The <b>live track record</b> has none of these timing issues: signals are logged the day they appear and never revised.</p>
         <p>Past results don't predict future returns. This is not investment advice.</p>
+      </div>
+    </section>
+
+    <section id="tab-watch" role="tabpanel" aria-labelledby="t-watch" hidden>
+      <p class="lede" id="wl-lede"></p>
+      <div class="filters">
+        <div class="seg" role="group" aria-label="Holding period" id="wl-h">
+          <button aria-pressed="false" data-f="1m">Hold 1 month</button>
+          <button aria-pressed="true" data-f="3m">3 months</button>
+          <button aria-pressed="false" data-f="6m">6 months</button>
+          <button aria-pressed="false" data-f="12m">12 months</button>
+        </div>
+      </div>
+      <div class="panel">
+        <h2>Forward scorecard</h2>
+        <p class="muted small">"So far" = picks still being held, vs the S&amp;P 500 since purchase. "Completed" = picks whose holding period has ended. Each pick is bought the trading day after it becomes public.</p>
+        <div class="table-scroll"><table class="data" id="wl-table"></table></div>
+      </div>
+      <div class="panel prose">
+        <h2>Why a forward watchlist</h2>
+        <p>Looking back 2 years, no person or pair beat the S&amp;P 500 consistently once luck was accounted for: random stock picks on the same dates produced as many "winners", and the previous year's best performers lagged the next year. The only clean test is to choose in advance and track forward. That's what this tab does, and it never revises a logged pick.</p>
+        <p>To add someone, append an entry to <code>config/watchlist.json</code> with that day's date. It starts tracking from then. Changing existing entries or dates would bring hindsight back in.</p>
       </div>
     </section>
 

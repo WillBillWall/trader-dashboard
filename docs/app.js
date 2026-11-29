@@ -1,6 +1,6 @@
 "use strict";
 
-const SOURCES = { funds: "Hedge funds", congress: "Congress", insiders: "Insiders", overlap: "Overlap", backtest: "Track record" };
+const SOURCES = { funds: "Hedge funds", congress: "Congress", insiders: "Insiders", overlap: "Overlap", backtest: "Track record", watchlist: "Watchlist" };
 const STALE_HOURS = 50; // a daily job that missed two runs
 
 // ---------------------------------------------------------------- helpers
@@ -433,6 +433,41 @@ function renderTrack(d) {
   document.getElementById("t-track").addEventListener("click", () => requestAnimationFrame(() => { const c = d.curve[h]; if (c && c.dates) lineChart(document.getElementById("bt-chart"), c.dates, chartSeries(c)); }));
 }
 
+// ---------------------------------------------------------------- watchlist (forward-only)
+function resultCell(r) {
+  if (!r) return `<td class="num muted">—</td>`;
+  const title = `Stock ${pct(r.ret)} vs S&P 500 ${pct(r.spy)}${r.done ? "" : " (so far)"}`;
+  return `<td class="num ${r.done ? tone(r.ex) : "open"}" title="${esc(title)}">${pct(r.ex)}</td>`;
+}
+function renderWatchlist(d) {
+  const table = document.getElementById("wl-table");
+  if (!d) { table.innerHTML = `<tr><td class="muted">The watchlist is not available yet.</td></tr>`; return; }
+  const since = d.entries.map((e) => e.since).sort()[0];
+  const total = d.entries.reduce((n, e) => n + e.picks, 0);
+  document.getElementById("wl-lede").textContent =
+    `People and pairs chosen on ${fmtDate(since)}, scored only on what they buy from then on, against the S&P 500. ` +
+    (total ? `${total} pick${total === 1 ? "" : "s"} logged so far.` : `No picks yet: the first appear as soon as a watched person or pair buys.`);
+  let h = "3m";
+  const draw = () => {
+    table.innerHTML = `<thead><tr><th>Watching</th><th>Since</th><th class="num">Picks</th><th class="num">So far vs S&amp;P</th><th class="num">Completed</th><th class="num">Beat S&amp;P</th><th class="num">Avg vs S&amp;P</th><th class="num">Median</th><th></th></tr></thead><tbody>${d.entries.map((e, i) => {
+      const st = e.stats[h] || { n: 0 }, sf = e.so_far;
+      const picks = e.events.map((s) => `<tr><td class="nowrap">${fmtDate(s.date)}</td><td>${company(s)}</td><td class="small">${(s.who || []).map(esc).join("<br>")}</td>${s.status === "ok" ? d.horizons.map((x) => resultCell(s.r[x.key])).join("") : `<td colspan="${d.horizons.length}" class="muted small">${s.status === "pending" ? "Buy happens next trading day" : "No price data"}</td>`}</tr>`).join("");
+      return `<tr>
+        <td><b>${esc(e.label)}</b><span class="asset" style="white-space:normal;max-width:52ch">${esc(e.why || "")}</span></td>
+        <td class="nowrap">${fmtDate(e.since)}</td><td class="num">${e.picks}</td>
+        <td class="num ${tone(sf.avg)}">${sf.n ? `${pct(sf.avg)} <span class="muted small">(${sf.beating}/${sf.n} ahead)</span>` : "—"}</td>
+        <td class="num">${st.n || 0}</td>
+        <td class="num">${st.n ? st.win_rate + "%" : "—"}</td><td class="num ${tone(st.avg_excess)}">${st.n ? pct(st.avg_excess) : "—"}</td>
+        <td class="num ${tone(st.median_excess)}">${st.n ? pct(st.median_excess) : "—"}</td>
+        <td>${e.picks ? `<button class="expander" aria-expanded="false" aria-controls="wl-${i}">Picks</button>` : ""}</td></tr>
+        ${e.picks ? `<tr class="detail" id="wl-${i}" hidden><td colspan="9"><div class="table-scroll"><table class="data mini"><thead><tr><th>Public</th><th>Company</th><th>Who</th>${d.horizons.map((x) => `<th class="num">${esc(x.label)}</th>`).join("")}</tr></thead><tbody>${picks}</tbody></table></div></td></tr>` : ""}`;
+    }).join("")}</tbody>`;
+    wireExpanders(table);
+  };
+  segmented("wl-h", (f) => { h = f; draw(); });
+  draw();
+}
+
 // ---------------------------------------------------------------- UI plumbing
 function segmented(id, onChange) {
   const group = document.getElementById(id);
@@ -485,10 +520,11 @@ function setupTooltip() {
 (async function main() {
   setupTabs();
   setupTooltip();
-  const [status, funds, congress, insiders, overlap, bt] = await Promise.all(["status", "funds", "congress", "insiders", "overlap", "backtest"].map(load));
+  const [status, funds, congress, insiders, overlap, bt, wl] = await Promise.all(["status", "funds", "congress", "insiders", "overlap", "backtest", "watchlist"].map(load));
   renderStatus(status);
   renderOverlap(overlap);
   renderTrack(bt);
+  renderWatchlist(wl);
   renderFunds(funds);
   renderCongress(congress);
   renderInsiders(insiders);

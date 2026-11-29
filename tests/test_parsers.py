@@ -277,3 +277,36 @@ def test_backtest_flags_top_combo():
             {**_buy("insider", "CEO B", "XYZ", "2025-03-05", "2025-03-07"), "sub": "Chief Executive Officer"}]
     sigs = backtest.detect_signals(acts, {}, dt.date(2025, 1, 1), dt.date(2025, 12, 31))
     assert len(sigs) == 1 and sigs[0]["top"] is True
+
+
+# ---------------------------------------------------------------- watchlist
+
+import watchlist  # noqa: E402
+
+
+def _row(g, who, key, traded, known, sub=""):
+    return {"g": g, "id": f"{g}:{who}", "who": who, "sub": sub, "ticker": key, "name": key, "co": key, "key": key,
+            "dir": "buy", "start": traded, "end": traded, "value": 1, "known": known}
+
+
+def test_watchlist_only_counts_events_after_start():
+    rows = [_row("congress", "John Fetterman", "XYZ", "2026-10-01", "2026-10-20"),      # before start
+            _row("congress", "John Fetterman", "ABC", "2026-11-25", "2026-12-05"),      # after start
+            _row("congress", "John Fetterman", "ABC", "2026-12-10", "2026-12-20")]      # cooldown
+    entry = {"id": "f", "type": "person", "who": "John Fetterman", "since": "2026-11-29"}
+    ev = watchlist.new_events(entry, rows, [])
+    assert [e["ticker"] for e in ev] == ["ABC"]
+
+
+def test_watchlist_combo_types():
+    rows = [_row("fund", "Warren Buffett / Greg Abel", "ABC", "2026-10-01", "2027-02-14"),
+            _row("congress", "John Fetterman", "ABC", "2026-12-01", "2026-12-20"),
+            _row("insider", "Jane CEO", "ABC", "2026-12-03", "2026-12-05", sub="Chief Executive Officer"),
+            _row("insider", "Joe VP", "DEF", "2026-12-03", "2026-12-05", sub="Vice President")]
+    rows[0]["start"], rows[0]["end"] = "2026-10-01", "2026-12-31"                         # quarter-long 13F move
+    pair = {"id": "p", "type": "pair", "a": "Warren Buffett / Greg Abel", "b": "John Fetterman", "since": "2026-11-29"}
+    pe = {"id": "e", "type": "person_exec", "who": "John Fetterman", "since": "2026-11-29"}
+    top = {"id": "t", "type": "top_combo", "since": "2026-11-29"}
+    assert [e["date"] for e in watchlist.new_events(pair, rows, [])] == ["2027-02-14"]    # when the 13F made it public
+    assert [e["date"] for e in watchlist.new_events(pe, rows, [])] == ["2026-12-20"]
+    assert len(watchlist.new_events(top, rows, [])) == 1                                  # VP at DEF doesn't count

@@ -19,6 +19,7 @@ import fetch_13f
 import fetch_congress
 import fetch_insiders
 import overlap
+import watchlist
 from common import CACHE_DIR, DATA_DIR, iso, read_json, setup_logging, utcnow, write_json
 
 log = logging.getLogger("run_all")
@@ -28,7 +29,8 @@ SOURCES = {
     "congress": fetch_congress.run,
     "insiders": fetch_insiders.run,
     "overlap": overlap.run,          # combines the others' actions
-    "backtest": backtest.run,        # runs last: replays 2 years of signals vs the S&P 500
+    "backtest": backtest.run,        # replays 2 years of signals vs the S&P 500
+    "watchlist": watchlist.run,      # forward-only tracking of chosen people/pairs
 }
 
 
@@ -54,6 +56,9 @@ def validate(name: str, d: dict, prev: dict | None) -> str | None:
     elif name == "backtest":
         if not d.get("counts", {}).get("priced"):
             return "no priced signals"
+    elif name == "watchlist":
+        if not d.get("entries"):
+            return "no watchlist entries"
     return None
 
 

@@ -1,0 +1,253 @@
+{
+ "generated_at": "2026-11-29T20:34:12+00:00",
+ "asof": "2026-11-29",
+ "horizons": [
+  {
+   "key": "1m",
+   "days": 30,
+   "label": "1 month"
+  },
+  {
+   "key": "3m",
+   "days": 91,
+   "label": "3 months"
+  },
+  {
+   "key": "6m",
+   "days": 182,
+   "label": "6 months"
+  },
+  {
+   "key": "12m",
+   "days": 365,
+   "label": "12 months"
+  }
+ ],
+ "entries": [
+  {
+   "id": "klarman",
+   "type": "person",
+   "label": "Seth Klarman (Baupost)",
+   "why": "Only individual whose picks beat the S&P 500 in both of the past 2 years (luck can't be ruled out).",
+   "since": "2026-11-29",
+   "picks": 0,
+   "stats": {
+    "1m": {
+     "n": 0
+    },
+    "3m": {
+     "n": 0
+    },
+    "6m": {
+     "n": 0
+    },
+    "12m": {
+     "n": 0
+    }
+   },
+   "so_far": {
+    "n": 0,
+    "avg": null,
+    "beating": 0
+   },
+   "events": []
+  },
+  {
+   "id": "fetterman",
+   "type": "person",
+   "label": "John Fetterman",
+   "why": "Requested. Only 6 buys in the past 2 years: too few to judge.",
+   "since": "2026-11-29",
+   "picks": 0,
+   "stats": {
+    "1m": {
+     "n": 0
+    },
+    "3m": {
+     "n": 0
+    },
+    "6m": {
+     "n": 0
+    },
+    "12m": {
+     "n": 0
+    }
+   },
+   "so_far": {
+    "n": 0,
+    "avg": null,
+    "beating": 0
+   },
+   "events": []
+  },
+  {
+   "id": "berkshire",
+   "type": "person",
+   "label": "Berkshire Hathaway",
+   "why": "Requested. Past 2 years: 35% of buys beat the S&P 500 over 6 months (13F delays hurt).",
+   "since": "2026-11-29",
+   "picks": 0,
+   "stats": {
+    "1m": {
+     "n": 0
+    },
+    "3m": {
+     "n": 0
+    },
+    "6m": {
+     "n": 0
+    },
+    "12m": {
+     "n": 0
+    }
+   },
+   "so_far": {
+    "n": 0,
+    "avg": null,
+    "beating": 0
+   },
+   "events": []
+  },
+  {
+   "id": "berkshire-fetterman",
+   "type": "pair",
+   "label": "Berkshire + Fetterman, same stock",
+   "why": "Requested. Happened 3 times in the past 2 years.",
+   "since": "2026-11-29",
+   "picks": 0,
+   "stats": {
+    "1m": {
+     "n": 0
+    },
+    "3m": {
+     "n": 0
+    },
+    "6m": {
+     "n": 0
+    },
+    "12m": {
+     "n": 0
+    }
+   },
+   "so_far": {
+    "n": 0,
+    "avg": null,
+    "beating": 0
+   },
+   "events": []
+  },
+  {
+   "id": "fetterman-ceo",
+   "type": "person_exec",
+   "label": "Fetterman + company CEO/CFO/President",
+   "why": "Requested. Never happened in the past 2 years.",
+   "since": "2026-11-29",
+   "picks": 0,
+   "stats": {
+    "1m": {
+     "n": 0
+    },
+    "3m": {
+     "n": 0
+    },
+    "6m": {
+     "n": 0
+    },
+    "12m": {
+     "n": 0
+    }
+   },
+   "so_far": {
+    "n": 0,
+    "avg": null,
+    "beating": 0
+   },
+   "events": []
+  },
+  {
+   "id": "druckenmiller-ceo",
+   "type": "person_exec",
+   "label": "Druckenmiller + company CEO/CFO/President",
+   "why": "Past 2 years: 70% beat the S&P 500 over 6 months (10 cases), but lagged over 12 months.",
+   "since": "2026-11-29",
+   "picks": 0,
+   "stats": {
+    "1m": {
+     "n": 0
+    },
+    "3m": {
+     "n": 0
+    },
+    "6m": {
+     "n": 0
+    },
+    "12m": {
+     "n": 0
+    }
+   },
+   "so_far": {
+    "n": 0,
+    "avg": null,
+    "beating": 0
+   },
+   "events": []
+  },
+  {
+   "id": "soros-ceo",
+   "type": "person_exec",
+   "label": "Soros Fund + company CEO/CFO/President",
+   "why": "Past 2 years: 64 cases, 56% beat the S&P 500 over 6 months.",
+   "since": "2026-11-29",
+   "picks": 0,
+   "stats": {
+    "1m": {
+     "n": 0
+    },
+    "3m": {
+     "n": 0
+    },
+    "6m": {
+     "n": 0
+    },
+    "12m": {
+     "n": 0
+    }
+   },
+   "so_far": {
+    "n": 0,
+    "avg": null,
+    "beating": 0
+   },
+   "events": []
+  },
+  {
+   "id": "top-combo",
+   "type": "top_combo",
+   "label": "★ Top combo: any member of Congress + company CEO/CFO/President",
+   "why": "The backtest's best combination: typical pick beat the S&P 500 over 12 months in both years.",
+   "since": "2026-11-29",
+   "picks": 0,
+   "stats": {
+    "1m": {
+     "n": 0
+    },
+    "3m": {
+     "n": 0
+    },
+    "6m": {
+     "n": 0
+    },
+    "12m": {
+     "n": 0
+    }
+   },
+   "so_far": {
+    "n": 0,
+    "avg": null,
+    "beating": 0
+   },
+   "events": []
+  }
+ ],
+ "errors": []
+}
