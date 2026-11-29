@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T16:14:57+00:00",
+ "generated_at": "2026-11-29T17:10:52+00:00",
  "asof": "2026-11-29",
  "window_days": 30,
  "coverage": {
@@ -7,7 +7,7 @@
   "to": "2026-11-28",
   "days": 29
  },
- "history_from": "2026-10-30",
+ "history_from": "2026-10-01",
  "top_all": [
   {
    "owner": "Harrison Street Real Assets Fund LLC",
@@ -596,5 +596,5 @@
  "sales_in_window": 2698,
  "errors": [],
  "notes": [],
- "requests": 9232
+ "requests": 8880
 }

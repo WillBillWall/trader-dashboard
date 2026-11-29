@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T16:23:53+00:00",
+ "generated_at": "2026-11-29T16:51:22+00:00",
  "asof": "2026-11-29",
  "method": {
   "window_days": 365,
@@ -3007,5 +3007,5 @@
  "price_lookups": 654,
  "price_failures": 4,
  "errors": [],
- "requests": 585
+ "requests": 4
 }
