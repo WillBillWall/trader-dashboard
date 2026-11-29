@@ -1,0 +1,22 @@
+Description:           Daily Index of EDGAR Dissemination Feed by Form Type
+Last Data Received:    Nov 25, 2026
+Comments:              webmaster@sec.gov
+Anonymous FTP:         ftp://ftp.sec.gov/edgar/
+ 
+ 
+ 
+ 
+Form Type   Company Name                                                  CIK
+      Date Filed  File Name
+---------------------------------------------------------------------------------------------------------------------------------------------
+1-A              TV Channels Network Inc.                                      1952670     20261125    edgar/data/1952670/0001952670-26-000026.txt                                                
+1-U              Arrived Debt Fund, LLC                                        2007995     20261125    edgar/data/2007995/0002007995-26-000035.txt                                                
+1-U              Arrived Homes 3, LLC                                          1962723     20261125    edgar/data/1962723/0001962723-26-000031.txt                                                
+1-U              Arrived Homes 4, LLC                                          2015697     20261125    edgar/data/2015697/0002015697-26-000046.txt                                                
+1-U              Arrived Homes 5, LLC                                          2032732     20261125    edgar/data/2032732/0002032732-26-000035.txt                                                
+1-U              Arrived Homes, LLC                                 4                10X Capital Management, LLC                                   1457247     20261125    edgar/data/1457247/0001493152-26-054288.txt                                                
+4                10X Fund, L.P.                                                1453356     20261125    edgar/data/1453356/0001493152-26-054288.txt                                                
+4                10x Genomics, Inc.                                            1770787     20261125    edgar/data/1770787/0001610717-26-000469.txt                                                
+4                10x Genomics, Inc.                                            1770787     20261125    edgar/data/1770787/0001610717-26-000470.txt                                                
+4                10x Genomics, Inc.                                            1770787     20261125    edgar/data/1770787/0001610717-26-000471.txt                                                
+4                10x Genomics, Inc.                                            1770787     20261125    edgar/data/1770787/0001610717-26-000472.txt                                                

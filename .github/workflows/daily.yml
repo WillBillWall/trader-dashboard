@@ -1,0 +1,64 @@
+name: Daily data update
+
+on:
+  schedule:
+    # 11:17 UTC every day (~6 AM US Eastern), after EDGAR's overnight index is published.
+    - cron: "17 11 * * *"
+  workflow_dispatch:
+    inputs:
+      sources:
+        description: "Sources to refresh (blank = all): funds congress insiders"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Parser tests (stop before touching data if parsing is broken)
+        run: python -m pytest -q
+
+      - name: Fetch data
+        id: fetch
+        continue-on-error: true
+        env:
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+          OPENFIGI_API_KEY: ${{ secrets.OPENFIGI_API_KEY }}
+        run: python scripts/run_all.py ${{ github.event.inputs.sources }}
+
+      - name: Commit updated data
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data data/cache
+          if git diff --cached --quiet; then
+            echo "No data changes."
+          else
+            git commit -m "Data update $(date -u +%Y-%m-%d)"
+            for i in 1 2 3; do git pull --rebase && git push && break || sleep 15; done
+          fi
+
+      - name: Report failure (GitHub e-mails the repo owner)
+        if: steps.fetch.outcome == 'failure'
+        run: |
+          echo "::error::One or more sources failed or returned warnings. See docs/data/status.json and the Fetch data log."
+          exit 1

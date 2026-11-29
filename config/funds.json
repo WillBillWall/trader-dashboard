@@ -1,0 +1,15 @@
+{
+  "_comment": "Curated list of managers with long public track records. Edit freely: cik is the SEC filer ID (search https://www.sec.gov/edgar/search). Order here is the order shown on the dashboard.",
+  "funds": [
+    {"cik": 1067983, "manager": "Warren Buffett / Greg Abel", "firm": "Berkshire Hathaway", "note": "The benchmark long-term compounder; Abel became CEO in 2026, Buffett remains chairman."},
+    {"cik": 1536411, "manager": "Stanley Druckenmiller", "firm": "Duquesne Family Office", "note": "Ran Duquesne Capital for 30 years without a losing year; now manages family money."},
+    {"cik": 1656456, "manager": "David Tepper", "firm": "Appaloosa", "note": "Distressed-debt and macro investor with one of the best hedge-fund records since 1993."},
+    {"cik": 1061768, "manager": "Seth Klarman", "firm": "Baupost Group", "note": "Deep-value investor; author of Margin of Safety."},
+    {"cik": 1709323, "manager": "Li Lu", "firm": "Himalaya Capital", "note": "Concentrated value investor; managed part of Charlie Munger's family fortune."},
+    {"cik": 1103804, "manager": "Andreas Halvorsen", "firm": "Viking Global", "note": "One of the most successful 'Tiger Cub' long/short funds."},
+    {"cik": 1029160, "manager": "Soros Fund Management", "firm": "Soros Fund Management", "note": "George Soros's family office (Quantum Fund heritage); CIO Dawn Fitzpatrick."},
+    {"cik": 1791786, "manager": "Paul Singer", "firm": "Elliott Investment Management", "note": "Activist and multi-strategy fund with very few losing years since 1977."},
+    {"cik": 1040273, "manager": "Dan Loeb", "firm": "Third Point", "note": "Event-driven activist investor."},
+    {"cik": 1135730, "manager": "Philippe Laffont", "firm": "Coatue Management", "note": "Technology-focused 'Tiger Cub' fund."}
+  ]
+}

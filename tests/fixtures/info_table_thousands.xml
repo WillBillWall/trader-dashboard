@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<informationTable xmlns="http://www.sec.gov/edgar/document/thirteenf/informationtable">
+<infoTable><nameOfIssuer>Amazon Com Inc</nameOfIssuer><titleOfClass>COM</titleOfClass><cusip>023135106</cusip><value>192493</value><shrsOrPrnAmt><sshPrnamt>772600</sshPrnamt><sshPrnamtType>SH</sshPrnamtType></shrsOrPrnAmt><investmentDiscretion>DFND</investmentDiscretion></infoTable>
+<infoTable><nameOfIssuer>Adma Biologics Inc</nameOfIssuer><titleOfClass>COM</titleOfClass><cusip>000899104</cusip><value>22194</value><shrsOrPrnAmt><sshPrnamt>2212810</sshPrnamt><sshPrnamtType>SH</sshPrnamtType></shrsOrPrnAmt><investmentDiscretion>DFND</investmentDiscretion></infoTable>
+<infoTable><nameOfIssuer>Agnico Eagle Mines Ltd</nameOfIssuer><titleOfClass>COM</titleOfClass><cusip>008474108</cusip><value>42345</value><shrsOrPrnAmt><sshPrnamt>231050</sshPrnamt><sshPrnamtType>SH</sshPrnamtType></shrsOrPrnAmt><investmentDiscretion>DFND</investmentDiscretion></infoTable>
+</informationTable>

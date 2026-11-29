@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Top Traders Tracker</title>
+<meta name="description" content="Daily-updated tracker of what top hedge-fund managers, members of Congress and corporate insiders are buying and selling, from official SEC and House disclosures.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23257de0'/%3E%3Cpath d='M7 22l6-7 5 4 7-9' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>Top Traders Tracker</h1>
+      <p class="sub">What top hedge funds, members of Congress and company insiders are trading, from official public disclosures. Updated daily.</p>
+    </div>
+    <div id="status" class="status-row" aria-live="polite"></div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Sections">
+    <button role="tab" id="t-funds" aria-controls="tab-funds" aria-selected="true">Hedge funds</button>
+    <button role="tab" id="t-congress" aria-controls="tab-congress" aria-selected="false">Congress</button>
+    <button role="tab" id="t-insiders" aria-controls="tab-insiders" aria-selected="false">Insiders</button>
+    <button role="tab" id="t-about" aria-controls="tab-about" aria-selected="false">Method &amp; status</button>
+  </nav>
+
+  <main>
+    <section id="tab-funds" role="tabpanel" aria-labelledby="t-funds">
+      <p class="lede" id="funds-lede"></p>
+      <div id="funds" class="cards"><p class="muted">Loading…</p></div>
+    </section>
+
+    <section id="tab-congress" role="tabpanel" aria-labelledby="t-congress" hidden>
+      <p class="lede" id="congress-lede"></p>
+      <div class="panel">
+        <h2>Top 10 by stock-picking results</h2>
+        <p class="muted small" id="congress-method"></p>
+        <div class="table-scroll"><table class="data" id="congress-board"></table></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Latest disclosed trades</h2>
+          <div class="seg" role="group" aria-label="Filter trades" id="congress-filter">
+            <button aria-pressed="true" data-f="all">All</button>
+            <button aria-pressed="false" data-f="Purchase">Buys</button>
+            <button aria-pressed="false" data-f="Sale">Sells</button>
+          </div>
+        </div>
+        <div class="table-scroll"><table class="data" id="congress-latest"></table></div>
+      </div>
+    </section>
+
+    <section id="tab-insiders" role="tabpanel" aria-labelledby="t-insiders" hidden>
+      <p class="lede" id="insiders-lede"></p>
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Top 10 insider purchases</h2>
+          <div class="seg" role="group" aria-label="Who to include" id="insider-filter">
+            <button aria-pressed="true" data-f="exec">Officers &amp; directors</button>
+            <button aria-pressed="false" data-f="all">Everyone</button>
+          </div>
+        </div>
+        <p class="muted small" id="insiders-method"></p>
+        <div class="table-scroll"><table class="data" id="insiders-top"></table></div>
+      </div>
+      <div class="panel">
+        <h2>Cluster buys <span class="muted small">(3+ insiders buying the same company)</span></h2>
+        <div class="table-scroll"><table class="data" id="insiders-clusters"></table></div>
+      </div>
+    </section>
+
+    <section id="tab-about" role="tabpanel" aria-labelledby="t-about" hidden>
+      <div class="panel prose">
+        <h2>Data status</h2>
+        <div class="table-scroll"><table class="data" id="status-table"></table></div>
+      </div>
+      <div class="panel prose">
+        <h2>How it works</h2>
+        <h3>Hedge funds (SEC Form 13F)</h3>
+        <p>Funds managing over $100M must report their US stock holdings within 45 days of each quarter end. We compare each manager's latest 13F with the previous quarter. "Est. $" is the change in shares × the quarter-end price. 13Fs show long US positions only: no shorts, cash, bonds or foreign stocks. The manager list is hand-picked for long public track records; edit <code>config/funds.json</code> to change it.</p>
+        <h3>Congress (STOCK Act)</h3>
+        <p>House members must report trades over $1,000 within 45 days. Reports come from the House Clerk. Amounts are disclosed as ranges, so we use the midpoint. Members are ranked by the <b>money-weighted return of their stock purchases minus the S&amp;P 500 (SPY)</b> over the same period. Each buy is measured from the trade date for up to 12 months. Only buys at least 30 days old count, and a member needs 5 or more of them to rank. This is an estimate, not an audited return. Hand-written (scanned) filings can't be read automatically and are skipped. Senate trades are not included yet.</p>
+        <h3>Insiders (SEC Form 4)</h3>
+        <p>Officers, directors and 10%+ owners must report trades within 2 business days. We read every Form 4 filed each day and keep <b>open-market purchases</b> (code "P"), which is when insiders spend their own money. Pre-planned 10b5-1 trades are excluded. "Since buy" compares the latest price with their average purchase price.</p>
+        <h3>Reliability</h3>
+        <p>Each source updates on its own. If one fails, the last good data stays up and its badge above turns amber or red. Prices come from Yahoo Finance and are used only for estimates.</p>
+        <h3>Not investment advice</h3>
+        <p>All of this data is public and delayed: by days for insiders, weeks for Congress and up to 4½ months for 13Fs. Past results don't predict future returns.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="foot muted small">Sources: SEC EDGAR, Office of the Clerk of the U.S. House, OpenFIGI, Yahoo Finance, unitedstates/congress-legislators. <span id="gen"></span></footer>
+</div>
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

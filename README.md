@@ -1,0 +1,49 @@
+# Top Traders Tracker
+
+A self-updating dashboard showing what top hedge-fund managers, members of Congress and
+company insiders are trading, built from official public disclosures. A GitHub Actions
+job refreshes the data every day and GitHub Pages serves the page.
+
+| Section | Source | Delay | "Top 10" means |
+|---|---|---|---|
+| Hedge funds | SEC Form 13F (EDGAR) | quarterly, ≤45 days after quarter end | 10 hand-picked managers with long track records (`config/funds.json`) |
+| Congress | House Clerk STOCK Act reports (PDF) | ≤45 days after the trade | best money-weighted return of stock purchases vs the S&P 500, last 12 months |
+| Insiders | SEC Form 4 (EDGAR) | ≤2 business days | largest open-market purchases, last 30 days |
+
+## One-time setup
+
+1. **Enable Pages:** Settings → Pages → Source *Deploy from a branch* → `main` / `docs`.
+2. **SEC contact (recommended):** Settings → Secrets and variables → Actions → *Variables* →
+   add `SEC_USER_AGENT`, for example `Jane Doe jane@example.com`. The SEC asks automated tools to
+   identify themselves; without this a placeholder is used.
+3. **Optional:** add an `OPENFIGI_API_KEY` *secret* (free at openfigi.com) to speed up ticker lookups.
+4. **First run:** Actions → *Daily data update* → *Run workflow*. The first run backfills 30 days
+   of insider filings and takes about an hour. Later runs take a few minutes.
+
+## Reliability
+
+- Each source runs on its own. If one fails, the last good data stays up.
+- New data is checked before it replaces the old files.
+- `docs/data/status.json` records every run, and the page shows a status badge for each source.
+- When a run fails, the workflow fails too, and GitHub e-mails the repo owner.
+- Parser tests run against real filing samples before any data is touched.
+- Downloaded and parsed filings are cached in `data/cache/`, so a daily run fetches only what's new.
+- The bot commits data daily, which also keeps GitHub from switching off the schedule
+  (it does that after 60 days without repository activity).
+
+## Run locally
+
+```bash
+pip install -r requirements.txt
+python -m pytest -q
+python scripts/run_all.py            # or: python scripts/run_all.py funds
+python -m http.server -d docs 8000   # open http://localhost:8000
+```
+
+## Limits
+
+- 13F: long US stock positions only, reported once a quarter.
+- Congress: House only. Amounts are ranges. Scanned paper filings are skipped (they are counted in
+  `congress.json` → `stats.scanned`).
+- Prices come from Yahoo Finance's public chart endpoint and are used only for estimates.
+- This is not investment advice.

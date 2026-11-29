@@ -1,0 +1,32 @@
+{
+ "sources": {
+  "funds": {
+   "last_attempt": "2026-11-29T11:49:35+00:00",
+   "ok": true,
+   "last_success": "2026-11-29T11:49:35+00:00",
+   "error": null,
+   "warnings": [],
+   "notes": [],
+   "seconds": 6
+  },
+  "congress": {
+   "last_attempt": "2026-11-29T11:49:41+00:00",
+   "ok": true,
+   "last_success": "2026-11-29T11:49:41+00:00",
+   "error": null,
+   "warnings": [],
+   "notes": [],
+   "seconds": 165
+  },
+  "insiders": {
+   "last_attempt": "2026-11-29T11:53:49+00:00",
+   "ok": true,
+   "last_success": "2026-11-29T11:53:49+00:00",
+   "error": null,
+   "warnings": [],
+   "notes": [],
+   "seconds": 8
+  }
+ },
+ "generated_at": "2026-11-29T11:53:57+00:00"
+}

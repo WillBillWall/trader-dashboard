@@ -1,0 +1,4 @@
+requests==2.34.2
+pdfplumber==0.11.10
+pdfminer.six==20260107
+pytest==9.1.1
