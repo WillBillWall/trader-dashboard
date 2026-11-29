@@ -1,41 +1,41 @@
 {
  "sources": {
   "funds": {
-   "last_attempt": "2026-11-29T15:37:55+00:00",
+   "last_attempt": "2026-11-29T15:50:49+00:00",
    "ok": true,
-   "last_success": "2026-11-29T15:37:55+00:00",
+   "last_success": "2026-11-29T15:50:49+00:00",
    "error": null,
    "warnings": [],
    "notes": [],
-   "seconds": 146
+   "seconds": 5
   },
   "congress": {
-   "last_attempt": "2026-11-29T15:40:21+00:00",
+   "last_attempt": "2026-11-29T15:50:54+00:00",
    "ok": true,
-   "last_success": "2026-11-29T15:40:21+00:00",
+   "last_success": "2026-11-29T15:50:54+00:00",
    "error": null,
    "warnings": [],
    "notes": [],
-   "seconds": 232
+   "seconds": 231
   },
   "insiders": {
-   "last_attempt": "2026-11-29T15:44:13+00:00",
+   "last_attempt": "2026-11-29T15:54:45+00:00",
    "ok": true,
-   "last_success": "2026-11-29T15:44:13+00:00",
+   "last_success": "2026-11-29T15:54:45+00:00",
    "error": null,
    "warnings": [],
    "notes": [],
-   "seconds": 278
+   "seconds": 1212
   },
   "overlap": {
-   "last_attempt": "2026-11-29T15:48:52+00:00",
+   "last_attempt": "2026-11-29T16:14:57+00:00",
    "ok": true,
-   "last_success": "2026-11-29T15:48:52+00:00",
+   "last_success": "2026-11-29T16:14:57+00:00",
    "error": null,
    "warnings": [],
    "notes": [],
-   "seconds": 1
+   "seconds": 0
   }
  },
- "generated_at": "2026-11-29T15:48:52+00:00"
+ "generated_at": "2026-11-29T16:14:57+00:00"
 }
