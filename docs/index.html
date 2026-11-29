@@ -80,7 +80,7 @@
         <h3>Hedge funds (SEC Form 13F)</h3>
         <p>Funds managing over $100M must report their US stock holdings within 45 days of each quarter end. We compare each manager's latest 13F with the previous quarter. "Est. $" is the change in shares × the quarter-end price. 13Fs show long US positions only: no shorts, cash, bonds or foreign stocks. The manager list is hand-picked for long public track records; edit <code>config/funds.json</code> to change it.</p>
         <h3>Congress (STOCK Act)</h3>
-        <p>House members must report trades over $1,000 within 45 days. Reports come from the House Clerk. Amounts are disclosed as ranges, so we use the midpoint. Members are ranked by the <b>money-weighted return of their stock purchases minus the S&amp;P 500 (SPY)</b> over the same period. Each buy is measured from the trade date for up to 12 months. Only buys at least 30 days old count, and a member needs 5 or more of them to rank. This is an estimate, not an audited return. Hand-written (scanned) filings can't be read automatically and are skipped. Senate trades are not included yet.</p>
+        <p>Members of Congress must report trades over $1,000 within 45 days. House reports come from the House Clerk and Senate reports from the Senate's eFD system. Amounts are disclosed as ranges, so we use the midpoint. Members are ranked by the <b>money-weighted return of their stock purchases minus the S&amp;P 500 (SPY)</b> over the same period. Each buy is measured from the trade date for up to 12 months. Only buys at least 30 days old count, and a member needs 5 or more of them to rank. This is an estimate, not an audited return. Hand-written (scanned) filings can't be read automatically and are skipped. Amended reports are de-duplicated.</p>
         <h3>Insiders (SEC Form 4)</h3>
         <p>Officers, directors and 10%+ owners must report trades within 2 business days. We read every Form 4 filed each day and keep <b>open-market purchases</b> (code "P"), which is when insiders spend their own money. Pre-planned 10b5-1 trades are excluded. "Since buy" compares the latest price with their average purchase price.</p>
         <h3>Reliability</h3>
@@ -90,7 +90,7 @@
       </div>
     </section>
   </main>
-  <footer class="foot muted small">Sources: SEC EDGAR, Office of the Clerk of the U.S. House, OpenFIGI, Yahoo Finance, unitedstates/congress-legislators. <span id="gen"></span></footer>
+  <footer class="foot muted small">Sources: SEC EDGAR, Office of the Clerk of the U.S. House, U.S. Senate eFD, OpenFIGI, Yahoo Finance, unitedstates/congress-legislators. <span id="gen"></span></footer>
 </div>
 <div id="tip" class="tip" role="tooltip" hidden></div>
 <script src="app.js"></script>

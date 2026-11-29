@@ -7,6 +7,7 @@ purchases over the last 12 months (estimated; amounts are disclosed as ranges).
 from __future__ import annotations
 
 import csv
+import html
 import datetime as dt
 import io
 import logging
@@ -151,7 +152,7 @@ def house_index(http: Http, year: int) -> list[dict]:
 
 
 def load_legislators(http: Http) -> list[dict]:
-    """Current House members: state, district, party, last name, official name."""
+    """Current members: chamber, state, district, party, names."""
     try:
         people = http.get(LEGISLATORS_URL).json()
     except (HttpError, ValueError) as e:
@@ -160,13 +161,134 @@ def load_legislators(http: Http) -> list[dict]:
     out = []
     for p in people:
         term = p["terms"][-1]
-        if term.get("type") == "rep":
+        if term.get("type") in ("rep", "sen"):
+            n = p["name"]
             out.append({
+                "chamber": "House" if term["type"] == "rep" else "Senate",
                 "state": term["state"], "district": int(term.get("district") or 0),
-                "party": (term.get("party") or "")[:1], "last": p["name"].get("last", ""),
-                "name": p["name"].get("official_full") or f"{p['name'].get('first', '')} {p['name'].get('last', '')}",
+                "party": (term.get("party") or "")[:1], "last": n.get("last", ""),
+                "first": n.get("first", ""), "nickname": n.get("nickname", ""),
+                "name": n.get("official_full") or f"{n.get('first', '')} {n.get('last', '')}",
             })
     return out
+
+
+def match_senator(legislators: list[dict], first: str, last: str) -> dict | None:
+    cands = [p for p in legislators if p["chamber"] == "Senate" and _norm(p["last"]) == _norm(last)]
+    if len(cands) > 1:
+        f = _norm(first)
+        cands = [p for p in cands if f and (_norm(p["first"]).startswith(f[:3]) or _norm(p["nickname"]).startswith(f[:3]))]
+    return cands[0] if len(cands) == 1 else None
+
+
+# ---------------------------------------------------------------- Senate (eFD)
+# The Senate site requires accepting its terms on each visit: the data may not be
+# used for commercial purposes, credit ratings or soliciting money. The owner of
+# this dashboard confirmed it is for personal, non-commercial use.
+
+SENATE = "https://efdsearch.senate.gov"
+SENATE_CACHE_FILE = CACHE_DIR / "senate_ptrs.json"
+SENATE_TYPES = {"Purchase": "Purchase", "Sale (Full)": "Sale", "Sale (Partial)": "Sale (partial)",
+                "Sale": "Sale", "Exchange": "Exchange"}
+SENATE_ASSET_TYPES = {"Stock": "ST", "Stock Option": "OP", "Corporate Bond": "CS", "Municipal Security": "GS",
+                      "Mutual Fund": "MF", "Other Securities": "OT", "Cryptocurrency": "CT", "Non-Public Stock": "OT"}
+
+
+def _cell(s: str) -> str:
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
+
+
+def parse_senate_ptr(page: str) -> list[dict]:
+    body = re.search(r"<tbody>(.*?)</tbody>", page, re.S)
+    if not body:
+        return []
+    out = []
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", body.group(1), re.S):
+        cells = [_cell(td) for td in re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S)]
+        if len(cells) < 8:
+            continue
+        _, tx_date, owner, ticker, asset, atype, ttype, amount = cells[:8]
+        low, high = parse_amount(amount)
+        ticker = ticker.strip().upper()
+        out.append({
+            "owner": owner or "Self", "asset": asset,
+            "ticker": ticker.replace("/", ".") if re.match(r"^[A-Z][A-Z0-9./\-]{0,9}$", ticker) else None,
+            "asset_type": SENATE_ASSET_TYPES.get(atype, "OT"),
+            "type": SENATE_TYPES.get(ttype, ttype), "tx_date": iso(parse_date(tx_date)), "notified": None,
+            "amount_low": low, "amount_high": high, "amount_text": amount,
+        })
+    return out
+
+
+class SenateClient:
+    def __init__(self):
+        self.http = Http(BROWSER_USER_AGENT, min_interval=0.5)
+        self.ready = False
+
+    def _agree(self):
+        r = self.http.get(f"{SENATE}/search/home/")
+        tok = re.search(r'name="csrfmiddlewaretoken" value="([^"]+)"', r.text)
+        if not tok:
+            raise HttpError("Senate eFD: agreement form not found")
+        self.http.post(f"{SENATE}/search/home/", data={"prohibition_agreement": "1", "csrfmiddlewaretoken": tok[1]},
+                       headers={"Referer": f"{SENATE}/search/home/"})
+        self.ready = True
+
+    def search_ptrs(self, since: dt.date) -> list[dict]:
+        if not self.ready:
+            self._agree()
+        rows, start = [], 0
+        while True:
+            csrf = self.http.session.cookies.get("csrftoken", "")
+            data = {"start": str(start), "length": "100", "report_types": "[11]", "filer_types": "[]",
+                    "submitted_start_date": since.strftime("%m/%d/%Y 00:00:00"), "submitted_end_date": "",
+                    "candidate_state": "", "senator_state": "", "office_id": "", "first_name": "",
+                    "last_name": "", "csrfmiddlewaretoken": csrf}
+            j = self.http.post(f"{SENATE}/search/report/data/", data=data,
+                               headers={"Referer": f"{SENATE}/search/", "X-CSRFToken": csrf}).json()
+            for first, last, office, link, filed in j.get("data", []):
+                m = re.search(r'href="([^"]+)"', link)
+                if not m:
+                    continue
+                rows.append({"first": first.strip(), "last": last.strip(), "office": office,
+                             "path": m[1], "filed": iso(parse_date(filed)),
+                             "doc_id": m[1].rstrip("/").rsplit("/", 1)[-1],
+                             "paper": "/paper/" in m[1], "title": _cell(link)})
+            start += 100
+            if start >= int(j.get("recordsTotal", 0)) or not j.get("data"):
+                return rows
+
+    def report(self, path: str) -> str:
+        r = self.http.get(f"{SENATE}{path}")
+        if "prohibition_agreement" in r.text:          # session expired: agree again once
+            self._agree()
+            r = self.http.get(f"{SENATE}{path}")
+        return r.text
+
+
+def senate_trades(asof: dt.date, cutoff: dt.date) -> tuple[list[dict], list[dict]]:
+    """Returns (index rows, cache) for Senate PTRs filed since cutoff."""
+    client = SenateClient()
+    index = client.search_ptrs(cutoff)
+    cache = read_json(SENATE_CACHE_FILE, {}) or {}
+    for r in index:
+        meta = {"first": r["first"], "last": r["last"], "filed": r["filed"], "path": r["path"], "title": r["title"]}
+        if cache.get(r["doc_id"], {}).get("v") == PARSER_VERSION:
+            cache[r["doc_id"]].update(meta)
+            continue
+        if r["paper"]:
+            cache[r["doc_id"]] = {"v": PARSER_VERSION, "status": "scanned", "trades": [], **meta}
+            continue
+        try:
+            trades = parse_senate_ptr(client.report(r["path"]))
+        except Exception as e:  # noqa: BLE001
+            log.warning("Senate PTR %s failed: %s", r["doc_id"], e)
+            continue
+        cache[r["doc_id"]] = {"v": PARSER_VERSION, "status": "ok" if trades else "unparsed", "trades": trades, **meta}
+    keep = {r["doc_id"] for r in index}
+    cache = {k: v for k, v in cache.items() if k in keep}
+    write_json(SENATE_CACHE_FILE, cache, indent=None)
+    return index, cache
 
 
 def _norm(s: str) -> str:
@@ -186,7 +308,8 @@ def match_legislator(legislators: list[dict], state_dst: str, last: str) -> dict
     if not m:
         return None
     state, dist, ln = m[1], int(m[2]), _norm(last)
-    same_state = [p for p in legislators if p["state"] == state and _norm(p["last"]) == ln]
+    same_state = [p for p in legislators if p.get("chamber", "House") == "House"
+                  and p["state"] == state and _norm(p["last"]) == ln]
     exact = [p for p in same_state if p["district"] == dist]
     if exact:
         return exact[0]
@@ -285,11 +408,28 @@ def run(previous: dict | None = None) -> dict:
             all_trades.append({**t, "member": member, "chamber": "House", "state_dst": r["state_dst"],
                                "party": party, "filed": r["filed"], "doc_id": r["doc_id"],
                                "url": PDF_URL.format(year=r["year"], doc=r["doc_id"])})
+    stats["house_trades"] = len(all_trades)
+
+    # Senate: isolated so an outage there never costs the House data.
+    try:
+        senate_trades(asof, cutoff)
+    except Exception as e:  # noqa: BLE001
+        log.exception("Senate fetch failed")
+        errors.append(f"Senate site unavailable ({e}); using cached Senate filings")
+    for doc_id, c in (read_json(SENATE_CACHE_FILE, {}) or {}).items():
+        stats[f"senate_{c['status']}"] += 1
+        leg = match_senator(legislators, c.get("first", ""), c.get("last", ""))
+        member = leg["name"] if leg else f"{c.get('first', '')} {c.get('last', '')}".strip()
+        for t in c["trades"]:
+            all_trades.append({**t, "member": member, "chamber": "Senate",
+                               "state_dst": leg["state"] if leg else "", "party": leg["party"] if leg else None,
+                               "filed": c.get("filed"), "doc_id": doc_id, "url": f"{SENATE}{c.get('path', '')}"})
+    all_trades = dedupe_amendments(all_trades)
     stats["trades"] = len(all_trades)
 
     by_member: dict[str, list[dict]] = defaultdict(list)
     for t in all_trades:
-        by_member[f"{t['member']}|{t['state_dst']}"].append(t)
+        by_member[f"{t['member']}|{t['chamber']}|{t['state_dst']}"].append(t)
 
     since = asof - dt.timedelta(days=WINDOW_DAYS)
     prices = Prices()
@@ -304,7 +444,7 @@ def run(previous: dict | None = None) -> dict:
         trades_sorted = sorted(trades, key=lambda t: (t["tx_date"] or "", t["filed"] or ""), reverse=True)
         recent_window = [t for t in trades if (parse_date(t["tx_date"]) or dt.date.min) >= since]
         board.append({
-            "member": trades[0]["member"], "chamber": "House", "state_dst": trades[0]["state_dst"],
+            "member": trades[0]["member"], "chamber": trades[0]["chamber"], "state_dst": trades[0]["state_dst"],
             "party": trades[0]["party"], **s,
             "total_trades": len(recent_window),
             "est_volume": round(sum(midpoint(t) for t in recent_window)),
@@ -335,6 +475,20 @@ def run(previous: dict | None = None) -> dict:
         "stats": dict(stats), "price_lookups": prices.lookups, "price_failures": prices.failures,
         "errors": errors, "requests": http.request_count,
     }
+
+
+def dedupe_amendments(trades: list[dict]) -> list[dict]:
+    """Amended reports repeat the original's rows. Drop a trade identical to one
+    from a *different* filing by the same member (identical rows in one filing are kept)."""
+    first_doc: dict[tuple, str] = {}
+    out = []
+    for t in sorted(trades, key=lambda t: t.get("filed") or ""):
+        key = (t["member"], t["chamber"], t["tx_date"], t["ticker"] or t["asset"], t["type"], t["amount_text"], t["owner"])
+        doc = first_doc.setdefault(key, t["doc_id"])
+        if doc != t["doc_id"]:
+            continue
+        out.append(t)
+    return out
 
 
 def _slim(t: dict, with_member: bool = False) -> dict:

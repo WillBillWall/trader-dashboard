@@ -57,6 +57,23 @@ def test_member_matching():
     assert fc.clean_name("Richard Dean Dr", "McCormick") == "Richard Dean McCormick"
 
 
+def test_senate_ptr_html():
+    trades = fc.parse_senate_ptr((FIX / "senate_ptr.html").read_text())
+    assert len(trades) >= 3
+    t = trades[0]
+    assert (t["ticker"], t["asset_type"], t["type"], t["owner"]) == ("NVDA", "ST", "Purchase", "Self")
+    assert (t["amount_low"], t["amount_high"]) == (1001, 15000) and t["tx_date"] == "2026-11-05"
+
+
+def test_amendment_dedupe():
+    base = {"member": "A", "chamber": "Senate", "tx_date": "2026-11-05", "ticker": "NVDA", "asset": "",
+            "type": "Purchase", "amount_text": "$1,001 - $15,000", "owner": "Self"}
+    trades = [{**base, "doc_id": "orig", "filed": "2026-11-10"}, {**base, "doc_id": "orig", "filed": "2026-11-10"},
+              {**base, "doc_id": "amend", "filed": "2026-11-20"}]
+    out = fc.dedupe_amendments(trades)
+    assert len(out) == 2 and {t["doc_id"] for t in out} == {"orig"}
+
+
 def test_amounts():
     assert fc.parse_amount("$1,001 - $15,000") == (1001, 15000)
     assert fc.parse_amount("Over $50,000,000") == (50000000, None)

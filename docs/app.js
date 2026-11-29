@@ -127,6 +127,8 @@ function divBar(v, max) {
   const w = Math.min(Math.abs(v) / max, 1) * 50;
   return `<span class="div-track"><span class="${v >= 0 ? "pos" : "neg"}" style="width:${w}%"></span></span>`;
 }
+const seat = (x) => (x.chamber === "Senate" ? `Sen. ${esc(x.state_dst || "")}` : esc(x.state_dst));
+const docLabel = (x) => (x.chamber === "Senate" ? "Report ↗" : "PDF ↗");
 function tradeType(t) {
   const buy = t.type === "Purchase";
   const sell = (t.type || "").startsWith("Sale");
@@ -141,17 +143,17 @@ function renderCongress(d) {
   if (!d) { board.innerHTML = `<tr><td class="muted">Congress data is not available yet.</td></tr>`; return; }
   const m = d.method;
   document.getElementById("congress-lede").textContent =
-    `US House members' stock trades from STOCK Act disclosures (filed up to 45 days after the trade). ${d.qualified_members ?? "—"} members had enough stock purchases to be ranked.`;
+    `Stock trades by members of the House and Senate from STOCK Act disclosures (filed up to 45 days after the trade). ${d.qualified_members ?? "—"} members had enough stock purchases to be ranked.`;
   document.getElementById("congress-method").textContent =
     `Ranked by money-weighted return of disclosed stock purchases minus the S&P 500 (SPY) over the same period. Purchases from the last ${m.window_days} days, at least ${m.min_hold_days} days old, held up to ${m.max_hold_days} days; minimum ${m.min_scored} purchases. Estimates only: amounts are disclosed as ranges.${d.leaderboard_stale ? " ⚠ Prices were unavailable today; showing the previous ranking." : ""}`;
   const max = Math.max(...d.leaderboard.map((b) => Math.abs(b.excess_return_pct)), 1);
   const rows = d.leaderboard.map((b, i) => {
     const tip = `<b>${esc(b.member)}</b>Purchases returned ${pct(b.avg_return_pct)} on average (money-weighted), ${pct(b.excess_return_pct)} vs the S&P 500.<br>${b.win_rate_pct}% of ${b.scored_trades} scored buys beat the S&P 500.`;
-    const detail = b.recent_trades.map((t) => `<tr><td class="nowrap">${fmtDate(t.tx_date)}</td><td>${tradeType(t)}</td><td>${tradeAsset(t)}</td><td class="nowrap">${esc(t.amount_text)}</td><td>${esc(t.owner)}</td><td class="nowrap">${fmtDate(t.filed)}</td><td><a href="${safeUrl(t.url)}" target="_blank" rel="noopener">PDF ↗</a></td></tr>`).join("");
+    const detail = b.recent_trades.map((t) => `<tr><td class="nowrap">${fmtDate(t.tx_date)}</td><td>${tradeType(t)}</td><td>${tradeAsset(t)}</td><td class="nowrap">${esc(t.amount_text)}</td><td>${esc(t.owner)}</td><td class="nowrap">${fmtDate(t.filed)}</td><td class="nowrap"><a href="${safeUrl(t.url)}" target="_blank" rel="noopener">${docLabel(b)}</a></td></tr>`).join("");
     return `<tr>
       <td class="num">${b.rank}</td>
       <td><b>${esc(b.member)}</b></td>
-      <td class="nowrap"><span class="party">${esc(b.party || "–")}</span> ${esc(b.state_dst)}</td>
+      <td class="nowrap"><span class="party">${esc(b.party || "–")}</span> ${seat(b)}</td>
       <td class="hit" ${tipAttr(tip)}><span class="div-cell">${divBar(b.excess_return_pct, max)}<span class="num ${tone(b.excess_return_pct)}">${pct(b.excess_return_pct)}</span></span></td>
       <td class="num">${pct(b.avg_return_pct)}</td>
       <td class="num">${b.win_rate_pct}%</td>
@@ -163,7 +165,7 @@ function renderCongress(d) {
     </tr>
     <tr class="detail" id="cd-${i}" hidden><td colspan="11"><table class="data mini"><thead><tr><th>Traded</th><th>Type</th><th>Asset</th><th>Amount</th><th>Owner</th><th>Filed</th><th></th></tr></thead><tbody>${detail}</tbody></table></td></tr>`;
   }).join("");
-  board.innerHTML = `<thead><tr><th class="num">#</th><th>Member</th><th>Party · District</th><th class="num">Beat S&amp;P 500 by</th><th class="num">Avg return</th><th class="num">Buys beating S&amp;P</th><th class="num">Scored buys</th><th class="num">Trades (12 mo)</th><th class="num">Est. volume</th><th>Last trade</th><th></th></tr></thead><tbody>${rows || `<tr><td colspan="11" class="muted">No member has enough scored trades yet.</td></tr>`}</tbody>`;
+  board.innerHTML = `<thead><tr><th class="num">#</th><th>Member</th><th>Party · Seat</th><th class="num">Beat S&amp;P 500 by</th><th class="num">Avg return</th><th class="num">Buys beating S&amp;P</th><th class="num">Scored buys</th><th class="num">Trades (12 mo)</th><th class="num">Est. volume</th><th>Last trade</th><th></th></tr></thead><tbody>${rows || `<tr><td colspan="11" class="muted">No member has enough scored trades yet.</td></tr>`}</tbody>`;
   board.querySelectorAll(".expander").forEach((btn) => btn.addEventListener("click", () => {
     const row = document.getElementById(btn.getAttribute("aria-controls"));
     const open = btn.getAttribute("aria-expanded") === "true";
@@ -173,7 +175,7 @@ function renderCongress(d) {
 
   const drawLatest = (f) => {
     const list = d.latest_trades.filter((t) => f === "all" || (t.type || "").startsWith(f)).slice(0, 50);
-    latest.innerHTML = `<thead><tr><th>Filed</th><th>Member</th><th>Type</th><th>Asset</th><th>Amount</th><th>Traded</th><th></th></tr></thead><tbody>${list.map((t) => `<tr><td class="nowrap">${fmtDate(t.filed)}</td><td class="nowrap"><b>${esc(t.member)}</b> <span class="muted">${esc(t.party || "–")} · ${esc(t.state_dst)}</span></td><td>${tradeType(t)}</td><td>${tradeAsset(t)}</td><td class="nowrap">${esc(t.amount_text)}</td><td class="nowrap">${fmtDate(t.tx_date)}</td><td><a href="${safeUrl(t.url)}" target="_blank" rel="noopener">PDF ↗</a></td></tr>`).join("")}</tbody>`;
+    latest.innerHTML = `<thead><tr><th>Filed</th><th>Member</th><th>Type</th><th>Asset</th><th>Amount</th><th>Traded</th><th></th></tr></thead><tbody>${list.map((t) => `<tr><td class="nowrap">${fmtDate(t.filed)}</td><td class="nowrap"><b>${esc(t.member)}</b> <span class="muted">${esc(t.party || "–")} · ${seat(t)}</span></td><td>${tradeType(t)}</td><td>${tradeAsset(t)}</td><td class="nowrap">${esc(t.amount_text)}</td><td class="nowrap">${fmtDate(t.tx_date)}</td><td class="nowrap"><a href="${safeUrl(t.url)}" target="_blank" rel="noopener">${docLabel(t)}</a></td></tr>`).join("")}</tbody>`;
   };
   segmented("congress-filter", drawLatest);
   drawLatest("all");

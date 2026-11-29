@@ -7,7 +7,7 @@ job refreshes the data every day and GitHub Pages serves the page.
 | Section | Source | Delay | "Top 10" means |
 |---|---|---|---|
 | Hedge funds | SEC Form 13F (EDGAR) | quarterly, ≤45 days after quarter end | 10 hand-picked managers with long track records (`config/funds.json`) |
-| Congress | House Clerk STOCK Act reports (PDF) | ≤45 days after the trade | best money-weighted return of stock purchases vs the S&P 500, last 12 months |
+| Congress | House Clerk PDFs + Senate eFD (STOCK Act) | ≤45 days after the trade | best money-weighted return of stock purchases vs the S&P 500, last 12 months |
 | Insiders | SEC Form 4 (EDGAR) | ≤2 business days | largest open-market purchases, last 30 days |
 
 ## One-time setup
@@ -43,7 +43,14 @@ python -m http.server -d docs 8000   # open http://localhost:8000
 ## Limits
 
 - 13F: long US stock positions only, reported once a quarter.
-- Congress: House only. Amounts are ranges. Scanned paper filings are skipped (they are counted in
+- Congress: amounts are ranges. Scanned paper filings are skipped (they are counted in
   `congress.json` → `stats.scanned`).
 - Prices come from Yahoo Finance's public chart endpoint and are used only for estimates.
 - This is not investment advice.
+
+## Senate terms of use
+
+The Senate's eFD site asks every visitor to accept that the data won't be used for commercial
+purposes, credit ratings or soliciting money. The daily job accepts this on the owner's behalf on
+the basis that this dashboard is personal and non-commercial. Keep it that way, or remove the
+Senate part (`senate_trades` in `scripts/fetch_congress.py`).
