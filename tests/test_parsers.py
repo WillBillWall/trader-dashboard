@@ -216,3 +216,47 @@ def test_fund_signal_filter():
     assert not fetch_13f.is_signal({**m, "action": "New", "issuer": "SPDR S&P 500 ETF TR"})
     assert fetch_13f.quarter_start(dt.date(2026, 9, 30)) == dt.date(2026, 7, 1)
     assert fetch_13f.quarter_start(dt.date(2026, 3, 31)) == dt.date(2026, 1, 1)
+
+
+# ---------------------------------------------------------------- backtest
+
+import backtest  # noqa: E402
+
+
+def _buy(g, who, ticker, traded, known):
+    return {"g": g, "id": f"{g}:{who}", "who": who, "sub": "", "ticker": ticker, "name": ticker,
+            "dir": "buy", "start": traded, "end": traded, "value": 1000, "known": known}
+
+
+def test_signals_use_only_public_information():
+    acts = [_buy("congress", "A", "XYZ", "2025-03-01", "2025-04-10"),   # filed 40 days later
+            _buy("insider", "B", "XYZ", "2025-03-05", "2025-03-07")]
+    sigs = backtest.detect_signals(acts, {}, dt.date(2025, 1, 1), dt.date(2025, 12, 31))
+    assert len(sigs) == 1
+    s = sigs[0]
+    assert s["date"] == "2025-04-10"            # not Mar 7: the Congress trade wasn't public yet
+    assert s["type"] == "cross" and s["mix"] == "Congress + Insiders"
+
+
+def test_signal_window_and_cooldown():
+    acts = [_buy("congress", w, "XYZ", t, t) for w, t in
+            [("A", "2025-01-02"), ("B", "2025-01-03"), ("C", "2025-01-04"),     # 3 people -> signal Jan 4
+             ("D", "2025-02-01"),                                              # inside 90-day cooldown
+             ("E", "2025-09-01"), ("F", "2025-09-02")]]                        # only 2 people in window
+    sigs = backtest.detect_signals(acts, {}, dt.date(2025, 1, 1), dt.date(2025, 12, 31))
+    assert [s["date"] for s in sigs] == ["2025-01-04"]
+
+
+def test_scoring_against_spy():
+    p = backtest.Prices(http=object())
+    days = [dt.date(2025, 1, 6) + dt.timedelta(days=i) for i in range(0, 400)]
+    p._cache["SPY"] = (days, [100 + i * 0.01 for i in range(len(days))])
+    p._cache["XYZ"] = (days, [50 + i * 0.1 for i in range(len(days))])
+    book = backtest.Book(p)
+    s = backtest.score({"key": "t:XYZ", "date": "2025-01-06", "ticker": "XYZ", "company": "X", "actors": 3,
+                        "groups": {"congress": 3}, "type": "same", "mix": "Congress", "who": []}, book)
+    assert s["status"] == "ok" and s["entry"] == "2025-01-07"      # next trading day after the signal
+    r = s["r"]["3m"]
+    assert r["done"] and r["ret"] > r["spy"] and abs(r["ex"] - (r["ret"] - r["spy"])) < 0.02
+    st = backtest.stats([s], "3m")
+    assert st["n"] == 1 and st["win_rate"] == 100.0

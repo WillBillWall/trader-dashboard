@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T15:54:45+00:00",
+ "generated_at": "2026-11-29T16:23:53+00:00",
  "asof": "2026-11-29",
  "method": {
   "window_days": 365,
@@ -271,6 +271,71 @@
      "amount_low": 1001.0,
      "amount_high": 15000.0,
      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033346.pdf"
+    },
+    {
+     "tx_date": "2025-07-20",
+     "filed": "2025-07-25",
+     "type": "Purchase",
+     "ticker": "FMAO",
+     "asset": "Farmers & Merchants Bancorp, Inc.",
+     "asset_type": "ST",
+     "owner": "Spouse",
+     "amount_text": "$1,001 - $15,000",
+     "amount_low": 1001.0,
+     "amount_high": 15000.0,
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030730.pdf"
+    },
+    {
+     "tx_date": "2025-06-05",
+     "filed": "2025-06-08",
+     "type": "Purchase",
+     "ticker": "FMAO",
+     "asset": "Farmers & Merchants Bancorp, Inc.",
+     "asset_type": "ST",
+     "owner": "Spouse",
+     "amount_text": "$15,001 - $50,000",
+     "amount_low": 15001.0,
+     "amount_high": 50000.0,
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030480.pdf"
+    },
+    {
+     "tx_date": "2025-04-20",
+     "filed": "2025-04-27",
+     "type": "Purchase",
+     "ticker": "FMAO",
+     "asset": "Farmers & Merchants Bancorp, Inc.",
+     "asset_type": "ST",
+     "owner": "Spouse",
+     "amount_text": "$1,001 - $15,000",
+     "amount_low": 1001.0,
+     "amount_high": 15000.0,
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030234.pdf"
+    },
+    {
+     "tx_date": "2025-01-20",
+     "filed": "2025-01-24",
+     "type": "Purchase",
+     "ticker": "FMAO",
+     "asset": "Farmers & Merchants Bancorp, Inc.",
+     "asset_type": "ST",
+     "owner": "Spouse",
+     "amount_text": "$1,001 - $15,000",
+     "amount_low": 1001.0,
+     "amount_high": 15000.0,
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026650.pdf"
+    },
+    {
+     "tx_date": "2024-10-20",
+     "filed": "2024-11-07",
+     "type": "Purchase",
+     "ticker": "FMAO",
+     "asset": "Farmers & Merchants Bancorp, Inc.",
+     "asset_type": "ST",
+     "owner": "Spouse",
+     "amount_text": "$1,001 - $15,000",
+     "amount_low": 1001.0,
+     "amount_high": 15000.0,
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20026165.pdf"
     }
    ],
    "rank": 2
@@ -589,6 +654,32 @@
      "amount_low": 1001.0,
      "amount_high": 15000.0,
      "url": "https://efdsearch.senate.gov/search/view/ptr/b83b6502-520b-4403-9777-60f6c2d93bc1/"
+    },
+    {
+     "tx_date": "2025-05-08",
+     "filed": "2025-06-18",
+     "type": "Purchase",
+     "ticker": "GOOG",
+     "asset": "Alphabet Cl C",
+     "asset_type": "ST",
+     "owner": "Spouse",
+     "amount_text": "$1,001 - $15,000",
+     "amount_low": 1001.0,
+     "amount_high": 15000.0,
+     "url": "https://efdsearch.senate.gov/search/view/ptr/56ecce5e-12a2-43db-916c-52cd3ba3a375/"
+    },
+    {
+     "tx_date": "2025-05-08",
+     "filed": "2025-06-18",
+     "type": "Purchase",
+     "ticker": "GOOG",
+     "asset": "Alphabet Cl C",
+     "asset_type": "ST",
+     "owner": "Spouse",
+     "amount_text": "$1,001 - $15,000",
+     "amount_low": 1001.0,
+     "amount_high": 15000.0,
+     "url": "https://efdsearch.senate.gov/search/view/ptr/56ecce5e-12a2-43db-916c-52cd3ba3a375/"
     }
    ],
    "rank": 4
@@ -2906,15 +2997,15 @@
   }
  ],
  "stats": {
-  "ok": 537,
-  "scanned": 78,
-  "house_trades": 5896,
-  "senate_ok": 177,
-  "senate_scanned": 15,
-  "trades": 7825
+  "ok": 1042,
+  "scanned": 154,
+  "house_trades": 13145,
+  "senate_ok": 333,
+  "senate_scanned": 36,
+  "trades": 16024
  },
  "price_lookups": 654,
  "price_failures": 4,
  "errors": [],
- "requests": 3
+ "requests": 585
 }

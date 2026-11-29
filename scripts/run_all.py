@@ -14,6 +14,7 @@ import logging
 import sys
 import time
 
+import backtest
 import fetch_13f
 import fetch_congress
 import fetch_insiders
@@ -26,7 +27,8 @@ SOURCES = {
     "funds": fetch_13f.run,
     "congress": fetch_congress.run,
     "insiders": fetch_insiders.run,
-    "overlap": overlap.run,          # must run last: combines the others' actions
+    "overlap": overlap.run,          # combines the others' actions
+    "backtest": backtest.run,        # runs last: replays 2 years of signals vs the S&P 500
 }
 
 
@@ -49,6 +51,9 @@ def validate(name: str, d: dict, prev: dict | None) -> str | None:
     elif name == "overlap":
         if not d.get("windows") or not d.get("actions_count"):
             return "no overlap data"
+    elif name == "backtest":
+        if not d.get("counts", {}).get("priced"):
+            return "no priced signals"
     return None
 
 

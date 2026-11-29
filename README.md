@@ -9,6 +9,7 @@ job refreshes the data every day and GitHub Pages serves the page.
 | Hedge funds | SEC Form 13F (EDGAR) | quarterly, ≤45 days after quarter end | 10 hand-picked managers with long track records (`config/funds.json`) |
 | Congress | House Clerk PDFs + Senate eFD (STOCK Act) | ≤45 days after the trade | best money-weighted return of stock purchases vs the S&P 500, last 12 months |
 | Insiders | SEC Form 4 (EDGAR) | ≤2 business days | largest open-market purchases, last 30 days |
+| **Track record** | all of the above + SEC bulk insider datasets | — | backtest: buy each consensus (3+ people, or 2+ groups, in 90 days) the day after it became public; returns after 1/3/6/12 months vs the S&P 500, plus a live log from the first run on |
 | **Overlap** | all of the above | — | companies 3+ people bought (or sold) in the same 30/90/180-day window, or 2+ people from different groups; plus "conflicts" where some buy while others sell |
 
 ## One-time setup
@@ -48,6 +49,9 @@ python -m http.server -d docs 8000   # open http://localhost:8000
   `congress.json` → `stats.scanned`).
 - Overlap: 13F moves are dated to their whole quarter; fund adds/trims count only at ±10%+; insider sales
   only at $100K+ per filing and not under a 10b5-1 plan. Insider history grows to 180 days over time.
+- Track record: uses filing dates (not trade dates) so it never acts on information before it was public.
+  Possible flattering factors: hand-picked fund list, delisted stocks missing prices, no costs/taxes,
+  a short 2-year sample. The live log (`data/cache/history/live_signals.json`) is append-only.
 - Prices come from Yahoo Finance's public chart endpoint and are used only for estimates.
 - This is not investment advice.
 

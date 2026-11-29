@@ -20,6 +20,7 @@
 
   <nav class="tabs" role="tablist" aria-label="Sections">
     <button role="tab" id="t-overlap" aria-controls="tab-overlap" aria-selected="true">Overlap</button>
+    <button role="tab" id="t-track" aria-controls="tab-track" aria-selected="false">Track record</button>
     <button role="tab" id="t-funds" aria-controls="tab-funds" aria-selected="false">Hedge funds</button>
     <button role="tab" id="t-congress" aria-controls="tab-congress" aria-selected="false">Congress</button>
     <button role="tab" id="t-insiders" aria-controls="tab-insiders" aria-selected="false">Insiders</button>
@@ -49,6 +50,48 @@
       <div class="panel">
         <h2>Conflicts <span class="muted small">(some buying while others sell)</span></h2>
         <div class="table-scroll"><table class="data stack conf" id="overlap-conflicts"></table></div>
+      </div>
+    </section>
+
+    <section id="tab-track" role="tabpanel" aria-labelledby="t-track" hidden>
+      <p class="lede" id="bt-lede"></p>
+      <div class="filters">
+        <div class="seg" role="group" aria-label="Holding period" id="bt-h">
+          <button aria-pressed="false" data-f="1m">Hold 1 month</button>
+          <button aria-pressed="true" data-f="3m">3 months</button>
+          <button aria-pressed="false" data-f="6m">6 months</button>
+          <button aria-pressed="false" data-f="12m">12 months</button>
+        </div>
+      </div>
+      <div class="tiles" id="bt-tiles"></div>
+      <div class="panel">
+        <h2>Growth of $10,000</h2>
+        <p class="muted small" id="bt-chart-note"></p>
+        <div class="chart" id="bt-chart" tabindex="0" aria-label="Growth of $10,000, following the consensus vs the S&amp;P 500. Use left and right arrow keys to read values."></div>
+        <div class="legend" id="bt-legend"></div>
+      </div>
+      <div class="panel">
+        <h2>Which kind of agreement works best?</h2>
+        <p class="muted small">Only signals whose holding period has ended are scored. "vs S&amp;P" = the stock's return minus the S&amp;P 500's over the same days.</p>
+        <div class="table-scroll"><table class="data" id="bt-mix"></table></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h2>Every consensus buy</h2><span class="muted small" id="bt-sig-count"></span></div>
+        <p class="muted small">Each cell is the result vs the S&amp;P 500 after that holding period. <i>Italic</i> = still open (result so far).</p>
+        <div class="table-scroll"><table class="data" id="bt-signals"></table></div>
+        <p><button class="expander" id="bt-more" hidden>Show all</button></p>
+      </div>
+      <div class="panel">
+        <h2>Live track record</h2>
+        <p class="muted small" id="bt-live-note"></p>
+        <div class="table-scroll"><table class="data" id="bt-live"></table></div>
+      </div>
+      <div class="panel prose">
+        <h2>How to read this, and what could flatter it</h2>
+        <p><b>The rule tested:</b> buy a stock the trading day after its "consensus" became public, meaning 3+ tracked people bought it within 90 days, or people from 2+ groups did. Hold it for the chosen period and compare it with the S&amp;P 500 (SPY, dividends included) over exactly the same days. A company can't signal again for 90 days.</p>
+        <p><b>No peeking:</b> each signal uses only filings that were public on that day. Late Congress reports and quarterly 13Fs count from their filing date, not their trade date.</p>
+        <p><b>What could make it look better than reality:</b> (1) the 10 hedge funds were chosen in 2026 for their reputations; (2) stocks that were delisted can lack prices and drop out; (3) no trading costs or taxes; (4) two years is a short and specific market period. The <b>live track record</b> has none of these timing issues: signals are logged the day they appear and never revised.</p>
+        <p>Past results don't predict future returns. This is not investment advice.</p>
       </div>
     </section>
 

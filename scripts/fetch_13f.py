@@ -7,7 +7,7 @@ import re
 import xml.etree.ElementTree as ET
 from collections import defaultdict
 
-from common import CACHE_DIR, CONFIG_DIR, Http, iso, parse_date, read_json, sec_http, today, utcnow
+from common import CACHE_DIR, CONFIG_DIR, Http, iso, parse_date, read_json, sec_http, today, utcnow, write_json
 from tickers import TickerMap
 
 log = logging.getLogger("13f")
@@ -108,7 +108,7 @@ def compare(cur: dict[tuple, dict], prev: dict[tuple, dict]) -> list[dict]:
 
 # ---------------------------------------------------------------- EDGAR access
 
-def list_filings(http: Http, cik: int) -> tuple[str, list[dict]]:
+def list_filings(http: Http, cik: int, min_periods: int = 2) -> tuple[str, list[dict]]:
     sub = http.get(f"https://data.sec.gov/submissions/CIK{cik:010d}.json").json()
     blocks = [sub["filings"]["recent"]]
     out = []
@@ -119,11 +119,11 @@ def list_filings(http: Http, cik: int) -> tuple[str, list[dict]]:
                 out.append({"form": form, "accession": b["accessionNumber"][i],
                             "filed": b["filingDate"][i], "period": b["reportDate"][i]})
     collect(blocks[0])
-    # Older filings live in extra pages; only needed if "recent" lacks two periods.
-    if len({f["period"] for f in out}) < 2:
+    # Older filings live in extra pages; only needed if "recent" lacks enough periods.
+    if len({f["period"] for f in out}) < min_periods:
         for extra in sub["filings"].get("files", []):
             collect(http.get(f"https://data.sec.gov/submissions/{extra['name']}").json())
-            if len({f["period"] for f in out}) >= 2:
+            if len({f["period"] for f in out}) >= min_periods:
                 break
     return sub.get("name", ""), out
 
@@ -160,6 +160,21 @@ def reports_in_thousands(rows: list[dict]) -> bool:
 def amendment_type(http: Http, cik: int, accession: str) -> str:
     xml = http.get(f"{_filing_base(cik, accession)}/primary_doc.xml").content
     return _text(ET.fromstring(xml), "amendmentType").upper()
+
+
+HOLDINGS_CACHE = CACHE_DIR / "13f"
+
+
+def cached_holdings(http: Http, cik: int, filings: list[dict]) -> dict[tuple, dict]:
+    """holdings_for_period with an on-disk cache: filed 13Fs never change, so each
+    set of filings for a period is downloaded once."""
+    key = "_".join(sorted(f["accession"] for f in filings))
+    path = HOLDINGS_CACHE / f"{cik}_{key[-60:]}.json"
+    rows = read_json(path)
+    if rows is None:
+        rows = list(holdings_for_period(http, cik, filings).values())
+        write_json(path, rows, indent=None)
+    return {(r["cusip"], r["put_call"]): r for r in rows}
 
 
 def holdings_for_period(http: Http, cik: int, filings: list[dict]) -> dict[tuple, dict]:
@@ -201,8 +216,8 @@ def build_fund(http: Http, tickers: TickerMap, cfg: dict) -> dict:
         raise ValueError(f"no 13F-HR filings for CIK {cik}")
     cur_p = periods[0]
     prev_p = periods[1] if len(periods) > 1 else None
-    cur = holdings_for_period(http, cik, by_period[cur_p])
-    prev = holdings_for_period(http, cik, by_period[prev_p]) if prev_p else {}
+    cur = cached_holdings(http, cik, by_period[cur_p])
+    prev = cached_holdings(http, cik, by_period[prev_p]) if prev_p else {}
     total = sum(h["value"] for h in cur.values())
     prev_total = sum(h["value"] for h in prev.values())
 
@@ -234,7 +249,7 @@ def build_fund(http: Http, tickers: TickerMap, cfg: dict) -> dict:
                 "weight_after": round(m["value_after"] / total * 100, 2) if total else 0,
                 "weight_before": round(m["value_before"] / prev_total * 100, 2) if prev_total else 0}
 
-    actions = fund_actions(cfg, cik, cur_p, signal_moves, tickers)
+    actions = fund_actions(cfg, cik, cur_p, signal_moves, tickers, filed)
     return {
         "_actions": actions,
         "cik": cik, "manager": cfg["manager"], "firm": cfg["firm"], "note": cfg.get("note", ""),
@@ -262,9 +277,11 @@ def quarter_start(period_end: dt.date) -> dt.date:
     return dt.date(period_end.year, m, 1) if m >= 1 else dt.date(period_end.year - 1, m + 12, 1)
 
 
-def fund_actions(cfg: dict, cik: int, period: str, moves: list[dict], tickers: TickerMap) -> list[dict]:
-    """Buy/sell actions for the overlap view. A 13F only says the change happened
-    sometime in the quarter, so each action spans the whole quarter."""
+def fund_actions(cfg: dict, cik: int, period: str, moves: list[dict], tickers: TickerMap,
+                 filed: str) -> list[dict]:
+    """Buy/sell actions for the overlap view and backtest. A 13F only says the change
+    happened sometime in the quarter, so each action spans the whole quarter; it
+    became public ('known') on the filing date."""
     end = parse_date(period)
     start = quarter_start(end)
     out = []
@@ -279,7 +296,28 @@ def fund_actions(cfg: dict, cik: int, period: str, moves: list[dict], tickers: T
             "start": iso(start), "end": iso(end), "value": abs(m["est_value_change"]),
             "detail": f"{m['action']}{pct} in Q{(end.month - 1) // 3 + 1} {end.year}",
             "url": f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={cik}&type=13F-HR",
+            "known": filed,
         })
+    return out
+
+
+def fund_history_actions(http: Http, tickers: TickerMap, cfg: dict, since: dt.date) -> list[dict]:
+    """Quarter-by-quarter actions for one fund back to `since` (for the backtest)."""
+    cik = int(cfg["cik"])
+    need = max(3, (today() - since).days // 91 + 3)
+    _, filings = list_filings(http, cik, min_periods=need)
+    by_period: dict[str, list[dict]] = defaultdict(list)
+    for f in filings:
+        by_period[f["period"]].append(f)
+    periods = sorted(p for p in by_period if parse_date(p) and parse_date(p) >= since - dt.timedelta(days=100))
+    out = []
+    for prev_p, cur_p in zip(periods, periods[1:]):
+        cur = cached_holdings(http, cik, by_period[cur_p])
+        prev = cached_holdings(http, cik, by_period[prev_p])
+        moves = [m for m in compare(cur, prev) if is_signal(m)]
+        tickers.resolve([m["cusip"] for m in moves])
+        filed = max(f["filed"] for f in by_period[cur_p])
+        out += fund_actions(cfg, cik, cur_p, moves, tickers, filed)
     return out
 
 

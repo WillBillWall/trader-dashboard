@@ -35,7 +35,7 @@ MAX_HOLD_DAYS = 365        # returns measured over at most one year
 MIN_SCORED = 5             # minimum scored purchases to enter the leaderboard
 MAX_NEW_PDFS_PER_RUN = 800 # bounds runtime; remaining filings are picked up next run
 TOP_N = 10
-OVERLAP_DAYS = 180         # trades kept for the cross-group overlap view
+HISTORY_DAYS = 850         # ~2 years of backtest signals + a 90-day look-back + filing lag
 
 TYPE_NAMES = {"P": "Purchase", "S": "Sale", "S (partial)": "Sale (partial)", "E": "Exchange"}
 TX_RE = re.compile(
@@ -361,11 +361,11 @@ def run(previous: dict | None = None) -> dict:
 
     cache = read_json(CACHE_FILE, {}) or {}
     index = []
-    for year in (asof.year, asof.year - 1):
+    cutoff = asof - dt.timedelta(days=HISTORY_DAYS)
+    for year in range(cutoff.year, asof.year + 1):
         index += house_index(http, year)
     if not index:
         raise RuntimeError("House disclosure index returned no PTR filings")
-    cutoff = asof - dt.timedelta(days=WINDOW_DAYS + 60)
     index = [r for r in index if r["filed"] and parse_date(r["filed"]) >= cutoff]
 
     # Download + parse filings we have not seen (or parsed with an older parser).
@@ -480,8 +480,9 @@ def run(previous: dict | None = None) -> dict:
 
 
 def congress_actions(trades: list[dict], asof: dt.date) -> list[dict]:
-    """Stock buys/sells of the last OVERLAP_DAYS for the overlap view."""
-    since = asof - dt.timedelta(days=OVERLAP_DAYS)
+    """Stock buys/sells for the overlap view and the backtest. 'known' is the filing
+    date: the first day anyone outside Congress could have acted on the trade."""
+    since = asof - dt.timedelta(days=HISTORY_DAYS)
     out = []
     for t in trades:
         d = parse_date(t.get("tx_date"))
@@ -499,7 +500,7 @@ def congress_actions(trades: list[dict], asof: dt.date) -> list[dict]:
             "sub": f"{t.get('party') or '–'} · {seat}", "ticker": t["ticker"], "name": t["asset"],
             "dir": direction, "start": t["tx_date"], "end": t["tx_date"], "value": round(midpoint(t)),
             "detail": f"{t['type']} {t['amount_text']}" + (f" ({t['owner']})" if t.get("owner") not in (None, "", "Self") else ""),
-            "url": t["url"],
+            "url": t["url"], "known": t.get("filed") or t["tx_date"],
         })
     return out
 

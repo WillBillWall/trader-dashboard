@@ -1,6 +1,6 @@
 "use strict";
 
-const SOURCES = { funds: "Hedge funds", congress: "Congress", insiders: "Insiders", overlap: "Overlap" };
+const SOURCES = { funds: "Hedge funds", congress: "Congress", insiders: "Insiders", overlap: "Overlap", backtest: "Track record" };
 const STALE_HOURS = 50; // a daily job that missed two runs
 
 // ---------------------------------------------------------------- helpers
@@ -278,6 +278,159 @@ function renderOverlap(d) {
   draw();
 }
 
+// ---------------------------------------------------------------- track record (backtest)
+const SVGNS = "http://www.w3.org/2000/svg";
+function svgEl(tag, attrs, parent) {
+  const e = document.createElementNS(SVGNS, tag);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function niceTicks(lo, hi, n = 5) {
+  const span = hi - lo || 1, raw = span / n, mag = 10 ** Math.floor(Math.log10(raw));
+  const step = [1, 2, 2.5, 5, 10].map((m) => m * mag).find((s) => span / s <= n) || 10 * mag;
+  const out = [], top = Math.ceil(hi / step) * step;
+  for (let v = Math.floor(lo / step) * step; v <= top + step * 0.001; v += step) out.push(v);
+  return out;
+}
+const kMoney = (v) => (Math.abs(v) >= 1000 ? `$${(v / 1000).toFixed(v % 1000 === 0 ? 0 : 1)}K` : `$${Math.round(v)}`);
+
+function lineChart(el, data, names, shortNames = names) {
+  el.innerHTML = "";
+  const dates = data.dates.map((d) => new Date(d + "T12:00:00Z"));
+  if (dates.length < 2) { el.innerHTML = `<p class="muted small">Not enough history yet.</p>`; return; }
+  const series = [data.strategy, data.spy];
+  const W = el.clientWidth || 800, H = el.clientHeight || 300, narrow = W < 520;
+  const m = { l: 52, r: narrow ? 12 : 124, t: 10, b: 26 };
+  const all = series.flat(), lo = Math.min(...all), hi = Math.max(...all);
+  const ticks = niceTicks(lo * 0.98, hi * 1.02);
+  const y0 = ticks[0], y1 = ticks[ticks.length - 1];
+  const x = (i) => m.l + (i / (dates.length - 1)) * (W - m.l - m.r);
+  const y = (v) => m.t + (1 - (v - y0) / (y1 - y0)) * (H - m.t - m.b);
+  const svg = svgEl("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-hidden": "true" }, el);
+  ticks.forEach((t, i) => {
+    svgEl("line", { x1: m.l, x2: W - m.r, y1: y(t), y2: y(t), class: i === 0 ? "base" : "grid" }, svg);
+    svgEl("text", { x: m.l - 8, y: y(t) + 4, "text-anchor": "end", class: "tick" }, svg).textContent = kMoney(t);
+  });
+  const nx = narrow ? 3 : 6;
+  for (let k = 0; k < nx; k++) {
+    const i = Math.round((k / (nx - 1)) * (dates.length - 1));
+    svgEl("text", { x: x(i), y: H - 6, "text-anchor": k === 0 ? "start" : k === nx - 1 ? "end" : "middle", class: "tick" }, svg)
+      .textContent = dates[i].toLocaleDateString(undefined, { month: "short", year: "numeric", timeZone: "UTC" });
+  }
+  series.forEach((vals, si) => {
+    svgEl("path", { d: vals.map((v, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(""), class: `line s${si + 1}` }, svg);
+  });
+  // direct end labels (skip on narrow screens; the legend carries identity there)
+  if (!narrow) {
+    const ends = series.map((vals, si) => ({ si, v: vals[vals.length - 1], py: y(vals[vals.length - 1]) }));
+    ends.sort((a, b) => a.py - b.py);
+    if (ends.length === 2 && ends[1].py - ends[0].py < 30) { const mid = (ends[0].py + ends[1].py) / 2; ends[0].py = mid - 15; ends[1].py = mid + 15; }
+    ends.forEach((e) => {
+      svgEl("circle", { cx: x(dates.length - 1), cy: y(e.v), r: 4, class: `dot${e.si + 1}` }, svg);
+      const t = svgEl("text", { x: W - m.r + 10, y: e.py + 4, class: "end" }, svg);
+      t.textContent = `${shortNames[e.si]} ${kMoney(e.v)}`;
+    });
+  }
+  // crosshair + tooltip
+  const cross = svgEl("line", { y1: m.t, y2: H - m.b, class: "cross", visibility: "hidden" }, svg);
+  const dots = series.map((_, si) => svgEl("circle", { r: 4, class: `dot${si + 1}`, visibility: "hidden" }, svg));
+  const tip = document.getElementById("tip");
+  let cur = -1;
+  const show = (i, cx, cy) => {
+    cur = Math.max(0, Math.min(dates.length - 1, i));
+    cross.setAttribute("x1", x(cur)); cross.setAttribute("x2", x(cur)); cross.setAttribute("visibility", "visible");
+    dots.forEach((d, si) => { d.setAttribute("cx", x(cur)); d.setAttribute("cy", y(series[si][cur])); d.setAttribute("visibility", "visible"); });
+    tip.replaceChildren();
+    const head = document.createElement("div"); head.className = "muted";
+    head.textContent = dates[cur].toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
+    tip.appendChild(head);
+    series.forEach((vals, si) => {
+      const row = document.createElement("div"); row.className = "row";
+      const key = document.createElement("span"); key.className = `key k${si + 1}`;
+      const val = document.createElement("b"); val.textContent = `$${Math.round(vals[cur]).toLocaleString()}`;
+      const nm = document.createElement("span"); nm.className = "muted"; nm.textContent = names[si];
+      row.append(key, val, nm); tip.appendChild(row);
+    });
+    tip.hidden = false;
+    const r = el.getBoundingClientRect();
+    const px = cx ?? r.left + x(cur), py = cy ?? r.top + m.t;
+    const tw = tip.getBoundingClientRect();
+    tip.style.left = Math.min(px + 14, innerWidth - tw.width - 8) + "px";
+    tip.style.top = Math.min(py + 14, innerHeight - tw.height - 8) + "px";
+  };
+  const hide = () => { cross.setAttribute("visibility", "hidden"); dots.forEach((d) => d.setAttribute("visibility", "hidden")); tip.hidden = true; };
+  const hit = svgEl("rect", { x: m.l, y: m.t, width: W - m.l - m.r, height: H - m.t - m.b, fill: "transparent" }, svg);
+  hit.addEventListener("pointermove", (e) => {
+    const r = el.getBoundingClientRect(), px = (e.clientX - r.left) * (W / r.width);
+    show(Math.round(((px - m.l) / (W - m.l - m.r)) * (dates.length - 1)), e.clientX, e.clientY);
+  });
+  hit.addEventListener("pointerleave", hide);
+  el.onkeydown = (e) => {
+    if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); show((cur < 0 ? dates.length - 1 : cur) + (e.key === "ArrowRight" ? 1 : -1)); }
+    if (e.key === "Escape") hide();
+  };
+  el.onblur = hide;
+}
+
+function renderTrack(d) {
+  const tiles = document.getElementById("bt-tiles");
+  if (!d) { tiles.innerHTML = `<p class="muted">The track record is not available yet.</p>`; return; }
+  const H = Object.fromEntries(d.horizons.map((h) => [h.key, h]));
+  document.getElementById("bt-lede").textContent =
+    `What if you had bought every time the tracked crowd agreed? ${d.counts.signals} consensus buys between ${fmtDate(d.period.from)} and ${fmtDate(d.period.to)}, ` +
+    `each compared with simply holding the S&P 500 over the same days. Uses only filings public at the time. ` +
+    `History recalculated weekly (last ${fmtDate(d.full_run || d.asof)}); new signals are logged daily.`;
+  let h = "3m", showAll = false;
+  const names = ["Following the consensus", "S&P 500"];
+  const cell = (r) => {
+    if (!r) return `<td class="num muted">—</td>`;
+    const txt = pct(r.ex);
+    const title = `Stock ${pct(r.ret)} vs S&P 500 ${pct(r.spy)}${r.done ? "" : " (so far)"}`;
+    return `<td class="num ${r.done ? tone(r.ex) : "open"}" title="${esc(title)}">${txt}</td>`;
+  };
+  const statRow = (label, st, strong) => st && st.n
+    ? `<tr><td>${strong ? `<b>${esc(label)}</b>` : esc(label)}</td><td class="num">${st.n}</td><td class="num">${st.win_rate}%</td><td class="num ${tone(st.avg_excess)}">${pct(st.avg_excess)}</td><td class="num ${tone(st.median_excess)}">${pct(st.median_excess)}</td><td class="num">${pct(st.avg_return)}</td><td class="num">${pct(st.avg_spy)}</td></tr>`
+    : `<tr><td>${esc(label)}</td><td class="num">0</td><td colspan="5" class="muted small">No completed signals yet</td></tr>`;
+  const draw = () => {
+    const st = d.stats[h], a = st.all, label = H[h].label;
+    tiles.innerHTML = a.n ? `
+      <div class="tile"><div class="v">${a.win_rate}%</div><div class="l">of consensus buys beat the S&amp;P 500 over ${esc(label)}</div></div>
+      <div class="tile"><div class="v ${tone(a.avg_excess)}">${pct(a.avg_excess)}</div><div class="l">average result vs the S&amp;P 500 per buy (median ${pct(a.median_excess)})</div></div>
+      <div class="tile"><div class="v">${pct(a.avg_return)}</div><div class="l">average stock return, vs ${pct(a.avg_spy)} for the S&amp;P 500</div></div>
+      <div class="tile"><div class="v">${a.n}</div><div class="l">completed ${esc(label)} holds scored</div></div>`
+      : `<div class="tile"><div class="l">No ${esc(label)} holds have finished yet.</div></div>`;
+    const c = d.curve[h] || {};
+    document.getElementById("bt-chart-note").textContent =
+      `Equal amounts in every open consensus buy, each held ${label}; money not in a signal sits in the S&P 500 (${c.invested_pct ?? "—"}% of days had at least one open buy). No costs or taxes.`;
+    if (c.dates) lineChart(document.getElementById("bt-chart"), c, names, ["Consensus", "S&P 500"]);
+    document.getElementById("bt-legend").innerHTML = `<span class="k1">${names[0]}</span><span class="k2">${names[1]} (SPY)</span>`;
+    document.getElementById("bt-mix").innerHTML = `<thead><tr><th>Signal type</th><th class="num">Signals</th><th class="num">Beat S&amp;P</th><th class="num">Avg vs S&amp;P</th><th class="num">Median vs S&amp;P</th><th class="num">Avg return</th><th class="num">S&amp;P avg</th></tr></thead><tbody>
+      ${statRow("All consensus buys", st.all, true)}${statRow("Cross-group (2+ groups agree)", st.cross)}${statRow("Same group (3+ people)", st.same)}
+      ${st.mix.filter((x) => x.n >= 3).map((x) => statRow(`  ${x.label}`, x)).join("")}</tbody>`;
+    const list = showAll ? d.signals : d.signals.slice(0, 60);
+    document.getElementById("bt-sig-count").textContent = `${d.counts.priced} priced${d.counts.unpriced ? `, ${d.counts.unpriced} without price data` : ""}`;
+    document.getElementById("bt-signals").innerHTML = `<thead><tr><th>Signal</th><th>Company</th><th>Who agreed</th>${d.horizons.map((x) => `<th class="num">${esc(x.label)}</th>`).join("")}</tr></thead><tbody>${list.map((s) => `<tr>
+      <td class="nowrap">${fmtDate(s.date)}</td><td>${company(s)}</td>
+      <td title="${esc((s.who || []).join("; "))}">${groupChips(s.groups)} <span class="muted small">${s.actors} people</span></td>
+      ${s.status === "ok" ? d.horizons.map((x) => cell(s.r[x.key])).join("") : `<td colspan="${d.horizons.length}" class="muted small">${s.status === "pending" ? "Buy happens next trading day" : "No price data (delisted or unlisted)"}</td>`}</tr>`).join("")}</tbody>`;
+    const more = document.getElementById("bt-more");
+    more.hidden = showAll || d.signals.length <= 60;
+    more.onclick = () => { showAll = true; draw(); };
+    const lv = d.live, ls = lv.stats[h]?.all || { n: 0 };
+    document.getElementById("bt-live-note").textContent =
+      `Logged since ${fmtDate(lv.started)}: ${lv.count} signal${lv.count === 1 ? "" : "s"}. Each is recorded the day it appears and never revised. ` +
+      (ls.n ? `Completed ${label} holds: ${ls.n}, beat the S&P 500 ${ls.win_rate}% of the time, average ${pct(ls.avg_excess)} vs the S&P 500.` : `Results appear as each holding period ends.`);
+    document.getElementById("bt-live").innerHTML = lv.signals.length ? `<thead><tr><th>Signal</th><th>Company</th><th>Who agreed</th>${d.horizons.map((x) => `<th class="num">${esc(x.label)}</th>`).join("")}</tr></thead><tbody>${lv.signals.map((s) => `<tr>
+      <td class="nowrap">${fmtDate(s.date)}</td><td>${company(s)}</td><td>${groupChips(s.groups)} <span class="muted small">${s.actors} people</span></td>
+      ${s.status === "ok" ? d.horizons.map((x) => cell(s.r[x.key])).join("") : `<td colspan="${d.horizons.length}" class="muted small">${s.status === "pending" ? "Buy happens next trading day" : "No price data"}</td>`}</tr>`).join("")}</tbody>` : "";
+  };
+  segmented("bt-h", (f) => { h = f; draw(); });
+  draw();
+  let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { const c = d.curve[h]; if (c && c.dates && !document.getElementById("tab-track").hidden) lineChart(document.getElementById("bt-chart"), c, names, ["Consensus", "S&P 500"]); }, 150); });
+  document.getElementById("t-track").addEventListener("click", () => requestAnimationFrame(() => { const c = d.curve[h]; if (c && c.dates) lineChart(document.getElementById("bt-chart"), c, names, ["Consensus", "S&P 500"]); }));
+}
+
 // ---------------------------------------------------------------- UI plumbing
 function segmented(id, onChange) {
   const group = document.getElementById(id);
@@ -330,9 +483,10 @@ function setupTooltip() {
 (async function main() {
   setupTabs();
   setupTooltip();
-  const [status, funds, congress, insiders, overlap] = await Promise.all(["status", "funds", "congress", "insiders", "overlap"].map(load));
+  const [status, funds, congress, insiders, overlap, bt] = await Promise.all(["status", "funds", "congress", "insiders", "overlap", "backtest"].map(load));
   renderStatus(status);
   renderOverlap(overlap);
+  renderTrack(bt);
   renderFunds(funds);
   renderCongress(congress);
   renderInsiders(insiders);

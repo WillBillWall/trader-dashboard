@@ -26,7 +26,9 @@ INDEX_FILE = DAY_DIR / "index.json"
 LEGACY_FILE = CACHE_DIR / "form4_purchases.json"
 CACHE_VERSION = 2                        # v2 added sales; bumping it re-processes history
 KEEP_DAYS = 185                          # overlap view looks back up to 180 days
-BACKFILL_DAYS = int(os.environ.get("INSIDER_BACKFILL_DAYS", "30"))  # older history accrues day by day
+# Daily files start at the current quarter (older quarters come from the SEC's bulk
+# datasets, see history.py); at least 30 days for the "last 30 days" ranking.
+BACKFILL_DAYS = int(os.environ.get("INSIDER_BACKFILL_DAYS", "0"))
 SALE_MIN_VALUE = 100_000                 # per filing; smaller sales are routine noise
 REQUEST_BUDGET = int(os.environ.get("INSIDER_REQUEST_BUDGET", "30000"))
 WORKERS = 4
@@ -337,7 +339,9 @@ def insider_actions(trades: list[dict]) -> list[dict]:
     """Buy/sell actions for the overlap view (one per transaction)."""
     out, seen = [], set()
     for t in trades:
-        if not t.get("ticker") or t["ticker"] in NO_TICKER or (t["dir"] == "buy" and t["plan_10b5_1"]):
+        if not t.get("ticker") or t["ticker"] in NO_TICKER:
+            continue
+        if t["dir"] == "buy" and (t["plan_10b5_1"] or t["value"] < MIN_VALUE):   # skip token/planned buys
             continue
         if not t["is_exec"]:   # affiliated fund entities report the same trade separately
             sig = (t["issuer_cik"], t["dir"], t["tx_date"], round(t["value"]))
@@ -352,8 +356,16 @@ def insider_actions(trades: list[dict]) -> list[dict]:
             "start": t["tx_date"], "end": t["tx_date"], "value": round(t["value"]),
             "detail": f"{'Bought' if t['dir'] == 'buy' else 'Sold'} {t['shares']:,.0f} sh @ ${t['price']:,.2f}",
             "url": f"https://www.sec.gov/Archives/edgar/data/{t['issuer_cik']}/{acc.replace('-', '')}/{acc}-index.htm",
+            "known": t.get("filed") or t["tx_date"],
         })
     return out
+
+
+def backfill_start(asof: dt.date) -> dt.date:
+    if BACKFILL_DAYS:
+        return asof - dt.timedelta(days=BACKFILL_DAYS)
+    q_start = dt.date(asof.year, 3 * ((asof.month - 1) // 3) + 1, 1)
+    return min(q_start, asof - dt.timedelta(days=30))
 
 
 # ---------------------------------------------------------------- main
@@ -370,7 +382,7 @@ def run(previous: dict | None = None) -> dict:
     errors: list[str] = []
     notes: list[str] = []
 
-    start = asof - dt.timedelta(days=BACKFILL_DAYS)
+    start = backfill_start(asof)
     published = available_days(http, start, asof)
     d = start
     while d < asof:
