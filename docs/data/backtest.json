@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T00:12:25+00:00",
+ "generated_at": "2026-12-02T09:12:05+00:00",
  "asof": "2026-11-29",
  "full_run": "2026-11-29",
  "period": {
@@ -22601,7 +22601,7 @@
  ],
  "live": {
   "started": "2026-11-29",
-  "count": 0,
+  "count": 8,
   "stats": {
    "1m": {
     "all": {
@@ -22616,7 +22616,12 @@
     "same": {
      "n": 0
     },
-    "mix": []
+    "mix": [
+     {
+      "label": "Insiders",
+      "n": 0
+     }
+    ]
    },
    "3m": {
     "all": {
@@ -22631,7 +22636,12 @@
     "same": {
      "n": 0
     },
-    "mix": []
+    "mix": [
+     {
+      "label": "Insiders",
+      "n": 0
+     }
+    ]
    },
    "6m": {
     "all": {
@@ -22646,7 +22656,12 @@
     "same": {
      "n": 0
     },
-    "mix": []
+    "mix": [
+     {
+      "label": "Insiders",
+      "n": 0
+     }
+    ]
    },
    "12m": {
     "all": {
@@ -22661,12 +22676,316 @@
     "same": {
      "n": 0
     },
-    "mix": []
+    "mix": [
+     {
+      "label": "Insiders",
+      "n": 0
+     }
+    ]
    }
   },
-  "signals": []
+  "signals": [
+   {
+    "key": "cik:1779128",
+    "date": "2026-12-01",
+    "ticker": "SRTA",
+    "company": "Strata Critical Medical, Inc.",
+    "actors": 3,
+    "groups": {
+     "insider": 3
+    },
+    "type": "same",
+    "mix": "Insiders",
+    "top": false,
+    "who": [
+     "Andrew Lauck (Insider)",
+     "Melissa M. Tomkiel (Insider)",
+     "William A. Heyburn (Insider)"
+    ],
+    "logged": "2026-12-02",
+    "entry": null,
+    "r": {},
+    "status": "pending"
+   },
+   {
+    "key": "cik:1828536",
+    "date": "2026-12-01",
+    "ticker": "NRGV",
+    "company": "Energy Vault Holdings, Inc.",
+    "actors": 3,
+    "groups": {
+     "insider": 3
+    },
+    "type": "same",
+    "mix": "Insiders",
+    "top": false,
+    "who": [
+     "Akshay Ladwa (Insider)",
+     "Nitin Dahiya (Insider)",
+     "Robert Piconi (Insider)"
+    ],
+    "logged": "2026-12-02",
+    "entry": null,
+    "r": {},
+    "status": "pending"
+   },
+   {
+    "key": "cik:1332349",
+    "date": "2026-12-01",
+    "ticker": "BKD",
+    "company": "Brookdale Senior Living Inc.",
+    "actors": 3,
+    "groups": {
+     "insider": 3
+    },
+    "type": "same",
+    "mix": "Insiders",
+    "top": false,
+    "who": [
+     "C Christian Winkle (Insider)",
+     "Mark Fioravanti (Insider)",
+     "Nikolas W Stengle (Insider)"
+    ],
+    "logged": "2026-12-02",
+    "entry": null,
+    "r": {},
+    "status": "pending"
+   },
+   {
+    "key": "cik:1574085",
+    "date": "2026-12-01",
+    "ticker": "BHR",
+    "company": "Braemar Hotels & Resorts Inc.",
+    "actors": 3,
+    "groups": {
+     "insider": 3
+    },
+    "type": "same",
+    "mix": "Insiders",
+    "top": false,
+    "who": [
+     "Justin Coe (Insider)",
+     "Richard J Stockton (Insider)",
+     "Robert G. Haiman (Insider)"
+    ],
+    "logged": "2026-12-02",
+    "entry": null,
+    "r": {},
+    "status": "pending"
+   },
+   {
+    "key": "cik:1489993",
+    "date": "2026-11-30",
+    "ticker": "MOBI",
+    "company": "Mobia Medical, Inc.",
+    "actors": 3,
+    "groups": {
+     "insider": 3
+    },
+    "type": "same",
+    "mix": "Insiders",
+    "top": false,
+    "who": [
+     "Chase C. Leavitt (Insider)",
+     "Douglas T Ellison (Insider)",
+     "Richard J. Foust (Insider)"
+    ],
+    "logged": "2026-12-02",
+    "entry": "2026-12-01",
+    "r": {
+     "1m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-01"
+     },
+     "3m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-01"
+     },
+     "6m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-01"
+     },
+     "12m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-01"
+     }
+    },
+    "entry_price": 14.77,
+    "status": "ok"
+   },
+   {
+    "key": "cik:18926",
+    "date": "2026-11-30",
+    "ticker": "LUMN",
+    "company": "Lumen Technologies, Inc.",
+    "actors": 3,
+    "groups": {
+     "insider": 3
+    },
+    "type": "same",
+    "mix": "Insiders",
+    "top": false,
+    "who": [
+     "John M Hinshaw (Insider)",
+     "Kathleen E Johnson (Insider)",
+     "Michelle J Goldberg (Insider)"
+    ],
+    "logged": "2026-12-02",
+    "entry": "2026-12-01",
+    "r": {
+     "1m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-01"
+     },
+     "3m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-01"
+     },
+     "6m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-01"
+     },
+     "12m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-01"
+     }
+    },
+    "entry_price": 4.12,
+    "status": "ok"
+   },
+   {
+    "key": "cik:2029118",
+    "date": "2026-11-30",
+    "ticker": "INR",
+    "company": "INFINITY NATURAL RESOURCES, INC.",
+    "actors": 4,
+    "groups": {
+     "insider": 4
+    },
+    "type": "same",
+    "mix": "Insiders",
+    "top": false,
+    "who": [
+     "Cary D Baetz (Insider)",
+     "Scott Gieselman (Insider)",
+     "Steven Barrow Cobb (Insider)",
+     "Steven D Gray (Insider)"
+    ],
+    "logged": "2026-12-02",
+    "entry": "2026-12-01",
+    "r": {
+     "1m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-01"
+     },
+     "3m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-01"
+     },
+     "6m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-01"
+     },
+     "12m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-01"
+     }
+    },
+    "entry_price": 12.27,
+    "status": "ok"
+   },
+   {
+    "key": "cik:1533998",
+    "date": "2026-11-30",
+    "ticker": "DRIO",
+    "company": "DarioHealth Corp.",
+    "actors": 4,
+    "groups": {
+     "insider": 4
+    },
+    "type": "same",
+    "mix": "Insiders",
+    "top": false,
+    "who": [
+     "Dennis M Mcgrath (Insider)",
+     "Dennis Matheis (Insider)",
+     "Erez Raphael (Insider)",
+     "John R Palumbo (Insider)"
+    ],
+    "logged": "2026-12-02",
+    "entry": "2026-12-01",
+    "r": {
+     "1m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-01"
+     },
+     "3m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-01"
+     },
+     "6m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-01"
+     },
+     "12m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-01"
+     }
+    },
+    "entry_price": 1.8,
+    "status": "ok"
+   }
+  ]
  },
  "price_failures": 0,
- "price_lookups": 1,
+ "price_lookups": 5,
  "errors": []
 }

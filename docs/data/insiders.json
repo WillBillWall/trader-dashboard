@@ -1,14 +1,56 @@
 {
- "generated_at": "2026-12-01T00:12:22+00:00",
- "asof": "2026-12-01",
+ "generated_at": "2026-12-02T09:12:01+00:00",
+ "asof": "2026-12-02",
  "window_days": 30,
  "coverage": {
-  "from": "2026-11-01",
-  "to": "2026-11-29",
-  "days": 29
+  "from": "2026-11-02",
+  "to": "2026-12-01",
+  "days": 30
  },
  "history_from": "2026-10-01",
  "top_all": [
+  {
+   "owner": "GEYGAN JEFFREY RICHART",
+   "owner_cik": "1733547",
+   "role": "Director",
+   "is_exec": true,
+   "co_filers": 0,
+   "issuer": "Loop Industries, Inc.",
+   "issuer_cik": "1504678",
+   "ticker": "LOOP",
+   "value": 3226569526,
+   "shares": 16490000.0,
+   "trades": 2,
+   "first_date": "2026-11-25",
+   "last_date": "2026-11-25",
+   "owned_after": 800128.0,
+   "avg_price": 195.6683,
+   "display_name": "Jeffrey Richart Geygan",
+   "url": "https://www.sec.gov/Archives/edgar/data/1504678/000173354726000004/0001733547-26-000004-index.htm",
+   "return_pct": -99.9,
+   "last_price": 0.19
+  },
+  {
+   "owner": "BAKER BROS. ADVISORS LP",
+   "owner_cik": "1263508",
+   "role": "Director",
+   "is_exec": true,
+   "co_filers": 7,
+   "issuer": "Kymera Therapeutics, Inc.",
+   "issuer_cik": "1815442",
+   "ticker": "KYMR",
+   "value": 624999973,
+   "shares": 4156414.0,
+   "trades": 4,
+   "first_date": "2026-11-25",
+   "last_date": "2026-11-25",
+   "owned_after": 831282.0,
+   "avg_price": 150.37,
+   "display_name": "BAKER BROS. ADVISORS LP",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526482201/0001193125-26-482201-index.htm",
+   "return_pct": 15.6,
+   "last_price": 173.77
+  },
   {
    "owner": "Harrison Street Real Assets Fund LLC",
    "owner_cik": "1687898",
@@ -27,8 +69,8 @@
    "avg_price": 26.4827,
    "display_name": "Harrison Street Real Assets Fund LLC",
    "url": "https://www.sec.gov/Archives/edgar/data/1969674/000168789826000013/0001687898-26-000013-index.htm",
-   "return_pct": 0.2,
-   "last_price": 26.53
+   "return_pct": 0.9,
+   "last_price": 26.73
   },
   {
    "owner": "Seglem Trygve",
@@ -48,8 +90,8 @@
    "avg_price": 16.0831,
    "display_name": "Trygve Seglem",
    "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926130671/0001104659-26-130671-index.htm",
-   "return_pct": -43.5,
-   "last_price": 9.09
+   "return_pct": -40.1,
+   "last_price": 9.63
   },
   {
    "owner": "PAGLIUCA STEPHEN G",
@@ -60,17 +102,17 @@
    "issuer": "COHERENT CORP.",
    "issuer_cik": "820318",
    "ticker": "COHR",
-   "value": 49871574,
-   "shares": 251910.0,
-   "trades": 25,
+   "value": 52072868,
+   "shares": 263160.0,
+   "trades": 34,
    "first_date": "2026-11-20",
-   "last_date": "2026-11-24",
-   "owned_after": 251910.0,
-   "avg_price": 197.9738,
+   "last_date": "2026-11-25",
+   "owned_after": 263160.0,
+   "avg_price": 197.8753,
    "display_name": "Stephen G Pagliuca",
-   "url": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001413/0000899140-26-001413-index.htm",
-   "return_pct": 22.6,
-   "last_price": 242.64
+   "url": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001416/0000899140-26-001416-index.htm",
+   "return_pct": 34.4,
+   "last_price": 265.86
   },
   {
    "owner": "RA CAPITAL MANAGEMENT, L.P.",
@@ -90,8 +132,8 @@
    "avg_price": 5.0,
    "display_name": "RA CAPITAL MANAGEMENT, L.P.",
    "url": "https://www.sec.gov/Archives/edgar/data/1835597/000123191926001588/0001231919-26-001588-index.htm",
-   "return_pct": -11.8,
-   "last_price": 4.41
+   "return_pct": -13.0,
+   "last_price": 4.35
   },
   {
    "owner": "RA CAPITAL MANAGEMENT, L.P.",
@@ -111,8 +153,29 @@
    "avg_price": 16.0,
    "display_name": "RA CAPITAL MANAGEMENT, L.P.",
    "url": "https://www.sec.gov/Archives/edgar/data/2044950/000123191926001533/0001231919-26-001533-index.htm",
-   "return_pct": 1.9,
-   "last_price": 16.31
+   "return_pct": 0.8,
+   "last_price": 16.12
+  },
+  {
+   "owner": "Troim Tor Olav",
+   "owner_cik": "1709630",
+   "role": "Director",
+   "is_exec": true,
+   "co_filers": 0,
+   "issuer": "Borr Drilling Ltd",
+   "issuer_cik": "1715497",
+   "ticker": "BORR",
+   "value": 36476650,
+   "shares": 10500000.0,
+   "trades": 3,
+   "first_date": "2026-11-20",
+   "last_date": "2026-11-27",
+   "owned_after": 50617808.0,
+   "avg_price": 3.474,
+   "display_name": "Tor Olav Troim",
+   "url": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026076150/0001628280-26-076150-index.htm",
+   "return_pct": 26.4,
+   "last_price": 4.39
   },
   {
    "owner": "BAKER BROS. ADVISORS LP",
@@ -132,8 +195,8 @@
    "avg_price": 381.4896,
    "display_name": "BAKER BROS. ADVISORS LP",
    "url": "https://www.sec.gov/Archives/edgar/data/1157601/000119312526452132/0001193125-26-452132-index.htm",
-   "return_pct": 13.7,
-   "last_price": 433.86
+   "return_pct": 11.5,
+   "last_price": 425.2
   },
   {
    "owner": "PRUDENTIAL FINANCIAL INC",
@@ -153,74 +216,53 @@
    "avg_price": 35.0,
    "display_name": "PRUDENTIAL FINANCIAL INC",
    "url": "https://www.sec.gov/Archives/edgar/data/1517518/000113777426000240/0001137774-26-000240-index.htm",
-   "return_pct": 38.6,
-   "last_price": 48.52
-  },
-  {
-   "owner": "JAFFER REHAN",
-   "owner_cik": "1364501",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 0,
-   "issuer": "Six Flags Entertainment Corporation/NEW",
-   "issuer_cik": "1999001",
-   "ticker": "FUN",
-   "value": 34815000,
-   "shares": 3200000.0,
-   "trades": 12,
-   "first_date": "2026-11-06",
-   "last_date": "2026-11-23",
-   "owned_after": 8100000.0,
-   "avg_price": 10.8797,
-   "display_name": "Rehan Jaffer",
-   "url": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000124/0001999001-26-000124-index.htm",
-   "return_pct": 5.8,
-   "last_price": 11.51
-  },
-  {
-   "owner": "Troim Tor Olav",
-   "owner_cik": "1709630",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 0,
-   "issuer": "Borr Drilling Ltd",
-   "issuer_cik": "1715497",
-   "ticker": "BORR",
-   "value": 34388800,
-   "shares": 10000000.0,
-   "trades": 2,
-   "first_date": "2026-11-20",
-   "last_date": "2026-11-24",
-   "owned_after": 50117808.0,
-   "avg_price": 3.4389,
-   "display_name": "Tor Olav Troim",
-   "url": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026075874/0001628280-26-075874-index.htm",
-   "return_pct": 28.5,
-   "last_price": 4.42
-  },
-  {
-   "owner": "Pale Fire Capital SE",
-   "owner_cik": "1922318",
-   "role": "10% Owner",
-   "is_exec": false,
-   "co_filers": 4,
-   "issuer": "Coursera, Inc.",
-   "issuer_cik": "1651562",
-   "ticker": "COUR",
-   "value": 31450844,
-   "shares": 8355251.0,
-   "trades": 3,
-   "first_date": "2026-11-03",
-   "last_date": "2026-11-05",
-   "owned_after": 37161666.0,
-   "avg_price": 3.7642,
-   "display_name": "Pale Fire Capital SE",
-   "url": "https://www.sec.gov/Archives/edgar/data/1651562/000092189526002941/0000921895-26-002941-index.htm",
-   "return_pct": -1.2,
-   "last_price": 3.72
+   "return_pct": 41.3,
+   "last_price": 49.47
   }
  ],
  "top_exec": [
+  {
+   "owner": "GEYGAN JEFFREY RICHART",
+   "owner_cik": "1733547",
+   "role": "Director",
+   "is_exec": true,
+   "co_filers": 0,
+   "issuer": "Loop Industries, Inc.",
+   "issuer_cik": "1504678",
+   "ticker": "LOOP",
+   "value": 3226569526,
+   "shares": 16490000.0,
+   "trades": 2,
+   "first_date": "2026-11-25",
+   "last_date": "2026-11-25",
+   "owned_after": 800128.0,
+   "avg_price": 195.6683,
+   "display_name": "Jeffrey Richart Geygan",
+   "url": "https://www.sec.gov/Archives/edgar/data/1504678/000173354726000004/0001733547-26-000004-index.htm",
+   "return_pct": -99.9,
+   "last_price": 0.19
+  },
+  {
+   "owner": "BAKER BROS. ADVISORS LP",
+   "owner_cik": "1263508",
+   "role": "Director",
+   "is_exec": true,
+   "co_filers": 7,
+   "issuer": "Kymera Therapeutics, Inc.",
+   "issuer_cik": "1815442",
+   "ticker": "KYMR",
+   "value": 624999973,
+   "shares": 4156414.0,
+   "trades": 4,
+   "first_date": "2026-11-25",
+   "last_date": "2026-11-25",
+   "owned_after": 831282.0,
+   "avg_price": 150.37,
+   "display_name": "BAKER BROS. ADVISORS LP",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526482201/0001193125-26-482201-index.htm",
+   "return_pct": 15.6,
+   "last_price": 173.77
+  },
   {
    "owner": "Seglem Trygve",
    "owner_cik": "1681573",
@@ -239,8 +281,8 @@
    "avg_price": 16.0831,
    "display_name": "Trygve Seglem",
    "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926130671/0001104659-26-130671-index.htm",
-   "return_pct": -43.5,
-   "last_price": 9.09
+   "return_pct": -40.1,
+   "last_price": 9.63
   },
   {
    "owner": "PAGLIUCA STEPHEN G",
@@ -251,17 +293,17 @@
    "issuer": "COHERENT CORP.",
    "issuer_cik": "820318",
    "ticker": "COHR",
-   "value": 49871574,
-   "shares": 251910.0,
-   "trades": 25,
+   "value": 52072868,
+   "shares": 263160.0,
+   "trades": 34,
    "first_date": "2026-11-20",
-   "last_date": "2026-11-24",
-   "owned_after": 251910.0,
-   "avg_price": 197.9738,
+   "last_date": "2026-11-25",
+   "owned_after": 263160.0,
+   "avg_price": 197.8753,
    "display_name": "Stephen G Pagliuca",
-   "url": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001413/0000899140-26-001413-index.htm",
-   "return_pct": 22.6,
-   "last_price": 242.64
+   "url": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001416/0000899140-26-001416-index.htm",
+   "return_pct": 34.4,
+   "last_price": 265.86
   },
   {
    "owner": "RA CAPITAL MANAGEMENT, L.P.",
@@ -281,8 +323,8 @@
    "avg_price": 5.0,
    "display_name": "RA CAPITAL MANAGEMENT, L.P.",
    "url": "https://www.sec.gov/Archives/edgar/data/1835597/000123191926001588/0001231919-26-001588-index.htm",
-   "return_pct": -11.8,
-   "last_price": 4.41
+   "return_pct": -13.0,
+   "last_price": 4.35
   },
   {
    "owner": "RA CAPITAL MANAGEMENT, L.P.",
@@ -302,8 +344,29 @@
    "avg_price": 16.0,
    "display_name": "RA CAPITAL MANAGEMENT, L.P.",
    "url": "https://www.sec.gov/Archives/edgar/data/2044950/000123191926001533/0001231919-26-001533-index.htm",
-   "return_pct": 1.9,
-   "last_price": 16.31
+   "return_pct": 0.8,
+   "last_price": 16.12
+  },
+  {
+   "owner": "Troim Tor Olav",
+   "owner_cik": "1709630",
+   "role": "Director",
+   "is_exec": true,
+   "co_filers": 0,
+   "issuer": "Borr Drilling Ltd",
+   "issuer_cik": "1715497",
+   "ticker": "BORR",
+   "value": 36476650,
+   "shares": 10500000.0,
+   "trades": 3,
+   "first_date": "2026-11-20",
+   "last_date": "2026-11-27",
+   "owned_after": 50617808.0,
+   "avg_price": 3.474,
+   "display_name": "Tor Olav Troim",
+   "url": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026076150/0001628280-26-076150-index.htm",
+   "return_pct": 26.4,
+   "last_price": 4.39
   },
   {
    "owner": "BAKER BROS. ADVISORS LP",
@@ -323,8 +386,8 @@
    "avg_price": 381.4896,
    "display_name": "BAKER BROS. ADVISORS LP",
    "url": "https://www.sec.gov/Archives/edgar/data/1157601/000119312526452132/0001193125-26-452132-index.htm",
-   "return_pct": 13.7,
-   "last_price": 433.86
+   "return_pct": 11.5,
+   "last_price": 425.2
   },
   {
    "owner": "JAFFER REHAN",
@@ -344,71 +407,8 @@
    "avg_price": 10.8797,
    "display_name": "Rehan Jaffer",
    "url": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000124/0001999001-26-000124-index.htm",
-   "return_pct": 5.8,
-   "last_price": 11.51
-  },
-  {
-   "owner": "Troim Tor Olav",
-   "owner_cik": "1709630",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 0,
-   "issuer": "Borr Drilling Ltd",
-   "issuer_cik": "1715497",
-   "ticker": "BORR",
-   "value": 34388800,
-   "shares": 10000000.0,
-   "trades": 2,
-   "first_date": "2026-11-20",
-   "last_date": "2026-11-24",
-   "owned_after": 50117808.0,
-   "avg_price": 3.4389,
-   "display_name": "Tor Olav Troim",
-   "url": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026075874/0001628280-26-075874-index.htm",
-   "return_pct": 28.5,
-   "last_price": 4.42
-  },
-  {
-   "owner": "BAKER BROS. ADVISORS LP",
-   "owner_cik": "1263508",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 5,
-   "issuer": "Kodiak Sciences Inc.",
-   "issuer_cik": "1468748",
-   "ticker": "KOD",
-   "value": 24340836,
-   "shares": 247090.0,
-   "trades": 4,
-   "first_date": "2026-11-04",
-   "last_date": "2026-11-05",
-   "owned_after": 20424859.0,
-   "avg_price": 98.51,
-   "display_name": "BAKER BROS. ADVISORS LP",
-   "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526451994/0001193125-26-451994-index.htm",
-   "return_pct": 20.0,
-   "last_price": 118.26
-  },
-  {
-   "owner": "Haggart Dylan G.",
-   "owner_cik": "1684185",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 2,
-   "issuer": "Stride, Inc.",
-   "issuer_cik": "1157408",
-   "ticker": "LRN",
-   "value": 21428956,
-   "shares": 282130.0,
-   "trades": 8,
-   "first_date": "2026-11-02",
-   "last_date": "2026-11-05",
-   "owned_after": 2236033.0,
-   "avg_price": 75.9542,
-   "display_name": "Dylan G. Haggart",
-   "url": "https://www.sec.gov/Archives/edgar/data/1157408/000121390026117633/0001213900-26-117633-index.htm",
-   "return_pct": 2.4,
-   "last_price": 77.77
+   "return_pct": 10.4,
+   "last_price": 12.01
   },
   {
    "owner": "BIGLARI, SARDAR",
@@ -419,17 +419,17 @@
    "issuer": "Biglari Holdings Inc.",
    "issuer_cik": "1726173",
    "ticker": "BH",
-   "value": 20496800,
-   "shares": 41506.0,
-   "trades": 12,
+   "value": 24786075,
+   "shares": 53076.0,
+   "trades": 15,
    "first_date": "2026-11-11",
-   "last_date": "2026-11-23",
-   "owned_after": 1437908.0,
-   "avg_price": 493.8274,
+   "last_date": "2026-11-30",
+   "owned_after": 1449378.0,
+   "avg_price": 466.9921,
    "display_name": "Sardar Biglari",
-   "url": "https://www.sec.gov/Archives/edgar/data/1726173/000092189526003247/0000921895-26-003247-index.htm",
-   "return_pct": -24.3,
-   "last_price": 373.82
+   "url": "https://www.sec.gov/Archives/edgar/data/1726173/000092189526003269/0000921895-26-003269-index.htm",
+   "return_pct": -17.4,
+   "last_price": 385.85
   }
  ],
  "clusters": [
@@ -447,7 +447,7 @@
     "Halim Khouri (EVP, Chief Financial Officer)",
     "Scott A. Young (EVP, Chief Operating Officer)"
    ],
-   "last_price": 28.54
+   "last_price": 28.21
   },
   {
    "issuer": "Matador Resources Co",
@@ -463,7 +463,23 @@
     "Bryan A Erman (President)",
     "William Thomas Elsener (EVP, Reservoir Engineering)"
    ],
-   "last_price": 49.18
+   "last_price": 50.67
+  },
+  {
+   "issuer": "Global Net Lease, Inc.",
+   "ticker": "GNL",
+   "insiders": 8,
+   "value": 701270,
+   "last_date": "2026-11-27",
+   "names": [
+    "Edward M Weil Jr. (CEO, President & Director)",
+    "Leon Richardson (Director)",
+    "Jesse Charles Galloway (See Remarks)",
+    "Michael J. U. Monahan (Director)",
+    "Lisa Kabnick (Director)",
+    "Ori Kravel (Chief Operating Officer)"
+   ],
+   "last_price": 6.38
   },
   {
    "issuer": "Suncrete, Inc.",
@@ -479,23 +495,23 @@
     "Mark R Matteson (Director)",
     "Mark Alan Jones (Chief Operating Officer)"
    ],
-   "last_price": 6.52
+   "last_price": 6.11
   },
   {
-   "issuer": "Global Net Lease, Inc.",
-   "ticker": "GNL",
+   "issuer": "Drilling Tools International Corp",
+   "ticker": "DTI",
    "insiders": 7,
-   "value": 636280,
-   "last_date": "2026-11-20",
+   "value": 794120,
+   "last_date": "2026-11-25",
    "names": [
-    "Edward M Weil Jr. (CEO, President & Director)",
-    "Leon Richardson (Director)",
-    "Jesse Charles Galloway (See Remarks)",
-    "Lisa Kabnick (Director)",
-    "Ori Kravel (Chief Operating Officer)",
-    "Christopher J. Masterson (CFO, Secretary and Treasurer)"
+    "Jack D Furst (Director)",
+    "Robert Wayne Prejean (Chief Executive Officer & Director)",
+    "Aldo Rodriguez (Vice President of Sales)",
+    "Eric C Neuman (Director)",
+    "David Richard Johnson (Chief Financial Officer)",
+    "Ira Harris Green Jr (Director)"
    ],
-   "last_price": 6.46
+   "last_price": 1.84
   },
   {
    "issuer": "Larimar Therapeutics, Inc.",
@@ -511,7 +527,7 @@
     "Frank E Thomas (Director)",
     "Gopi Shankar (Chief Development Officer)"
    ],
-   "last_price": 3.29
+   "last_price": 3.47
   },
   {
    "issuer": "Forgent Power Solutions, Inc.",
@@ -527,23 +543,7 @@
     "Neel Bhatia (Director)",
     "Inez Lund (Chief Accounting Officer)"
    ],
-   "last_price": 20.73
-  },
-  {
-   "issuer": "Drilling Tools International Corp",
-   "ticker": "DTI",
-   "insiders": 6,
-   "value": 774800,
-   "last_date": "2026-11-20",
-   "names": [
-    "Jack D Furst (Director)",
-    "Robert Wayne Prejean (Chief Executive Officer & Director)",
-    "Aldo Rodriguez (Vice President of Sales)",
-    "Eric C Neuman (Director)",
-    "David Richard Johnson (Chief Financial Officer)",
-    "Ira Harris Green Jr (Director)"
-   ],
-   "last_price": 1.81
+   "last_price": 23.16
   },
   {
    "issuer": "AMDOCS LTD",
@@ -559,7 +559,7 @@
     "Yvette Kanouff (Director)",
     "John Anthony MacDonald (Director)"
    ],
-   "last_price": 43.37
+   "last_price": 43.54
   },
   {
    "issuer": "Csquare, Inc.",
@@ -574,27 +574,27 @@
     "Steven R. E. Cook (Chief Financial Officer)",
     "Terri Pizzuto (Director)"
    ],
-   "last_price": 16.0
+   "last_price": 16.69
   },
   {
-   "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-   "ticker": "TSM",
+   "issuer": "ITG, Inc./DE/",
+   "ticker": "ITG",
    "insiders": 5,
-   "value": 1191955,
-   "last_date": "2026-11-20",
+   "value": 1181660,
+   "last_date": "2026-11-13",
    "names": [
-    "Ursula M Burns (Director)",
-    "Lee-Chung Lu (VP)",
-    "Michael R Splinter (Director)",
-    "Lipen Yuan (VP)",
-    "Che-Chia Wei (Chairman and CEO & Director)"
+    "Peter Giacalone (Director)",
+    "Michael George Brooks (Director)",
+    "Andrew Parrott (Chief Executive Officer & Director)",
+    "William G Laperch (Director)",
+    "Francis A Braun III (Director)"
    ],
-   "last_price": 365.37
+   "last_price": 6.35
   }
  ],
- "purchases_in_window": 2359,
- "sales_in_window": 2580,
+ "purchases_in_window": 2670,
+ "sales_in_window": 2793,
  "errors": [],
  "notes": [],
- "requests": 1
+ "requests": 1031
 }
