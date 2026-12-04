@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-03T13:39:13+00:00",
- "asof": "2026-12-03",
+ "generated_at": "2026-12-04T19:51:35+00:00",
+ "asof": "2026-12-04",
  "window_days": 30,
  "coverage": {
-  "from": "2026-11-03",
-  "to": "2026-12-02",
+  "from": "2026-11-04",
+  "to": "2026-12-03",
   "days": 30
  },
  "history_from": "2026-10-01",
@@ -28,7 +28,7 @@
    "display_name": "Jeffrey Richart Geygan",
    "url": "https://www.sec.gov/Archives/edgar/data/1504678/000173354726000004/0001733547-26-000004-index.htm",
    "return_pct": -99.9,
-   "last_price": 0.19
+   "last_price": 0.15
   },
   {
    "owner": "BAKER BROS. ADVISORS LP",
@@ -48,8 +48,8 @@
    "avg_price": 150.37,
    "display_name": "BAKER BROS. ADVISORS LP",
    "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526482201/0001193125-26-482201-index.htm",
-   "return_pct": 18.5,
-   "last_price": 178.23
+   "return_pct": 15.9,
+   "last_price": 174.25
   },
   {
    "owner": "Harrison Street Real Assets Fund LLC",
@@ -69,29 +69,8 @@
    "avg_price": 26.4827,
    "display_name": "Harrison Street Real Assets Fund LLC",
    "url": "https://www.sec.gov/Archives/edgar/data/1969674/000168789826000013/0001687898-26-000013-index.htm",
-   "return_pct": 1.8,
-   "last_price": 26.97
-  },
-  {
-   "owner": "Seglem Trygve",
-   "owner_cik": "1681573",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 0,
-   "issuer": "KNOT Offshore Partners LP",
-   "issuer_cik": "1564180",
-   "ticker": "KNOP",
-   "value": 78363368,
-   "shares": 4872403.0,
-   "trades": 2,
-   "first_date": "2026-11-03",
-   "last_date": "2026-11-20",
-   "owned_after": 12450325.0,
-   "avg_price": 16.0831,
-   "display_name": "Trygve Seglem",
-   "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926130671/0001104659-26-130671-index.htm",
-   "return_pct": -40.7,
-   "last_price": 9.54
+   "return_pct": 2.1,
+   "last_price": 27.03
   },
   {
    "owner": "PAGLIUCA STEPHEN G",
@@ -111,8 +90,8 @@
    "avg_price": 197.8753,
    "display_name": "Stephen G Pagliuca",
    "url": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001416/0000899140-26-001416-index.htm",
-   "return_pct": 31.7,
-   "last_price": 260.64
+   "return_pct": 26.5,
+   "last_price": 250.28
   },
   {
    "owner": "RA CAPITAL MANAGEMENT, L.P.",
@@ -132,8 +111,29 @@
    "avg_price": 5.0,
    "display_name": "RA CAPITAL MANAGEMENT, L.P.",
    "url": "https://www.sec.gov/Archives/edgar/data/1835597/000123191926001588/0001231919-26-001588-index.htm",
-   "return_pct": -12.0,
-   "last_price": 4.4
+   "return_pct": -11.8,
+   "last_price": 4.41
+  },
+  {
+   "owner": "JAFFER REHAN",
+   "owner_cik": "1364501",
+   "role": "Director",
+   "is_exec": true,
+   "co_filers": 0,
+   "issuer": "Six Flags Entertainment Corporation/NEW",
+   "issuer_cik": "1999001",
+   "ticker": "FUN",
+   "value": 38894050,
+   "shares": 3545000.0,
+   "trades": 15,
+   "first_date": "2026-11-06",
+   "last_date": "2026-12-03",
+   "owned_after": 8445000.0,
+   "avg_price": 10.9715,
+   "display_name": "Rehan Jaffer",
+   "url": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000127/0001999001-26-000127-index.htm",
+   "return_pct": 7.6,
+   "last_price": 11.81
   },
   {
    "owner": "Troim Tor Olav",
@@ -153,8 +153,8 @@
    "avg_price": 3.474,
    "display_name": "Tor Olav Troim",
    "url": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026076150/0001628280-26-076150-index.htm",
-   "return_pct": 28.1,
-   "last_price": 4.45
+   "return_pct": 34.7,
+   "last_price": 4.68
   },
   {
    "owner": "BAKER BROS. ADVISORS LP",
@@ -174,8 +174,8 @@
    "avg_price": 381.4896,
    "display_name": "BAKER BROS. ADVISORS LP",
    "url": "https://www.sec.gov/Archives/edgar/data/1157601/000119312526452132/0001193125-26-452132-index.htm",
-   "return_pct": 17.1,
-   "last_price": 446.58
+   "return_pct": 20.5,
+   "last_price": 459.71
   },
   {
    "owner": "PRUDENTIAL FINANCIAL INC",
@@ -195,29 +195,29 @@
    "avg_price": 35.0,
    "display_name": "PRUDENTIAL FINANCIAL INC",
    "url": "https://www.sec.gov/Archives/edgar/data/1517518/000113777426000240/0001137774-26-000240-index.htm",
-   "return_pct": 44.6,
-   "last_price": 50.62
+   "return_pct": 39.9,
+   "last_price": 48.96
   },
   {
-   "owner": "JAFFER REHAN",
-   "owner_cik": "1364501",
+   "owner": "Seglem Trygve",
+   "owner_cik": "1681573",
    "role": "Director",
    "is_exec": true,
    "co_filers": 0,
-   "issuer": "Six Flags Entertainment Corporation/NEW",
-   "issuer_cik": "1999001",
-   "ticker": "FUN",
-   "value": 34815000,
-   "shares": 3200000.0,
-   "trades": 12,
-   "first_date": "2026-11-06",
-   "last_date": "2026-11-23",
-   "owned_after": 8100000.0,
-   "avg_price": 10.8797,
-   "display_name": "Rehan Jaffer",
-   "url": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000124/0001999001-26-000124-index.htm",
-   "return_pct": 7.6,
-   "last_price": 11.71
+   "issuer": "KNOT Offshore Partners LP",
+   "issuer_cik": "1564180",
+   "ticker": "KNOP",
+   "value": 34863375,
+   "shares": 2789070.0,
+   "trades": 1,
+   "first_date": "2026-11-20",
+   "last_date": "2026-11-20",
+   "owned_after": 12450325.0,
+   "avg_price": 12.5,
+   "display_name": "Trygve Seglem",
+   "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926130671/0001104659-26-130671-index.htm",
+   "return_pct": -24.1,
+   "last_price": 9.48
   }
  ],
  "top_exec": [
@@ -240,7 +240,7 @@
    "display_name": "Jeffrey Richart Geygan",
    "url": "https://www.sec.gov/Archives/edgar/data/1504678/000173354726000004/0001733547-26-000004-index.htm",
    "return_pct": -99.9,
-   "last_price": 0.19
+   "last_price": 0.15
   },
   {
    "owner": "BAKER BROS. ADVISORS LP",
@@ -260,29 +260,8 @@
    "avg_price": 150.37,
    "display_name": "BAKER BROS. ADVISORS LP",
    "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526482201/0001193125-26-482201-index.htm",
-   "return_pct": 18.5,
-   "last_price": 178.23
-  },
-  {
-   "owner": "Seglem Trygve",
-   "owner_cik": "1681573",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 0,
-   "issuer": "KNOT Offshore Partners LP",
-   "issuer_cik": "1564180",
-   "ticker": "KNOP",
-   "value": 78363368,
-   "shares": 4872403.0,
-   "trades": 2,
-   "first_date": "2026-11-03",
-   "last_date": "2026-11-20",
-   "owned_after": 12450325.0,
-   "avg_price": 16.0831,
-   "display_name": "Trygve Seglem",
-   "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926130671/0001104659-26-130671-index.htm",
-   "return_pct": -40.7,
-   "last_price": 9.54
+   "return_pct": 15.9,
+   "last_price": 174.25
   },
   {
    "owner": "PAGLIUCA STEPHEN G",
@@ -302,8 +281,8 @@
    "avg_price": 197.8753,
    "display_name": "Stephen G Pagliuca",
    "url": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001416/0000899140-26-001416-index.htm",
-   "return_pct": 31.7,
-   "last_price": 260.64
+   "return_pct": 26.5,
+   "last_price": 250.28
   },
   {
    "owner": "RA CAPITAL MANAGEMENT, L.P.",
@@ -323,8 +302,29 @@
    "avg_price": 5.0,
    "display_name": "RA CAPITAL MANAGEMENT, L.P.",
    "url": "https://www.sec.gov/Archives/edgar/data/1835597/000123191926001588/0001231919-26-001588-index.htm",
-   "return_pct": -12.0,
-   "last_price": 4.4
+   "return_pct": -11.8,
+   "last_price": 4.41
+  },
+  {
+   "owner": "JAFFER REHAN",
+   "owner_cik": "1364501",
+   "role": "Director",
+   "is_exec": true,
+   "co_filers": 0,
+   "issuer": "Six Flags Entertainment Corporation/NEW",
+   "issuer_cik": "1999001",
+   "ticker": "FUN",
+   "value": 38894050,
+   "shares": 3545000.0,
+   "trades": 15,
+   "first_date": "2026-11-06",
+   "last_date": "2026-12-03",
+   "owned_after": 8445000.0,
+   "avg_price": 10.9715,
+   "display_name": "Rehan Jaffer",
+   "url": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000127/0001999001-26-000127-index.htm",
+   "return_pct": 7.6,
+   "last_price": 11.81
   },
   {
    "owner": "Troim Tor Olav",
@@ -344,8 +344,8 @@
    "avg_price": 3.474,
    "display_name": "Tor Olav Troim",
    "url": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026076150/0001628280-26-076150-index.htm",
-   "return_pct": 28.1,
-   "last_price": 4.45
+   "return_pct": 34.7,
+   "last_price": 4.68
   },
   {
    "owner": "BAKER BROS. ADVISORS LP",
@@ -365,29 +365,29 @@
    "avg_price": 381.4896,
    "display_name": "BAKER BROS. ADVISORS LP",
    "url": "https://www.sec.gov/Archives/edgar/data/1157601/000119312526452132/0001193125-26-452132-index.htm",
-   "return_pct": 17.1,
-   "last_price": 446.58
+   "return_pct": 20.5,
+   "last_price": 459.71
   },
   {
-   "owner": "JAFFER REHAN",
-   "owner_cik": "1364501",
+   "owner": "Seglem Trygve",
+   "owner_cik": "1681573",
    "role": "Director",
    "is_exec": true,
    "co_filers": 0,
-   "issuer": "Six Flags Entertainment Corporation/NEW",
-   "issuer_cik": "1999001",
-   "ticker": "FUN",
-   "value": 34815000,
-   "shares": 3200000.0,
-   "trades": 12,
-   "first_date": "2026-11-06",
-   "last_date": "2026-11-23",
-   "owned_after": 8100000.0,
-   "avg_price": 10.8797,
-   "display_name": "Rehan Jaffer",
-   "url": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000124/0001999001-26-000124-index.htm",
-   "return_pct": 7.6,
-   "last_price": 11.71
+   "issuer": "KNOT Offshore Partners LP",
+   "issuer_cik": "1564180",
+   "ticker": "KNOP",
+   "value": 34863375,
+   "shares": 2789070.0,
+   "trades": 1,
+   "first_date": "2026-11-20",
+   "last_date": "2026-11-20",
+   "owned_after": 12450325.0,
+   "avg_price": 12.5,
+   "display_name": "Trygve Seglem",
+   "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926130671/0001104659-26-130671-index.htm",
+   "return_pct": -24.1,
+   "last_price": 9.48
   },
   {
    "owner": "BIGLARI, SARDAR",
@@ -407,8 +407,8 @@
    "avg_price": 466.9921,
    "display_name": "Sardar Biglari",
    "url": "https://www.sec.gov/Archives/edgar/data/1726173/000092189526003269/0000921895-26-003269-index.htm",
-   "return_pct": -19.3,
-   "last_price": 376.69
+   "return_pct": -13.3,
+   "last_price": 405.03
   },
   {
    "owner": "BAKER BROS. ADVISORS LP",
@@ -428,8 +428,8 @@
    "avg_price": 98.51,
    "display_name": "BAKER BROS. ADVISORS LP",
    "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526451994/0001193125-26-451994-index.htm",
-   "return_pct": 22.2,
-   "last_price": 120.38
+   "return_pct": 21.6,
+   "last_price": 119.83
   }
  ],
  "clusters": [
@@ -447,7 +447,7 @@
     "Bryan A Erman (President)",
     "William Thomas Elsener (EVP, Reservoir Engineering)"
    ],
-   "last_price": 50.47
+   "last_price": 48.98
   },
   {
    "issuer": "Global Net Lease, Inc.",
@@ -463,14 +463,14 @@
     "Lisa Kabnick (Director)",
     "Ori Kravel (Chief Operating Officer)"
    ],
-   "last_price": 6.35
+   "last_price": 6.32
   },
   {
    "issuer": "Suncrete, Inc.",
    "ticker": "RMIX",
    "insiders": 7,
-   "value": 2046802,
-   "last_date": "2026-11-20",
+   "value": 2077752,
+   "last_date": "2026-12-01",
    "names": [
     "David Rees-Jones (Director)",
     "Ned N Fleming III (Director)",
@@ -479,7 +479,7 @@
     "Mark R Matteson (Director)",
     "Mark Alan Jones (Chief Operating Officer)"
    ],
-   "last_price": 6.4
+   "last_price": 6.82
   },
   {
    "issuer": "Drilling Tools International Corp",
@@ -511,7 +511,7 @@
     "Frank E Thomas (Director)",
     "Gopi Shankar (Chief Development Officer)"
    ],
-   "last_price": 3.54
+   "last_price": 3.43
   },
   {
    "issuer": "Forgent Power Solutions, Inc.",
@@ -527,7 +527,7 @@
     "Neel Bhatia (Director)",
     "Inez Lund (Chief Accounting Officer)"
    ],
-   "last_price": 22.83
+   "last_price": 22.36
   },
   {
    "issuer": "AMDOCS LTD",
@@ -543,7 +543,23 @@
     "Yvette Kanouff (Director)",
     "John Anthony MacDonald (Director)"
    ],
-   "last_price": 44.21
+   "last_price": 44.7
+  },
+  {
+   "issuer": "Green Plains Inc.",
+   "ticker": "GPRE",
+   "insiders": 6,
+   "value": 452612,
+   "last_date": "2026-12-02",
+   "names": [
+    "Carl J. Grassi (Director)",
+    "Patrick Francis Sweeney (Director)",
+    "Imre Havasi (SVP Trading and Commercial Ops)",
+    "James D Anderson (Director)",
+    "Chris Osowski (President and CEO & Director)",
+    "Ann Reis (Chief Financial Officer)"
+   ],
+   "last_price": 12.43
   },
   {
    "issuer": "Csquare, Inc.",
@@ -558,7 +574,7 @@
     "Steven R. E. Cook (Chief Financial Officer)",
     "Terri Pizzuto (Director)"
    ],
-   "last_price": 16.58
+   "last_price": 16.62
   },
   {
    "issuer": "ITG, Inc./DE/",
@@ -573,27 +589,12 @@
     "William G Laperch (Director)",
     "Francis A Braun III (Director)"
    ],
-   "last_price": 6.58
-  },
-  {
-   "issuer": "UPBOUND GROUP, INC.",
-   "ticker": "UPBD",
-   "insiders": 5,
-   "value": 1097386,
-   "last_date": "2026-11-18",
-   "names": [
-    "Fahmi Karam (Chief Executive Officer & Director)",
-    "Harold G Lewis (Director)",
-    "Scott A. Young (EVP, Chief Operating Officer)",
-    "Rebecca Wooters (EVP, Chief Growth Officer)",
-    "Charu Jain (Director)"
-   ],
-   "last_price": 29.38
+   "last_price": 6.78
   }
  ],
- "purchases_in_window": 2709,
- "sales_in_window": 2770,
+ "purchases_in_window": 2754,
+ "sales_in_window": 2825,
  "errors": [],
  "notes": [],
- "requests": 863
+ "requests": 1171
 }

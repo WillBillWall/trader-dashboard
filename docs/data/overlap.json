@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T13:39:13+00:00",
- "asof": "2026-12-03",
+ "generated_at": "2026-12-04T19:51:35+00:00",
+ "asof": "2026-12-04",
  "rules": {
   "min_actors": 3,
   "min_groups": 2,
@@ -12,104 +12,15 @@
  },
  "windows": {
   "30": {
-   "from": "2026-11-03",
-   "to": "2026-12-03",
+   "from": "2026-11-04",
+   "to": "2026-12-04",
    "stats": {
-    "same": 225,
+    "same": 227,
     "cross_group": 22,
-    "conflicts": 36,
+    "conflicts": 34,
     "top_combo": 0
    },
    "same": [
-    {
-     "key": "cik:80424",
-     "ticker": "PG",
-     "company": "PROCTER & GAMBLE Co",
-     "dir": "sell",
-     "top": false,
-     "actors": 6,
-     "groups": {
-      "congress": 2,
-      "insider": 4
-     },
-     "start": "2026-11-03",
-     "end": "2026-11-24",
-     "value": 13588038,
-     "people": [
-      {
-       "g": "congress",
-       "who": "David J. Taylor",
-       "sub": "R · OH02",
-       "dir": "sell",
-       "start": "2026-11-05",
-       "end": "2026-11-24",
-       "value": 16000,
-       "trades": 2,
-       "detail": "2 trades; latest: Sale $1,001 - $15,000",
-       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf"
-      },
-      {
-       "g": "congress",
-       "who": "William R. Keating",
-       "sub": "D · MA09",
-       "dir": "sell",
-       "start": "2026-11-06",
-       "end": "2026-11-06",
-       "value": 8000,
-       "trades": 1,
-       "detail": "Sale $1,001 - $15,000",
-       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-      },
-      {
-       "g": "insider",
-       "who": "Andre Schulten",
-       "sub": "Chief Financial Officer",
-       "dir": "sell",
-       "start": "2026-11-04",
-       "end": "2026-11-05",
-       "value": 10732373,
-       "trades": 2,
-       "detail": "2 trades; latest: Sold 30,677 sh @ $169.00",
-       "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000273/0000080424-26-000273-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Matthew W. Janzaruk",
-       "sub": "SVP - Chief Accounting Officer",
-       "dir": "sell",
-       "start": "2026-11-03",
-       "end": "2026-11-03",
-       "value": 1545077,
-       "trades": 1,
-       "detail": "Sold 9,479 sh @ $163.00",
-       "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000270/0000080424-26-000270-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "de Azevedo Juliana Monteiro Santos",
-       "sub": "CEO - Grooming",
-       "dir": "sell",
-       "start": "2026-11-05",
-       "end": "2026-11-05",
-       "value": 907530,
-       "trades": 1,
-       "detail": "Sold 5,370 sh @ $169.00",
-       "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000272/0000080424-26-000272-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "El Hak Hesham Abd",
-       "sub": "CEO-Baby and Feminine Care",
-       "dir": "sell",
-       "start": "2026-11-12",
-       "end": "2026-11-12",
-       "value": 379058,
-       "trades": 1,
-       "detail": "Sold 2,250 sh @ $168.47",
-       "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000275/0000080424-26-000275-index.htm"
-      }
-     ]
-    },
     {
      "key": "cik:1116132",
      "ticker": "TPR",
@@ -188,79 +99,79 @@
      ]
     },
     {
-     "key": "cik:1551182",
-     "ticker": "ETN",
-     "company": "Eaton Corp plc",
-     "dir": "buy",
+     "key": "cik:80424",
+     "ticker": "PG",
+     "company": "PROCTER & GAMBLE Co",
+     "dir": "sell",
      "top": false,
      "actors": 5,
      "groups": {
-      "congress": 1,
-      "insider": 4
+      "congress": 2,
+      "insider": 3
      },
-     "start": "2026-11-03",
-     "end": "2026-11-25",
-     "value": 836479,
+     "start": "2026-11-04",
+     "end": "2026-11-24",
+     "value": 12042961,
      "people": [
       {
        "g": "congress",
        "who": "David J. Taylor",
        "sub": "R · OH02",
-       "dir": "buy",
-       "start": "2026-11-03",
-       "end": "2026-11-03",
+       "dir": "sell",
+       "start": "2026-11-05",
+       "end": "2026-11-24",
        "value": 16000,
        "trades": 2,
-       "detail": "2 trades; latest: Purchase $1,001 - $15,000",
-       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf"
+       "detail": "2 trades; latest: Sale $1,001 - $15,000",
+       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf"
       },
       {
-       "g": "insider",
-       "who": "Andrea Trabacchin",
-       "sub": "See Remarks below.",
-       "dir": "buy",
-       "start": "2026-11-25",
-       "end": "2026-11-25",
-       "value": 504256,
+       "g": "congress",
+       "who": "William R. Keating",
+       "sub": "D · MA09",
+       "dir": "sell",
+       "start": "2026-11-06",
+       "end": "2026-11-06",
+       "value": 8000,
        "trades": 1,
-       "detail": "Bought 1,650 sh @ $305.61",
-       "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926132815/0001104659-26-132815-index.htm"
+       "detail": "Sale $1,001 - $15,000",
+       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
       },
       {
        "g": "insider",
-       "who": "David B Foster",
-       "sub": "See Remarks below.",
-       "dir": "buy",
-       "start": "2026-11-16",
-       "end": "2026-11-20",
-       "value": 117788,
+       "who": "Andre Schulten",
+       "sub": "Chief Financial Officer",
+       "dir": "sell",
+       "start": "2026-11-04",
+       "end": "2026-11-05",
+       "value": 10732373,
        "trades": 2,
-       "detail": "2 trades; latest: Bought 150 sh @ $323.60",
-       "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926131074/0001104659-26-131074-index.htm"
+       "detail": "2 trades; latest: Sold 30,677 sh @ $169.00",
+       "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000273/0000080424-26-000273-index.htm"
       },
       {
        "g": "insider",
-       "who": "Gerald Johnson",
-       "sub": "Director",
-       "dir": "buy",
-       "start": "2026-11-16",
-       "end": "2026-11-16",
-       "value": 101646,
+       "who": "de Azevedo Juliana Monteiro Santos",
+       "sub": "CEO - Grooming",
+       "dir": "sell",
+       "start": "2026-11-05",
+       "end": "2026-11-05",
+       "value": 907530,
        "trades": 1,
-       "detail": "Bought 300 sh @ $338.82",
-       "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926129068/0001104659-26-129068-index.htm"
+       "detail": "Sold 5,370 sh @ $169.00",
+       "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000272/0000080424-26-000272-index.htm"
       },
       {
        "g": "insider",
-       "who": "Sternadt Paulo Ruiz",
-       "sub": "See Remarks below. & Director",
-       "dir": "buy",
-       "start": "2026-11-20",
-       "end": "2026-11-20",
-       "value": 96789,
+       "who": "El Hak Hesham Abd",
+       "sub": "CEO-Baby and Feminine Care",
+       "dir": "sell",
+       "start": "2026-11-12",
+       "end": "2026-11-12",
+       "value": 379058,
        "trades": 1,
-       "detail": "Bought 300 sh @ $322.63",
-       "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926131076/0001104659-26-131076-index.htm"
+       "detail": "Sold 2,250 sh @ $168.47",
+       "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000275/0000080424-26-000275-index.htm"
       }
      ]
     },
@@ -326,6 +237,124 @@
        "trades": 1,
        "detail": "Sold 3,000 sh @ $346.68",
        "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000191/0000354950-26-000191-index.htm"
+      }
+     ]
+    },
+    {
+     "key": "cik:21344",
+     "ticker": "KO",
+     "company": "COCA COLA CO",
+     "dir": "sell",
+     "top": false,
+     "actors": 4,
+     "groups": {
+      "congress": 1,
+      "insider": 3
+     },
+     "start": "2026-11-05",
+     "end": "2026-11-23",
+     "value": 10102408,
+     "people": [
+      {
+       "g": "congress",
+       "who": "Debbie Dingell",
+       "sub": "D · MI06",
+       "dir": "sell",
+       "start": "2026-11-23",
+       "end": "2026-11-23",
+       "value": 32500,
+       "trades": 1,
+       "detail": "Sale $15,001 - $50,000",
+       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf"
+      },
+      {
+       "g": "insider",
+       "who": "Manuel Arroyo",
+       "sub": "Executive Vice President",
+       "dir": "sell",
+       "start": "2026-11-17",
+       "end": "2026-11-17",
+       "value": 5723834,
+       "trades": 1,
+       "detail": "Sold 57,581 sh @ $99.40",
+       "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134426000177/0000021344-26-000177-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Nancy Quan",
+       "sub": "Executive Vice President",
+       "dir": "sell",
+       "start": "2026-11-05",
+       "end": "2026-11-12",
+       "value": 3438406,
+       "trades": 2,
+       "detail": "2 trades; latest: Sold 15,000 sh @ $98.00",
+       "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134426000173/0000021344-26-000173-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Monica Howard Douglas",
+       "sub": "Executive Vice President",
+       "dir": "sell",
+       "start": "2026-11-16",
+       "end": "2026-11-16",
+       "value": 907668,
+       "trades": 2,
+       "detail": "2 trades; latest: Sold 5,282 sh @ $100.14",
+       "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134426000175/0000021344-26-000175-index.htm"
+      }
+     ]
+    },
+    {
+     "key": "cik:27419",
+     "ticker": "TGT",
+     "company": "TARGET CORP",
+     "dir": "sell",
+     "top": false,
+     "actors": 3,
+     "groups": {
+      "congress": 1,
+      "insider": 2
+     },
+     "start": "2026-11-19",
+     "end": "2026-12-01",
+     "value": 11558995,
+     "people": [
+      {
+       "g": "congress",
+       "who": "Harriet M. Hageman",
+       "sub": "R · WY00",
+       "dir": "sell",
+       "start": "2026-11-24",
+       "end": "2026-11-24",
+       "value": 8000,
+       "trades": 1,
+       "detail": "Sale (partial) $1,001 - $15,000 (Spouse)",
+       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
+      },
+      {
+       "g": "insider",
+       "who": "Brian C Cornell",
+       "sub": "Executive Officer & Director",
+       "dir": "sell",
+       "start": "2026-11-24",
+       "end": "2026-12-01",
+       "value": 8660365,
+       "trades": 2,
+       "detail": "2 trades; latest: Sold 25,000 sh @ $170.91",
+       "url": "https://www.sec.gov/Archives/edgar/data/27419/000128870926000021/0001288709-26-000021-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "James Lee",
+       "sub": "Executive Officer",
+       "dir": "sell",
+       "start": "2026-11-19",
+       "end": "2026-11-19",
+       "value": 2890630,
+       "trades": 1,
+       "detail": "Sold 17,401 sh @ $166.12",
+       "url": "https://www.sec.gov/Archives/edgar/data/27419/000194181626000007/0001941816-26-000007-index.htm"
       }
      ]
     },
@@ -432,59 +461,6 @@
        "trades": 1,
        "detail": "Sold 671 sh @ $551.01",
        "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000325/0001137789-26-000325-index.htm"
-      }
-     ]
-    },
-    {
-     "key": "cik:16058",
-     "ticker": "CACI",
-     "company": "CACI INTERNATIONAL INC /DE/",
-     "dir": "sell",
-     "top": false,
-     "actors": 3,
-     "groups": {
-      "congress": 1,
-      "insider": 2
-     },
-     "start": "2026-11-03",
-     "end": "2026-11-11",
-     "value": 302343,
-     "people": [
-      {
-       "g": "congress",
-       "who": "William R. Keating",
-       "sub": "D · MA09",
-       "dir": "sell",
-       "start": "2026-11-06",
-       "end": "2026-11-06",
-       "value": 8000,
-       "trades": 1,
-       "detail": "Sale $1,001 - $15,000",
-       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-      },
-      {
-       "g": "insider",
-       "who": "Debora A Plunkett",
-       "sub": "Director",
-       "dir": "sell",
-       "start": "2026-11-11",
-       "end": "2026-11-11",
-       "value": 151883,
-       "trades": 1,
-       "detail": "Sold 235 sh @ $646.31",
-       "url": "https://www.sec.gov/Archives/edgar/data/16058/000162828026073435/0001628280-26-073435-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Lisa S Disbrow",
-       "sub": "Director",
-       "dir": "sell",
-       "start": "2026-11-03",
-       "end": "2026-11-03",
-       "value": 142460,
-       "trades": 1,
-       "detail": "Sold 210 sh @ $678.38",
-       "url": "https://www.sec.gov/Archives/edgar/data/16058/000171236026000007/0001712360-26-000007-index.htm"
       }
      ]
     },
@@ -649,47 +625,6 @@
        "trades": 19,
        "detail": "19 trades; latest: Sold 3,073 sh @ $3,325.80",
        "url": "https://www.sec.gov/Archives/edgar/data/866787/000122520826008760/0001225208-26-008760-index.htm"
-      }
-     ]
-    },
-    {
-     "key": "cik:1403161",
-     "ticker": "V",
-     "company": "VISA INC.",
-     "dir": "sell",
-     "top": false,
-     "actors": 2,
-     "groups": {
-      "congress": 1,
-      "insider": 1
-     },
-     "start": "2026-11-03",
-     "end": "2026-11-04",
-     "value": 14704998,
-     "people": [
-      {
-       "g": "congress",
-       "who": "David J. Taylor",
-       "sub": "R · OH02",
-       "dir": "sell",
-       "start": "2026-11-03",
-       "end": "2026-11-03",
-       "value": 16000,
-       "trades": 2,
-       "detail": "2 trades; latest: Sale $1,001 - $15,000",
-       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf"
-      },
-      {
-       "g": "insider",
-       "who": "Rajat Taneja",
-       "sub": "PRESIDENT, TECHNOLOGY",
-       "dir": "sell",
-       "start": "2026-11-04",
-       "end": "2026-11-04",
-       "value": 14688998,
-       "trades": 3,
-       "detail": "3 trades; latest: Sold 19,783 sh @ $427.36",
-       "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000136/0001403161-26-000136-index.htm"
       }
      ]
     },
@@ -1022,6 +957,47 @@
      ]
     },
     {
+     "key": "cik:16058",
+     "ticker": "CACI",
+     "company": "CACI INTERNATIONAL INC /DE/",
+     "dir": "sell",
+     "top": false,
+     "actors": 2,
+     "groups": {
+      "congress": 1,
+      "insider": 1
+     },
+     "start": "2026-11-06",
+     "end": "2026-11-11",
+     "value": 159883,
+     "people": [
+      {
+       "g": "congress",
+       "who": "William R. Keating",
+       "sub": "D · MA09",
+       "dir": "sell",
+       "start": "2026-11-06",
+       "end": "2026-11-06",
+       "value": 8000,
+       "trades": 1,
+       "detail": "Sale $1,001 - $15,000",
+       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+      },
+      {
+       "g": "insider",
+       "who": "Debora A Plunkett",
+       "sub": "Director",
+       "dir": "sell",
+       "start": "2026-11-11",
+       "end": "2026-11-11",
+       "value": 151883,
+       "trades": 1,
+       "detail": "Sold 235 sh @ $646.31",
+       "url": "https://www.sec.gov/Archives/edgar/data/16058/000162828026073435/0001628280-26-073435-index.htm"
+      }
+     ]
+    },
+    {
      "key": "cik:1689796",
      "ticker": "JBGS",
      "company": "JBG SMITH Properties",
@@ -1109,13 +1085,13 @@
      "company": "O REILLY AUTOMOTIVE INC",
      "dir": "sell",
      "top": false,
-     "actors": 12,
+     "actors": 11,
      "groups": {
-      "insider": 12
+      "insider": 11
      },
-     "start": "2026-11-03",
+     "start": "2026-11-04",
      "end": "2026-11-25",
-     "value": 21102148,
+     "value": 20402904,
      "people": [
       {
        "g": "insider",
@@ -1191,18 +1167,6 @@
       },
       {
        "g": "insider",
-       "who": "Larry Dean Gray",
-       "sub": "SVP OF INVENTORY MANAGEMENT",
-       "dir": "sell",
-       "start": "2026-11-03",
-       "end": "2026-11-03",
-       "value": 699244,
-       "trades": 1,
-       "detail": "Sold 7,750 sh @ $90.22",
-       "url": "https://www.sec.gov/Archives/edgar/data/898173/000198298126000006/0001982981-26-000006-index.htm"
-      },
-      {
-       "g": "insider",
        "who": "Mark Joseph Merz",
        "sub": "SVP OF INTERNATIONAL",
        "dir": "sell",
@@ -1274,8 +1238,8 @@
       "insider": 10
      },
      "start": "2026-11-06",
-     "end": "2026-11-30",
-     "value": 201713996,
+     "end": "2026-12-01",
+     "value": 221474632,
      "people": [
       {
        "g": "insider",
@@ -1283,11 +1247,11 @@
        "sub": "Chairman and CEO & Director",
        "dir": "sell",
        "start": "2026-11-06",
-       "end": "2026-11-30",
-       "value": 146212872,
-       "trades": 60,
-       "detail": "60 trades; latest: Sold 320 sh @ $538.39",
-       "url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000031/0001201232-26-000031-index.htm"
+       "end": "2026-12-01",
+       "value": 165412211,
+       "trades": 69,
+       "detail": "69 trades; latest: Sold 200 sh @ $543.04",
+       "url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000033/0001201232-26-000033-index.htm"
       },
       {
        "g": "insider",
@@ -1331,11 +1295,11 @@
        "sub": "SVP, COS to the Chairman & CEO",
        "dir": "sell",
        "start": "2026-11-09",
-       "end": "2026-11-16",
-       "value": 3886129,
-       "trades": 4,
-       "detail": "4 trades; latest: Sold 3,095 sh @ $539.13",
-       "url": "https://www.sec.gov/Archives/edgar/data/68505/000175079326000012/0001750793-26-000012-index.htm"
+       "end": "2026-12-01",
+       "value": 4447426,
+       "trades": 6,
+       "detail": "6 trades; latest: Sold 646 sh @ $549.39",
+       "url": "https://www.sec.gov/Archives/edgar/data/68505/000175079326000014/0001750793-26-000014-index.htm"
       },
       {
        "g": "insider",
@@ -1524,6 +1488,118 @@
      ]
     },
     {
+     "key": "cik:1048286",
+     "ticker": "MAR",
+     "company": "MARRIOTT INTERNATIONAL INC /MD/",
+     "dir": "sell",
+     "top": false,
+     "actors": 8,
+     "groups": {
+      "insider": 8
+     },
+     "start": "2026-11-04",
+     "end": "2026-12-02",
+     "value": 40397488,
+     "people": [
+      {
+       "g": "insider",
+       "who": "Anthony Capuano",
+       "sub": "President & CEO & Director",
+       "dir": "sell",
+       "start": "2026-11-04",
+       "end": "2026-11-04",
+       "value": 26616947,
+       "trades": 10,
+       "detail": "10 trades; latest: Sold 16,604 sh @ $421.97",
+       "url": "https://www.sec.gov/Archives/edgar/data/1048286/000122520826008743/0001225208-26-008743-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Deborah Marriott Harrison",
+       "sub": "Director",
+       "dir": "sell",
+       "start": "2026-11-10",
+       "end": "2026-11-10",
+       "value": 5049923,
+       "trades": 1,
+       "detail": "Sold 11,985 sh @ $421.35",
+       "url": "https://www.sec.gov/Archives/edgar/data/1048286/000122520826008892/0001225208-26-008892-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Yibing Mao",
+       "sub": "Pres. Greater China",
+       "dir": "sell",
+       "start": "2026-11-13",
+       "end": "2026-11-13",
+       "value": 2570460,
+       "trades": 1,
+       "detail": "Sold 6,000 sh @ $428.41",
+       "url": "https://www.sec.gov/Archives/edgar/data/1048286/000122520826009027/0001225208-26-009027-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Rena Hozore Reiss",
+       "sub": "EVP &  General Counsel",
+       "dir": "sell",
+       "start": "2026-11-04",
+       "end": "2026-11-04",
+       "value": 2103477,
+       "trades": 2,
+       "detail": "2 trades; latest: Sold 2,913 sh @ $423.32",
+       "url": "https://www.sec.gov/Archives/edgar/data/1048286/000122520826008741/0001225208-26-008741-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Benjamin T. Breland",
+       "sub": "CHRO & EVP, Global Ops. Serv.",
+       "dir": "sell",
+       "start": "2026-11-04",
+       "end": "2026-11-12",
+       "value": 2080544,
+       "trades": 2,
+       "detail": "2 trades; latest: Sold 2,408 sh @ $424.52",
+       "url": "https://www.sec.gov/Archives/edgar/data/1048286/000122520826008983/0001225208-26-008983-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Peggy Roe",
+       "sub": "EVP & Chf. Customer Officer",
+       "dir": "sell",
+       "start": "2026-12-01",
+       "end": "2026-12-01",
+       "value": 1007982,
+       "trades": 1,
+       "detail": "Sold 2,361 sh @ $426.93",
+       "url": "https://www.sec.gov/Archives/edgar/data/1048286/000122520826009304/0001225208-26-009304-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Neal Jones",
+       "sub": "President, EMEA",
+       "dir": "sell",
+       "start": "2026-12-02",
+       "end": "2026-12-02",
+       "value": 654727,
+       "trades": 1,
+       "detail": "Sold 1,538 sh @ $425.70",
+       "url": "https://www.sec.gov/Archives/edgar/data/1048286/000122520826009415/0001225208-26-009415-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Felitia Lee",
+       "sub": "Controller and CAO",
+       "dir": "sell",
+       "start": "2026-11-10",
+       "end": "2026-11-10",
+       "value": 313428,
+       "trades": 2,
+       "detail": "2 trades; latest: Sold 422 sh @ $425.00",
+       "url": "https://www.sec.gov/Archives/edgar/data/1048286/000122520826008893/0001225208-26-008893-index.htm"
+      }
+     ]
+    },
+    {
      "key": "cik:1468328",
      "ticker": "ADUS",
      "company": "Addus HomeCare Corp",
@@ -1632,6 +1708,118 @@
        "trades": 1,
        "detail": "Sold 2,062 sh @ $124.74",
        "url": "https://www.sec.gov/Archives/edgar/data/1468328/000143774926036192/0001437749-26-036192-index.htm"
+      }
+     ]
+    },
+    {
+     "key": "cik:313838",
+     "ticker": "SONY",
+     "company": "Sony Group Corp",
+     "dir": "sell",
+     "top": false,
+     "actors": 8,
+     "groups": {
+      "insider": 8
+     },
+     "start": "2026-12-02",
+     "end": "2026-12-03",
+     "value": 8695730,
+     "people": [
+      {
+       "g": "insider",
+       "who": "Jonathan J. Platt",
+       "sub": "See Remarks",
+       "dir": "sell",
+       "start": "2026-12-02",
+       "end": "2026-12-02",
+       "value": 4198494,
+       "trades": 1,
+       "detail": "Sold 157,542 sh @ $26.65",
+       "url": "https://www.sec.gov/Archives/edgar/data/313838/000119312526486401/0001193125-26-486401-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Hideaki Nishino",
+       "sub": "See Remarks",
+       "dir": "sell",
+       "start": "2026-12-02",
+       "end": "2026-12-03",
+       "value": 2369824,
+       "trades": 2,
+       "detail": "2 trades; latest: Sold 41,849 sh @ $26.92",
+       "url": "https://www.sec.gov/Archives/edgar/data/313838/000119312526486325/0001193125-26-486325-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Shinji Sashida",
+       "sub": "See Remarks",
+       "dir": "sell",
+       "start": "2026-12-02",
+       "end": "2026-12-02",
+       "value": 673111,
+       "trades": 2,
+       "detail": "2 trades; latest: Sold 11,800 sh @ $26.49",
+       "url": "https://www.sec.gov/Archives/edgar/data/313838/000119312526486358/0001193125-26-486358-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Hiroki Totoki",
+       "sub": "President and CEO & Director",
+       "dir": "sell",
+       "start": "2026-12-02",
+       "end": "2026-12-02",
+       "value": 585429,
+       "trades": 1,
+       "detail": "Sold 22,100 sh @ $26.49",
+       "url": "https://www.sec.gov/Archives/edgar/data/313838/000119312526486387/0001193125-26-486387-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Lin Imaizumi",
+       "sub": "Chief Financial Officer (CFO) & Director",
+       "dir": "sell",
+       "start": "2026-12-02",
+       "end": "2026-12-02",
+       "value": 336423,
+       "trades": 1,
+       "detail": "Sold 12,700 sh @ $26.49",
+       "url": "https://www.sec.gov/Archives/edgar/data/313838/000119312526486313/0001193125-26-486313-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Toshimoto Mitomo",
+       "sub": "Chief Strategy Officer (CSO)",
+       "dir": "sell",
+       "start": "2026-12-02",
+       "end": "2026-12-02",
+       "value": 233112,
+       "trades": 1,
+       "detail": "Sold 8,800 sh @ $26.49",
+       "url": "https://www.sec.gov/Archives/edgar/data/313838/000119312526486335/0001193125-26-486335-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Tsuyoshi Kodera",
+       "sub": "Chief Digital Officer (CDO)",
+       "dir": "sell",
+       "start": "2026-12-02",
+       "end": "2026-12-02",
+       "value": 177483,
+       "trades": 1,
+       "detail": "Sold 6,700 sh @ $26.49",
+       "url": "https://www.sec.gov/Archives/edgar/data/313838/000119312526486374/0001193125-26-486374-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Yasuhiro Ito",
+       "sub": "Chief People Officer (CPO)",
+       "dir": "sell",
+       "start": "2026-12-02",
+       "end": "2026-12-02",
+       "value": 121854,
+       "trades": 1,
+       "detail": "Sold 4,600 sh @ $26.49",
+       "url": "https://www.sec.gov/Archives/edgar/data/313838/000119312526486380/0001193125-26-486380-index.htm"
       }
      ]
     },
@@ -1748,106 +1936,6 @@
      ]
     },
     {
-     "key": "cik:1048286",
-     "ticker": "MAR",
-     "company": "MARRIOTT INTERNATIONAL INC /MD/",
-     "dir": "sell",
-     "top": false,
-     "actors": 7,
-     "groups": {
-      "insider": 7
-     },
-     "start": "2026-11-04",
-     "end": "2026-12-01",
-     "value": 39742761,
-     "people": [
-      {
-       "g": "insider",
-       "who": "Anthony Capuano",
-       "sub": "President & CEO & Director",
-       "dir": "sell",
-       "start": "2026-11-04",
-       "end": "2026-11-04",
-       "value": 26616947,
-       "trades": 10,
-       "detail": "10 trades; latest: Sold 16,604 sh @ $421.97",
-       "url": "https://www.sec.gov/Archives/edgar/data/1048286/000122520826008743/0001225208-26-008743-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Deborah Marriott Harrison",
-       "sub": "Director",
-       "dir": "sell",
-       "start": "2026-11-10",
-       "end": "2026-11-10",
-       "value": 5049923,
-       "trades": 1,
-       "detail": "Sold 11,985 sh @ $421.35",
-       "url": "https://www.sec.gov/Archives/edgar/data/1048286/000122520826008892/0001225208-26-008892-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Yibing Mao",
-       "sub": "Pres. Greater China",
-       "dir": "sell",
-       "start": "2026-11-13",
-       "end": "2026-11-13",
-       "value": 2570460,
-       "trades": 1,
-       "detail": "Sold 6,000 sh @ $428.41",
-       "url": "https://www.sec.gov/Archives/edgar/data/1048286/000122520826009027/0001225208-26-009027-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Rena Hozore Reiss",
-       "sub": "EVP &  General Counsel",
-       "dir": "sell",
-       "start": "2026-11-04",
-       "end": "2026-11-04",
-       "value": 2103477,
-       "trades": 2,
-       "detail": "2 trades; latest: Sold 2,913 sh @ $423.32",
-       "url": "https://www.sec.gov/Archives/edgar/data/1048286/000122520826008741/0001225208-26-008741-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Benjamin T. Breland",
-       "sub": "CHRO & EVP, Global Ops. Serv.",
-       "dir": "sell",
-       "start": "2026-11-04",
-       "end": "2026-11-12",
-       "value": 2080544,
-       "trades": 2,
-       "detail": "2 trades; latest: Sold 2,408 sh @ $424.52",
-       "url": "https://www.sec.gov/Archives/edgar/data/1048286/000122520826008983/0001225208-26-008983-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Peggy Roe",
-       "sub": "EVP & Chf. Customer Officer",
-       "dir": "sell",
-       "start": "2026-12-01",
-       "end": "2026-12-01",
-       "value": 1007982,
-       "trades": 1,
-       "detail": "Sold 2,361 sh @ $426.93",
-       "url": "https://www.sec.gov/Archives/edgar/data/1048286/000122520826009304/0001225208-26-009304-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Felitia Lee",
-       "sub": "Controller and CAO",
-       "dir": "sell",
-       "start": "2026-11-10",
-       "end": "2026-11-10",
-       "value": 313428,
-       "trades": 2,
-       "detail": "2 trades; latest: Sold 422 sh @ $425.00",
-       "url": "https://www.sec.gov/Archives/edgar/data/1048286/000122520826008893/0001225208-26-008893-index.htm"
-      }
-     ]
-    },
-    {
      "key": "cik:314808",
      "ticker": "VAL",
      "company": "Valaris Ltd",
@@ -1946,106 +2034,6 @@
        "url": "https://www.sec.gov/Archives/edgar/data/314808/000119312526483986/0001193125-26-483986-index.htm"
       }
      ]
-    },
-    {
-     "key": "cik:313927",
-     "ticker": "CHD",
-     "company": "CHURCH & DWIGHT CO INC /DE/",
-     "dir": "sell",
-     "top": false,
-     "actors": 7,
-     "groups": {
-      "insider": 7
-     },
-     "start": "2026-11-03",
-     "end": "2026-11-17",
-     "value": 16387539,
-     "people": [
-      {
-       "g": "insider",
-       "who": "Richard A Dierker",
-       "sub": "President and CEO & Director",
-       "dir": "sell",
-       "start": "2026-11-03",
-       "end": "2026-11-03",
-       "value": 9133047,
-       "trades": 1,
-       "detail": "Sold 83,340 sh @ $109.59",
-       "url": "https://www.sec.gov/Archives/edgar/data/313927/000031392726000344/0000313927-26-000344-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Surabhi Pokhriyal",
-       "sub": "EVP Chief Digital Growth Offic",
-       "dir": "sell",
-       "start": "2026-11-10",
-       "end": "2026-11-10",
-       "value": 2443833,
-       "trades": 1,
-       "detail": "Sold 21,970 sh @ $111.23",
-       "url": "https://www.sec.gov/Archives/edgar/data/313927/000101297526001037/0001012975-26-001037-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Janet S. Vergis",
-       "sub": "Director",
-       "dir": "sell",
-       "start": "2026-11-11",
-       "end": "2026-11-11",
-       "value": 1298080,
-       "trades": 1,
-       "detail": "Sold 11,590 sh @ $112.00",
-       "url": "https://www.sec.gov/Archives/edgar/data/313927/000101297526001053/0001012975-26-001053-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Susan G Saideman",
-       "sub": "Director",
-       "dir": "sell",
-       "start": "2026-11-16",
-       "end": "2026-11-16",
-       "value": 990382,
-       "trades": 1,
-       "detail": "Sold 8,650 sh @ $114.50",
-       "url": "https://www.sec.gov/Archives/edgar/data/313927/000031392726000363/0000313927-26-000363-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Brian D Buchert",
-       "sub": "EVP of Strategy, M&A, and BP",
-       "dir": "sell",
-       "start": "2026-11-17",
-       "end": "2026-11-17",
-       "value": 981795,
-       "trades": 1,
-       "detail": "Sold 8,700 sh @ $112.85",
-       "url": "https://www.sec.gov/Archives/edgar/data/313927/000031392726000367/0000313927-26-000367-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Michael Read",
-       "sub": "EVP, International",
-       "dir": "sell",
-       "start": "2026-11-04",
-       "end": "2026-11-04",
-       "value": 976938,
-       "trades": 1,
-       "detail": "Sold 8,700 sh @ $112.29",
-       "url": "https://www.sec.gov/Archives/edgar/data/313927/000031392726000347/0000313927-26-000347-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Ravichandra Krishnamurty Saligram",
-       "sub": "Director",
-       "dir": "sell",
-       "start": "2026-11-04",
-       "end": "2026-11-04",
-       "value": 563464,
-       "trades": 1,
-       "detail": "Sold 5,000 sh @ $112.69",
-       "url": "https://www.sec.gov/Archives/edgar/data/313927/000031392726000349/0000313927-26-000349-index.htm"
-      }
-     ]
     }
    ],
    "conflicts": [
@@ -2053,32 +2041,19 @@
      "key": "cik:1551182",
      "ticker": "ETN",
      "company": "Eaton Corp plc",
-     "buyers": 5,
+     "buyers": 4,
      "sellers": 1,
      "buy_groups": {
-      "congress": 1,
       "insider": 4
      },
      "sell_groups": {
       "congress": 1
      },
-     "start": "2026-11-03",
+     "start": "2026-11-10",
      "end": "2026-11-25",
-     "buy_value": 836479,
+     "buy_value": 820479,
      "sell_value": 32500,
      "people": [
-      {
-       "g": "congress",
-       "who": "David J. Taylor",
-       "sub": "R · OH02",
-       "dir": "buy",
-       "start": "2026-11-03",
-       "end": "2026-11-03",
-       "value": 16000,
-       "trades": 2,
-       "detail": "2 trades; latest: Purchase $1,001 - $15,000",
-       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf"
-      },
       {
        "g": "insider",
        "who": "Andrea Trabacchin",
@@ -2253,9 +2228,9 @@
      ]
     },
     {
-     "key": "cik:908937",
-     "ticker": "SIRI",
-     "company": "SIRIUS XM HOLDINGS INC.",
+     "key": "cik:64803",
+     "ticker": "CVS",
+     "company": "CVS HEALTH Corp",
      "buyers": 1,
      "sellers": 1,
      "buy_groups": {
@@ -2264,34 +2239,34 @@
      "sell_groups": {
       "congress": 1
      },
-     "start": "2026-11-03",
-     "end": "2026-11-04",
-     "buy_value": 3426850,
-     "sell_value": 75000,
+     "start": "2026-11-06",
+     "end": "2026-11-09",
+     "buy_value": 2001315,
+     "sell_value": 40500,
      "people": [
       {
        "g": "insider",
-       "who": "BERKSHIRE HATHAWAY INC",
-       "sub": "10% Owner",
+       "who": "Prem S Shah",
+       "sub": "EVP and Group President",
        "dir": "buy",
-       "start": "2026-11-03",
-       "end": "2026-11-03",
-       "value": 3426850,
+       "start": "2026-11-06",
+       "end": "2026-11-06",
+       "value": 2001315,
        "trades": 1,
-       "detail": "Bought 113,348 sh @ $30.23",
-       "url": "https://www.sec.gov/Archives/edgar/data/908937/000119312526445930/0001193125-26-445930-index.htm"
+       "detail": "Bought 23,855 sh @ $83.89",
+       "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480326000112/0000064803-26-000112-index.htm"
       },
       {
        "g": "congress",
-       "who": "John W. Hickenlooper",
-       "sub": "D · Sen. CO",
+       "who": "Harriet M. Hageman",
+       "sub": "R · WY00",
        "dir": "sell",
-       "start": "2026-11-04",
-       "end": "2026-11-04",
-       "value": 75000,
-       "trades": 1,
-       "detail": "Sale (partial) $50,001 - $100,000 (Spouse)",
-       "url": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/"
+       "start": "2026-11-09",
+       "end": "2026-11-09",
+       "value": 40500,
+       "trades": 2,
+       "detail": "2 trades; latest: Sale $15,001 - $50,000 (Spouse)",
+       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
       }
      ]
     },
@@ -2421,49 +2396,6 @@
        "trades": 1,
        "detail": "Sale $1,001 - $15,000",
        "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-      }
-     ]
-    },
-    {
-     "key": "cik:1580905",
-     "ticker": "IBP",
-     "company": "Installed Building Products, Inc.",
-     "buyers": 1,
-     "sellers": 1,
-     "buy_groups": {
-      "congress": 1
-     },
-     "sell_groups": {
-      "insider": 1
-     },
-     "start": "2026-11-03",
-     "end": "2026-11-18",
-     "buy_value": 8000,
-     "sell_value": 136673,
-     "people": [
-      {
-       "g": "congress",
-       "who": "David J. Taylor",
-       "sub": "R · OH02",
-       "dir": "buy",
-       "start": "2026-11-03",
-       "end": "2026-11-03",
-       "value": 8000,
-       "trades": 1,
-       "detail": "Purchase $1,001 - $15,000",
-       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf"
-      },
-      {
-       "g": "insider",
-       "who": "Michael H Thomas",
-       "sub": "Director",
-       "dir": "sell",
-       "start": "2026-11-18",
-       "end": "2026-11-18",
-       "value": 136673,
-       "trades": 1,
-       "detail": "Sold 598 sh @ $228.55",
-       "url": "https://www.sec.gov/Archives/edgar/data/1580905/000162828026075301/0001628280-26-075301-index.htm"
       }
      ]
     },
@@ -3143,6 +3075,73 @@
      ]
     },
     {
+     "key": "cik:1793229",
+     "ticker": "CTEV",
+     "company": "Claritev Corp",
+     "buyers": 2,
+     "sellers": 2,
+     "buy_groups": {
+      "insider": 2
+     },
+     "sell_groups": {
+      "insider": 2
+     },
+     "start": "2026-11-09",
+     "end": "2026-12-01",
+     "buy_value": 3520514,
+     "sell_value": 22317754,
+     "people": [
+      {
+       "g": "insider",
+       "who": "ARES MANAGEMENT LLC",
+       "sub": "10% Owner",
+       "dir": "buy",
+       "start": "2026-11-09",
+       "end": "2026-11-11",
+       "value": 3326032,
+       "trades": 3,
+       "detail": "3 trades; latest: Bought 13,587 sh @ $28.73",
+       "url": "https://www.sec.gov/Archives/edgar/data/1793229/000110465926128661/0001104659-26-128661-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Travis Dalton",
+       "sub": "Pres., CEO & Executive Chair & Director",
+       "dir": "buy",
+       "start": "2026-11-11",
+       "end": "2026-11-20",
+       "value": 194482,
+       "trades": 2,
+       "detail": "2 trades; latest: Bought 2,250 sh @ $19.80",
+       "url": "https://www.sec.gov/Archives/edgar/data/1793229/000184140926000009/0001841409-26-000009-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Music Investments, L.P.",
+       "sub": "10% Owner",
+       "dir": "sell",
+       "start": "2026-12-01",
+       "end": "2026-12-01",
+       "value": 20499999,
+       "trades": 7,
+       "detail": "7 trades; latest: Sold 42,801 sh @ $20.50",
+       "url": "https://www.sec.gov/Archives/edgar/data/1793229/000119312526487527/0001193125-26-487527-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Michael Stuart Klein",
+       "sub": "Director",
+       "dir": "sell",
+       "start": "2026-11-10",
+       "end": "2026-11-12",
+       "value": 1817755,
+       "trades": 3,
+       "detail": "3 trades; latest: Sold 20,067 sh @ $27.07",
+       "url": "https://www.sec.gov/Archives/edgar/data/1793229/000162828026073539/0001628280-26-073539-index.htm"
+      }
+     ]
+    },
+    {
      "key": "cik:1712184",
      "ticker": "LILA",
      "company": "Liberty Latin America Ltd.",
@@ -3222,9 +3221,9 @@
       "insider": 2
      },
      "start": "2026-11-13",
-     "end": "2026-11-19",
+     "end": "2026-12-02",
      "buy_value": 3547771,
-     "sell_value": 474697,
+     "sell_value": 853340,
      "people": [
       {
        "g": "insider",
@@ -3256,11 +3255,11 @@
        "sub": "See Remarks & Director",
        "dir": "sell",
        "start": "2026-11-19",
-       "end": "2026-11-19",
-       "value": 373921,
-       "trades": 1,
-       "detail": "Sold 76,891 sh @ $4.86",
-       "url": "https://www.sec.gov/Archives/edgar/data/1337634/000162828026075335/0001628280-26-075335-index.htm"
+       "end": "2026-12-02",
+       "value": 752564,
+       "trades": 3,
+       "detail": "3 trades; latest: Sold 25,000 sh @ $5.12",
+       "url": "https://www.sec.gov/Archives/edgar/data/1337634/000162828026077286/0001628280-26-077286-index.htm"
       },
       {
        "g": "insider",
@@ -3576,61 +3575,6 @@
      ]
     },
     {
-     "key": "cik:1793229",
-     "ticker": "CTEV",
-     "company": "Claritev Corp",
-     "buyers": 2,
-     "sellers": 1,
-     "buy_groups": {
-      "insider": 2
-     },
-     "sell_groups": {
-      "insider": 1
-     },
-     "start": "2026-11-09",
-     "end": "2026-11-20",
-     "buy_value": 3520514,
-     "sell_value": 1817755,
-     "people": [
-      {
-       "g": "insider",
-       "who": "ARES MANAGEMENT LLC",
-       "sub": "10% Owner",
-       "dir": "buy",
-       "start": "2026-11-09",
-       "end": "2026-11-11",
-       "value": 3326032,
-       "trades": 3,
-       "detail": "3 trades; latest: Bought 13,587 sh @ $28.73",
-       "url": "https://www.sec.gov/Archives/edgar/data/1793229/000110465926128661/0001104659-26-128661-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Travis Dalton",
-       "sub": "Pres., CEO & Executive Chair & Director",
-       "dir": "buy",
-       "start": "2026-11-11",
-       "end": "2026-11-20",
-       "value": 194482,
-       "trades": 2,
-       "detail": "2 trades; latest: Bought 2,250 sh @ $19.80",
-       "url": "https://www.sec.gov/Archives/edgar/data/1793229/000184140926000009/0001841409-26-000009-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Michael Stuart Klein",
-       "sub": "Director",
-       "dir": "sell",
-       "start": "2026-11-10",
-       "end": "2026-11-12",
-       "value": 1817755,
-       "trades": 3,
-       "detail": "3 trades; latest: Sold 20,067 sh @ $27.07",
-       "url": "https://www.sec.gov/Archives/edgar/data/1793229/000162828026073539/0001628280-26-073539-index.htm"
-      }
-     ]
-    },
-    {
      "key": "cik:800457",
      "ticker": "DGICA",
      "company": "DONEGAL GROUP INC",
@@ -3642,9 +3586,9 @@
      "sell_groups": {
       "insider": 2
      },
-     "start": "2026-11-03",
+     "start": "2026-11-04",
      "end": "2026-11-25",
-     "buy_value": 2854722,
+     "buy_value": 2714516,
      "sell_value": 457200,
      "people": [
       {
@@ -3652,11 +3596,11 @@
        "who": "DONEGAL MUTUAL INSURANCE CO",
        "sub": "10% Owner",
        "dir": "buy",
-       "start": "2026-11-03",
+       "start": "2026-11-04",
        "end": "2026-11-25",
-       "value": 2854722,
-       "trades": 18,
-       "detail": "18 trades; latest: Bought 10,000 sh @ $19.02",
+       "value": 2714516,
+       "trades": 17,
+       "detail": "17 trades; latest: Bought 10,000 sh @ $19.02",
        "url": "https://www.sec.gov/Archives/edgar/data/800457/000093559626000034/0000935596-26-000034-index.htm"
       },
       {
@@ -3796,6 +3740,61 @@
      ]
     },
     {
+     "key": "cik:350698",
+     "ticker": "AN",
+     "company": "AUTONATION, INC.",
+     "buyers": 2,
+     "sellers": 1,
+     "buy_groups": {
+      "insider": 2
+     },
+     "sell_groups": {
+      "insider": 1
+     },
+     "start": "2026-11-05",
+     "end": "2026-12-01",
+     "buy_value": 298004,
+     "sell_value": 1492982,
+     "people": [
+      {
+       "g": "insider",
+       "who": "Thomas A Szlosek",
+       "sub": "EVP & CFO",
+       "dir": "buy",
+       "start": "2026-11-05",
+       "end": "2026-11-06",
+       "value": 199800,
+       "trades": 2,
+       "detail": "2 trades; latest: Bought 541 sh @ $184.56",
+       "url": "https://www.sec.gov/Archives/edgar/data/350698/000129316726000008/0001293167-26-000008-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Jacqueline A Travisano",
+       "sub": "Director",
+       "dir": "buy",
+       "start": "2026-11-05",
+       "end": "2026-11-05",
+       "value": 98204,
+       "trades": 1,
+       "detail": "Bought 530 sh @ $185.29",
+       "url": "https://www.sec.gov/Archives/edgar/data/350698/000173809626000003/0001738096-26-000003-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Gianluca Camplone",
+       "sub": "COO, AN Parts & EVP, Bus Dev",
+       "dir": "sell",
+       "start": "2026-12-01",
+       "end": "2026-12-01",
+       "value": 1492982,
+       "trades": 1,
+       "detail": "Sold 8,200 sh @ $182.07",
+       "url": "https://www.sec.gov/Archives/edgar/data/350698/000035069826000032/0000350698-26-000032-index.htm"
+      }
+     ]
+    },
+    {
      "key": "cik:1127371",
      "ticker": "CWBC",
      "company": "Community West Bancshares",
@@ -3908,12 +3907,12 @@
    ]
   },
   "90": {
-   "from": "2026-09-04",
-   "to": "2026-12-03",
+   "from": "2026-09-05",
+   "to": "2026-12-04",
    "stats": {
-    "same": 449,
-    "cross_group": 193,
-    "conflicts": 180,
+    "same": 463,
+    "cross_group": 195,
+    "conflicts": 185,
     "top_combo": 1
    },
    "same": [
@@ -4716,96 +4715,6 @@
      ]
     },
     {
-     "key": "cik:1403161",
-     "ticker": "V",
-     "company": "VISA INC.",
-     "dir": "sell",
-     "top": false,
-     "actors": 6,
-     "groups": {
-      "fund": 1,
-      "congress": 3,
-      "insider": 2
-     },
-     "start": "2026-07-01",
-     "end": "2026-11-04",
-     "value": 779150329,
-     "people": [
-      {
-       "g": "fund",
-       "who": "Andreas Halvorsen",
-       "sub": "Viking Global",
-       "dir": "sell",
-       "start": "2026-07-01",
-       "end": "2026-09-30",
-       "value": 749495185,
-       "trades": 1,
-       "detail": "Reduced -33% in Q3 2026",
-       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1103804&type=13F-HR"
-      },
-      {
-       "g": "congress",
-       "who": "Pete Sessions",
-       "sub": "R · TX17",
-       "dir": "sell",
-       "start": "2026-10-02",
-       "end": "2026-10-02",
-       "value": 32500,
-       "trades": 1,
-       "detail": "Sale $15,001 - $50,000 (Spouse)",
-       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf"
-      },
-      {
-       "g": "congress",
-       "who": "David J. Taylor",
-       "sub": "R · OH02",
-       "dir": "sell",
-       "start": "2026-10-15",
-       "end": "2026-11-03",
-       "value": 24000,
-       "trades": 3,
-       "detail": "3 trades; latest: Sale $1,001 - $15,000",
-       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf"
-      },
-      {
-       "g": "congress",
-       "who": "Sheldon Whitehouse",
-       "sub": "D · Sen. RI",
-       "dir": "sell",
-       "start": "2026-09-04",
-       "end": "2026-09-04",
-       "value": 16000,
-       "trades": 2,
-       "detail": "2 trades; latest: Sale (partial) $1,001 - $15,000",
-       "url": "https://efdsearch.senate.gov/search/view/ptr/6bf3b6f7-9e1b-499a-bd5a-990292ce2e72/"
-      },
-      {
-       "g": "insider",
-       "who": "Rajat Taneja",
-       "sub": "PRESIDENT, TECHNOLOGY",
-       "dir": "sell",
-       "start": "2026-11-02",
-       "end": "2026-11-04",
-       "value": 29331400,
-       "trades": 4,
-       "detail": "4 trades; latest: Sold 19,783 sh @ $427.36",
-       "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000136/0001403161-26-000136-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Lloyd Carney",
-       "sub": "Director",
-       "dir": "sell",
-       "start": "2026-10-30",
-       "end": "2026-10-30",
-       "value": 251244,
-       "trades": 1,
-       "detail": "Sold 605 sh @ $415.28",
-       "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000128/0001403161-26-000128-index.htm"
-      }
-     ]
-    },
-    {
      "key": "cik:89800",
      "ticker": "SHW",
      "company": "SHERWIN WILLIAMS CO",
@@ -5072,6 +4981,84 @@
        "trades": 1,
        "detail": "Sold 5,727 sh @ $64.55",
        "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000312/0001065280-26-000312-index.htm"
+      }
+     ]
+    },
+    {
+     "key": "cik:1403161",
+     "ticker": "V",
+     "company": "VISA INC.",
+     "dir": "sell",
+     "top": false,
+     "actors": 5,
+     "groups": {
+      "fund": 1,
+      "congress": 2,
+      "insider": 2
+     },
+     "start": "2026-07-01",
+     "end": "2026-11-04",
+     "value": 779134329,
+     "people": [
+      {
+       "g": "fund",
+       "who": "Andreas Halvorsen",
+       "sub": "Viking Global",
+       "dir": "sell",
+       "start": "2026-07-01",
+       "end": "2026-09-30",
+       "value": 749495185,
+       "trades": 1,
+       "detail": "Reduced -33% in Q3 2026",
+       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1103804&type=13F-HR"
+      },
+      {
+       "g": "congress",
+       "who": "Pete Sessions",
+       "sub": "R · TX17",
+       "dir": "sell",
+       "start": "2026-10-02",
+       "end": "2026-10-02",
+       "value": 32500,
+       "trades": 1,
+       "detail": "Sale $15,001 - $50,000 (Spouse)",
+       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf"
+      },
+      {
+       "g": "congress",
+       "who": "David J. Taylor",
+       "sub": "R · OH02",
+       "dir": "sell",
+       "start": "2026-10-15",
+       "end": "2026-11-03",
+       "value": 24000,
+       "trades": 3,
+       "detail": "3 trades; latest: Sale $1,001 - $15,000",
+       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf"
+      },
+      {
+       "g": "insider",
+       "who": "Rajat Taneja",
+       "sub": "PRESIDENT, TECHNOLOGY",
+       "dir": "sell",
+       "start": "2026-11-02",
+       "end": "2026-11-04",
+       "value": 29331400,
+       "trades": 4,
+       "detail": "4 trades; latest: Sold 19,783 sh @ $427.36",
+       "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000136/0001403161-26-000136-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Lloyd Carney",
+       "sub": "Director",
+       "dir": "sell",
+       "start": "2026-10-30",
+       "end": "2026-10-30",
+       "value": 251244,
+       "trades": 1,
+       "detail": "Sold 605 sh @ $415.28",
+       "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000128/0001403161-26-000128-index.htm"
       }
      ]
     },
@@ -6464,6 +6451,95 @@
      ]
     },
     {
+     "key": "cik:783325",
+     "ticker": "WEC",
+     "company": "WEC ENERGY GROUP, INC.",
+     "dir": "sell",
+     "top": false,
+     "actors": 6,
+     "groups": {
+      "fund": 1,
+      "insider": 5
+     },
+     "start": "2026-07-01",
+     "end": "2026-12-02",
+     "value": 18195785,
+     "people": [
+      {
+       "g": "fund",
+       "who": "Soros Fund Management",
+       "sub": "Soros Fund Management",
+       "dir": "sell",
+       "start": "2026-07-01",
+       "end": "2026-09-30",
+       "value": 11223566,
+       "trades": 1,
+       "detail": "Reduced -21% in Q3 2026",
+       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1029160&type=13F-HR"
+      },
+      {
+       "g": "insider",
+       "who": "Scott J Lauber",
+       "sub": "President and CEO & Director",
+       "dir": "sell",
+       "start": "2026-11-12",
+       "end": "2026-11-13",
+       "value": 3104022,
+       "trades": 2,
+       "detail": "2 trades; latest: Sold 22,422 sh @ $117.16",
+       "url": "https://www.sec.gov/Archives/edgar/data/783325/000164676026000008/0001646760-26-000008-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Margaret C Kelsey",
+       "sub": "Executive VP & General Counsel",
+       "dir": "sell",
+       "start": "2026-11-10",
+       "end": "2026-11-10",
+       "value": 2157319,
+       "trades": 1,
+       "detail": "Sold 18,380 sh @ $117.37",
+       "url": "https://www.sec.gov/Archives/edgar/data/783325/000118560326000008/0001185603-26-000008-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Molly A Mulroy",
+       "sub": "EVP & Chief Admin Officer",
+       "dir": "sell",
+       "start": "2026-11-04",
+       "end": "2026-11-25",
+       "value": 1067017,
+       "trades": 2,
+       "detail": "2 trades; latest: Sold 4,345 sh @ $119.13",
+       "url": "https://www.sec.gov/Archives/edgar/data/783325/000187517026000007/0001875170-26-000007-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Anthony Reese",
+       "sub": "Vice President and Treasurer",
+       "dir": "sell",
+       "start": "2026-12-02",
+       "end": "2026-12-02",
+       "value": 381531,
+       "trades": 1,
+       "detail": "Sold 3,207 sh @ $118.97",
+       "url": "https://www.sec.gov/Archives/edgar/data/783325/000178930026000007/0001789300-26-000007-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Joshua M Erickson",
+       "sub": "VP and Deputy General Counsel",
+       "dir": "sell",
+       "start": "2026-11-12",
+       "end": "2026-11-12",
+       "value": 262330,
+       "trades": 1,
+       "detail": "Sold 2,225 sh @ $117.90",
+       "url": "https://www.sec.gov/Archives/edgar/data/783325/000187481426000005/0001874814-26-000005-index.htm"
+      }
+     ]
+    },
+    {
      "key": "cik:896159",
      "ticker": "CB",
      "company": "Chubb Ltd",
@@ -6553,6 +6629,95 @@
      ]
     },
     {
+     "key": "cik:21344",
+     "ticker": "KO",
+     "company": "COCA COLA CO",
+     "dir": "sell",
+     "top": false,
+     "actors": 6,
+     "groups": {
+      "congress": 2,
+      "insider": 4
+     },
+     "start": "2026-10-14",
+     "end": "2026-11-23",
+     "value": 16521459,
+     "people": [
+      {
+       "g": "congress",
+       "who": "Debbie Dingell",
+       "sub": "D · MI06",
+       "dir": "sell",
+       "start": "2026-11-23",
+       "end": "2026-11-23",
+       "value": 32500,
+       "trades": 1,
+       "detail": "Sale $15,001 - $50,000",
+       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf"
+      },
+      {
+       "g": "congress",
+       "who": "Harriet M. Hageman",
+       "sub": "R · WY00",
+       "dir": "sell",
+       "start": "2026-10-14",
+       "end": "2026-10-14",
+       "value": 8000,
+       "trades": 1,
+       "detail": "Sale (partial) $1,001 - $15,000 (Spouse)",
+       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+      },
+      {
+       "g": "insider",
+       "who": "Beatriz R Perez",
+       "sub": "Executive Vice President",
+       "dir": "sell",
+       "start": "2026-11-02",
+       "end": "2026-11-02",
+       "value": 6411051,
+       "trades": 3,
+       "detail": "3 trades; latest: Sold 26,867 sh @ $95.02",
+       "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134426000169/0000021344-26-000169-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Manuel Arroyo",
+       "sub": "Executive Vice President",
+       "dir": "sell",
+       "start": "2026-11-17",
+       "end": "2026-11-17",
+       "value": 5723834,
+       "trades": 1,
+       "detail": "Sold 57,581 sh @ $99.40",
+       "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134426000177/0000021344-26-000177-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Nancy Quan",
+       "sub": "Executive Vice President",
+       "dir": "sell",
+       "start": "2026-11-05",
+       "end": "2026-11-12",
+       "value": 3438406,
+       "trades": 2,
+       "detail": "2 trades; latest: Sold 15,000 sh @ $98.00",
+       "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134426000173/0000021344-26-000173-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Monica Howard Douglas",
+       "sub": "Executive Vice President",
+       "dir": "sell",
+       "start": "2026-11-16",
+       "end": "2026-11-16",
+       "value": 907668,
+       "trades": 2,
+       "detail": "2 trades; latest: Sold 5,282 sh @ $100.14",
+       "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134426000175/0000021344-26-000175-index.htm"
+      }
+     ]
+    },
+    {
      "key": "cik:2141406",
      "ticker": "ACCV",
      "company": "Accelevation Holdings Corp.",
@@ -6638,172 +6803,6 @@
        "trades": 1,
        "detail": "Bought 2,500 sh @ $18.00",
        "url": "https://www.sec.gov/Archives/edgar/data/2141406/000162828026065154/0001628280-26-065154-index.htm"
-      }
-     ]
-    },
-    {
-     "key": "cik:909832",
-     "ticker": "COST",
-     "company": "COSTCO WHOLESALE CORP /NEW",
-     "dir": "sell",
-     "top": false,
-     "actors": 6,
-     "groups": {
-      "congress": 3,
-      "insider": 3
-     },
-     "start": "2026-09-18",
-     "end": "2026-11-12",
-     "value": 3424649,
-     "people": [
-      {
-       "g": "congress",
-       "who": "Pete Sessions",
-       "sub": "R · TX17",
-       "dir": "sell",
-       "start": "2026-10-02",
-       "end": "2026-10-13",
-       "value": 550000,
-       "trades": 2,
-       "detail": "2 trades; latest: Sale $100,001 - $250,000",
-       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf"
-      },
-      {
-       "g": "congress",
-       "who": "Rick W. Allen",
-       "sub": "R · GA12",
-       "dir": "sell",
-       "start": "2026-09-18",
-       "end": "2026-09-18",
-       "value": 8000,
-       "trades": 1,
-       "detail": "Sale $1,001 - $15,000 (Spouse)",
-       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035648.pdf"
-      },
-      {
-       "g": "congress",
-       "who": "Michael A. Rulli",
-       "sub": "R · OH06",
-       "dir": "sell",
-       "start": "2026-11-12",
-       "end": "2026-11-12",
-       "value": 8000,
-       "trades": 1,
-       "detail": "Sale (partial) $1,001 - $15,000",
-       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036855.pdf"
-      },
-      {
-       "g": "insider",
-       "who": "William Richard Wilcox",
-       "sub": "Executive Vice President",
-       "dir": "sell",
-       "start": "2026-10-13",
-       "end": "2026-10-13",
-       "value": 1054026,
-       "trades": 1,
-       "detail": "Sold 1,100 sh @ $958.21",
-       "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000098/0000909832-26-000098-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Teresa A. Jones",
-       "sub": "Executive Vice President",
-       "dir": "sell",
-       "start": "2026-11-11",
-       "end": "2026-11-11",
-       "value": 975558,
-       "trades": 1,
-       "detail": "Sold 900 sh @ $1,083.95",
-       "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000136/0000909832-26-000136-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Sarah Catherine George",
-       "sub": "Executive Vice President",
-       "dir": "sell",
-       "start": "2026-11-12",
-       "end": "2026-11-12",
-       "value": 829065,
-       "trades": 1,
-       "detail": "Sold 756 sh @ $1,096.01",
-       "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000138/0000909832-26-000138-index.htm"
-      }
-     ]
-    },
-    {
-     "key": "cik:789019",
-     "ticker": "MSFT",
-     "company": "MICROSOFT CORP",
-     "dir": "buy",
-     "top": false,
-     "actors": 5,
-     "groups": {
-      "fund": 2,
-      "congress": 3
-     },
-     "start": "2026-07-01",
-     "end": "2026-11-04",
-     "value": 2037122059,
-     "people": [
-      {
-       "g": "fund",
-       "who": "Philippe Laffont",
-       "sub": "Coatue Management",
-       "dir": "buy",
-       "start": "2026-07-01",
-       "end": "2026-09-30",
-       "value": 1806285059,
-       "trades": 1,
-       "detail": "Added +120% in Q3 2026",
-       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1135730&type=13F-HR"
-      },
-      {
-       "g": "fund",
-       "who": "Dan Loeb",
-       "sub": "Third Point",
-       "dir": "buy",
-       "start": "2026-07-01",
-       "end": "2026-09-30",
-       "value": 230805000,
-       "trades": 1,
-       "detail": "New in Q3 2026",
-       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1040273&type=13F-HR"
-      },
-      {
-       "g": "congress",
-       "who": "Cleo Fields",
-       "sub": "D · LA06",
-       "dir": "buy",
-       "start": "2026-09-10",
-       "end": "2026-09-10",
-       "value": 16000,
-       "trades": 2,
-       "detail": "2 trades; latest: Purchase $1,001 - $15,000",
-       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035464.pdf"
-      },
-      {
-       "g": "congress",
-       "who": "Lisa C. McClain",
-       "sub": "R · MI09",
-       "dir": "buy",
-       "start": "2026-09-30",
-       "end": "2026-09-30",
-       "value": 8000,
-       "trades": 1,
-       "detail": "Purchase $1,001 - $15,000 (Spouse)",
-       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035585.pdf"
-      },
-      {
-       "g": "congress",
-       "who": "Michael A. Rulli",
-       "sub": "R · OH06",
-       "dir": "buy",
-       "start": "2026-11-04",
-       "end": "2026-11-04",
-       "value": 8000,
-       "trades": 1,
-       "detail": "Purchase $1,001 - $15,000",
-       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036855.pdf"
       }
      ]
     }
@@ -7742,111 +7741,6 @@
      ]
     },
     {
-     "key": "cik:1403161",
-     "ticker": "V",
-     "company": "VISA INC.",
-     "buyers": 1,
-     "sellers": 6,
-     "buy_groups": {
-      "fund": 1
-     },
-     "sell_groups": {
-      "fund": 1,
-      "congress": 3,
-      "insider": 2
-     },
-     "start": "2026-07-01",
-     "end": "2026-11-04",
-     "buy_value": 926232723,
-     "sell_value": 779150329,
-     "people": [
-      {
-       "g": "fund",
-       "who": "Philippe Laffont",
-       "sub": "Coatue Management",
-       "dir": "buy",
-       "start": "2026-07-01",
-       "end": "2026-09-30",
-       "value": 926232723,
-       "trades": 1,
-       "detail": "New in Q3 2026",
-       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1135730&type=13F-HR"
-      },
-      {
-       "g": "fund",
-       "who": "Andreas Halvorsen",
-       "sub": "Viking Global",
-       "dir": "sell",
-       "start": "2026-07-01",
-       "end": "2026-09-30",
-       "value": 749495185,
-       "trades": 1,
-       "detail": "Reduced -33% in Q3 2026",
-       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1103804&type=13F-HR"
-      },
-      {
-       "g": "congress",
-       "who": "Pete Sessions",
-       "sub": "R · TX17",
-       "dir": "sell",
-       "start": "2026-10-02",
-       "end": "2026-10-02",
-       "value": 32500,
-       "trades": 1,
-       "detail": "Sale $15,001 - $50,000 (Spouse)",
-       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf"
-      },
-      {
-       "g": "congress",
-       "who": "David J. Taylor",
-       "sub": "R · OH02",
-       "dir": "sell",
-       "start": "2026-10-15",
-       "end": "2026-11-03",
-       "value": 24000,
-       "trades": 3,
-       "detail": "3 trades; latest: Sale $1,001 - $15,000",
-       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf"
-      },
-      {
-       "g": "congress",
-       "who": "Sheldon Whitehouse",
-       "sub": "D · Sen. RI",
-       "dir": "sell",
-       "start": "2026-09-04",
-       "end": "2026-09-04",
-       "value": 16000,
-       "trades": 2,
-       "detail": "2 trades; latest: Sale (partial) $1,001 - $15,000",
-       "url": "https://efdsearch.senate.gov/search/view/ptr/6bf3b6f7-9e1b-499a-bd5a-990292ce2e72/"
-      },
-      {
-       "g": "insider",
-       "who": "Rajat Taneja",
-       "sub": "PRESIDENT, TECHNOLOGY",
-       "dir": "sell",
-       "start": "2026-11-02",
-       "end": "2026-11-04",
-       "value": 29331400,
-       "trades": 4,
-       "detail": "4 trades; latest: Sold 19,783 sh @ $427.36",
-       "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000136/0001403161-26-000136-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Lloyd Carney",
-       "sub": "Director",
-       "dir": "sell",
-       "start": "2026-10-30",
-       "end": "2026-10-30",
-       "value": 251244,
-       "trades": 1,
-       "detail": "Sold 605 sh @ $415.28",
-       "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000128/0001403161-26-000128-index.htm"
-      }
-     ]
-    },
-    {
      "key": "cik:1065280",
      "ticker": "NFLX",
      "company": "NETFLIX INC",
@@ -7948,6 +7842,99 @@
        "trades": 1,
        "detail": "Sold 5,727 sh @ $64.55",
        "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000312/0001065280-26-000312-index.htm"
+      }
+     ]
+    },
+    {
+     "key": "cik:1403161",
+     "ticker": "V",
+     "company": "VISA INC.",
+     "buyers": 1,
+     "sellers": 5,
+     "buy_groups": {
+      "fund": 1
+     },
+     "sell_groups": {
+      "fund": 1,
+      "congress": 2,
+      "insider": 2
+     },
+     "start": "2026-07-01",
+     "end": "2026-11-04",
+     "buy_value": 926232723,
+     "sell_value": 779134329,
+     "people": [
+      {
+       "g": "fund",
+       "who": "Philippe Laffont",
+       "sub": "Coatue Management",
+       "dir": "buy",
+       "start": "2026-07-01",
+       "end": "2026-09-30",
+       "value": 926232723,
+       "trades": 1,
+       "detail": "New in Q3 2026",
+       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1135730&type=13F-HR"
+      },
+      {
+       "g": "fund",
+       "who": "Andreas Halvorsen",
+       "sub": "Viking Global",
+       "dir": "sell",
+       "start": "2026-07-01",
+       "end": "2026-09-30",
+       "value": 749495185,
+       "trades": 1,
+       "detail": "Reduced -33% in Q3 2026",
+       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1103804&type=13F-HR"
+      },
+      {
+       "g": "congress",
+       "who": "Pete Sessions",
+       "sub": "R · TX17",
+       "dir": "sell",
+       "start": "2026-10-02",
+       "end": "2026-10-02",
+       "value": 32500,
+       "trades": 1,
+       "detail": "Sale $15,001 - $50,000 (Spouse)",
+       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf"
+      },
+      {
+       "g": "congress",
+       "who": "David J. Taylor",
+       "sub": "R · OH02",
+       "dir": "sell",
+       "start": "2026-10-15",
+       "end": "2026-11-03",
+       "value": 24000,
+       "trades": 3,
+       "detail": "3 trades; latest: Sale $1,001 - $15,000",
+       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf"
+      },
+      {
+       "g": "insider",
+       "who": "Rajat Taneja",
+       "sub": "PRESIDENT, TECHNOLOGY",
+       "dir": "sell",
+       "start": "2026-11-02",
+       "end": "2026-11-04",
+       "value": 29331400,
+       "trades": 4,
+       "detail": "4 trades; latest: Sold 19,783 sh @ $427.36",
+       "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000136/0001403161-26-000136-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Lloyd Carney",
+       "sub": "Director",
+       "dir": "sell",
+       "start": "2026-10-30",
+       "end": "2026-10-30",
+       "value": 251244,
+       "trades": 1,
+       "detail": "Sold 605 sh @ $415.28",
+       "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000128/0001403161-26-000128-index.htm"
       }
      ]
     },
@@ -8619,9 +8606,9 @@
       "congress": 1
      },
      "start": "2026-07-01",
-     "end": "2026-11-06",
+     "end": "2026-11-09",
      "buy_value": 2001315,
-     "sell_value": 378982695,
+     "sell_value": 379023195,
      "people": [
       {
        "g": "insider",
@@ -8653,11 +8640,11 @@
        "sub": "R · WY00",
        "dir": "sell",
        "start": "2026-10-14",
-       "end": "2026-10-14",
-       "value": 8000,
-       "trades": 1,
-       "detail": "Sale (partial) $1,001 - $15,000 (Spouse)",
-       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+       "end": "2026-11-09",
+       "value": 48500,
+       "trades": 3,
+       "detail": "3 trades; latest: Sale $15,001 - $50,000 (Spouse)",
+       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
       }
      ]
     },
@@ -8770,6 +8757,118 @@
        "trades": 1,
        "detail": "Sale (partial) $1,001 - $15,000 (Spouse)",
        "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+      }
+     ]
+    },
+    {
+     "key": "cik:1754301",
+     "ticker": "FOXA",
+     "company": "Fox Corp",
+     "buyers": 2,
+     "sellers": 1,
+     "buy_groups": {
+      "fund": 1,
+      "congress": 1
+     },
+     "sell_groups": {
+      "insider": 1
+     },
+     "start": "2026-07-01",
+     "end": "2026-12-02",
+     "buy_value": 52724834,
+     "sell_value": 350609,
+     "people": [
+      {
+       "g": "fund",
+       "who": "Stanley Druckenmiller",
+       "sub": "Duquesne Family Office",
+       "dir": "buy",
+       "start": "2026-07-01",
+       "end": "2026-09-30",
+       "value": 52716834,
+       "trades": 1,
+       "detail": "Added +38% in Q3 2026",
+       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1536411&type=13F-HR"
+      },
+      {
+       "g": "congress",
+       "who": "Gilbert Ray Cisneros, Jr.",
+       "sub": "D · CA31",
+       "dir": "buy",
+       "start": "2026-10-20",
+       "end": "2026-10-20",
+       "value": 8000,
+       "trades": 1,
+       "detail": "Purchase $1,001 - $15,000",
+       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
+      },
+      {
+       "g": "insider",
+       "who": "Paul D Ryan",
+       "sub": "Director",
+       "dir": "sell",
+       "start": "2026-12-02",
+       "end": "2026-12-02",
+       "value": 350609,
+       "trades": 1,
+       "detail": "Sold 5,102 sh @ $68.72",
+       "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026077282/0001628280-26-077282-index.htm"
+      }
+     ]
+    },
+    {
+     "key": "cik:1097864",
+     "ticker": "ON",
+     "company": "ON SEMICONDUCTOR CORP",
+     "buyers": 1,
+     "sellers": 2,
+     "buy_groups": {
+      "congress": 1
+     },
+     "sell_groups": {
+      "fund": 1,
+      "insider": 1
+     },
+     "start": "2026-07-01",
+     "end": "2026-12-02",
+     "buy_value": 40500,
+     "sell_value": 16500973,
+     "people": [
+      {
+       "g": "congress",
+       "who": "Gilbert Ray Cisneros, Jr.",
+       "sub": "D · CA31",
+       "dir": "buy",
+       "start": "2026-09-28",
+       "end": "2026-10-14",
+       "value": 40500,
+       "trades": 2,
+       "detail": "2 trades; latest: Purchase $1,001 - $15,000",
+       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
+      },
+      {
+       "g": "fund",
+       "who": "Soros Fund Management",
+       "sub": "Soros Fund Management",
+       "dir": "sell",
+       "start": "2026-07-01",
+       "end": "2026-09-30",
+       "value": 16252473,
+       "trades": 1,
+       "detail": "Reduced -93% in Q3 2026",
+       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1029160&type=13F-HR"
+      },
+      {
+       "g": "insider",
+       "who": "Bruce E Kiddoo",
+       "sub": "Director",
+       "dir": "sell",
+       "start": "2026-12-02",
+       "end": "2026-12-02",
+       "value": 248500,
+       "trades": 1,
+       "detail": "Sold 3,500 sh @ $71.00",
+       "url": "https://www.sec.gov/Archives/edgar/data/1097864/000122520826009388/0001225208-26-009388-index.htm"
       }
      ]
     },
@@ -9595,6 +9694,133 @@
      ]
     },
     {
+     "key": "cik:313838",
+     "ticker": "SONY",
+     "company": "Sony Group Corp",
+     "buyers": 1,
+     "sellers": 8,
+     "buy_groups": {
+      "congress": 1
+     },
+     "sell_groups": {
+      "insider": 8
+     },
+     "start": "2026-10-14",
+     "end": "2026-12-03",
+     "buy_value": 8000,
+     "sell_value": 8695730,
+     "people": [
+      {
+       "g": "congress",
+       "who": "Gilbert Ray Cisneros, Jr.",
+       "sub": "D · CA31",
+       "dir": "buy",
+       "start": "2026-10-14",
+       "end": "2026-10-14",
+       "value": 8000,
+       "trades": 1,
+       "detail": "Purchase $1,001 - $15,000",
+       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
+      },
+      {
+       "g": "insider",
+       "who": "Jonathan J. Platt",
+       "sub": "See Remarks",
+       "dir": "sell",
+       "start": "2026-12-02",
+       "end": "2026-12-02",
+       "value": 4198494,
+       "trades": 1,
+       "detail": "Sold 157,542 sh @ $26.65",
+       "url": "https://www.sec.gov/Archives/edgar/data/313838/000119312526486401/0001193125-26-486401-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Hideaki Nishino",
+       "sub": "See Remarks",
+       "dir": "sell",
+       "start": "2026-12-02",
+       "end": "2026-12-03",
+       "value": 2369824,
+       "trades": 2,
+       "detail": "2 trades; latest: Sold 41,849 sh @ $26.92",
+       "url": "https://www.sec.gov/Archives/edgar/data/313838/000119312526486325/0001193125-26-486325-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Shinji Sashida",
+       "sub": "See Remarks",
+       "dir": "sell",
+       "start": "2026-12-02",
+       "end": "2026-12-02",
+       "value": 673111,
+       "trades": 2,
+       "detail": "2 trades; latest: Sold 11,800 sh @ $26.49",
+       "url": "https://www.sec.gov/Archives/edgar/data/313838/000119312526486358/0001193125-26-486358-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Hiroki Totoki",
+       "sub": "President and CEO & Director",
+       "dir": "sell",
+       "start": "2026-12-02",
+       "end": "2026-12-02",
+       "value": 585429,
+       "trades": 1,
+       "detail": "Sold 22,100 sh @ $26.49",
+       "url": "https://www.sec.gov/Archives/edgar/data/313838/000119312526486387/0001193125-26-486387-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Lin Imaizumi",
+       "sub": "Chief Financial Officer (CFO) & Director",
+       "dir": "sell",
+       "start": "2026-12-02",
+       "end": "2026-12-02",
+       "value": 336423,
+       "trades": 1,
+       "detail": "Sold 12,700 sh @ $26.49",
+       "url": "https://www.sec.gov/Archives/edgar/data/313838/000119312526486313/0001193125-26-486313-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Toshimoto Mitomo",
+       "sub": "Chief Strategy Officer (CSO)",
+       "dir": "sell",
+       "start": "2026-12-02",
+       "end": "2026-12-02",
+       "value": 233112,
+       "trades": 1,
+       "detail": "Sold 8,800 sh @ $26.49",
+       "url": "https://www.sec.gov/Archives/edgar/data/313838/000119312526486335/0001193125-26-486335-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Tsuyoshi Kodera",
+       "sub": "Chief Digital Officer (CDO)",
+       "dir": "sell",
+       "start": "2026-12-02",
+       "end": "2026-12-02",
+       "value": 177483,
+       "trades": 1,
+       "detail": "Sold 6,700 sh @ $26.49",
+       "url": "https://www.sec.gov/Archives/edgar/data/313838/000119312526486374/0001193125-26-486374-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Yasuhiro Ito",
+       "sub": "Chief People Officer (CPO)",
+       "dir": "sell",
+       "start": "2026-12-02",
+       "end": "2026-12-02",
+       "value": 121854,
+       "trades": 1,
+       "detail": "Sold 4,600 sh @ $26.49",
+       "url": "https://www.sec.gov/Archives/edgar/data/313838/000119312526486380/0001193125-26-486380-index.htm"
+      }
+     ]
+    },
+    {
      "key": "cik:2080126",
      "ticker": "FPS",
      "company": "Forgent Power Solutions, Inc.",
@@ -9812,329 +10038,16 @@
        "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
       }
      ]
-    },
-    {
-     "key": "cik:2141406",
-     "ticker": "ACCV",
-     "company": "Accelevation Holdings Corp.",
-     "buyers": 6,
-     "sellers": 1,
-     "buy_groups": {
-      "fund": 1,
-      "insider": 5
-     },
-     "sell_groups": {
-      "insider": 1
-     },
-     "start": "2026-07-01",
-     "end": "2026-10-01",
-     "buy_value": 7688600,
-     "sell_value": 360000000,
-     "people": [
-      {
-       "g": "fund",
-       "who": "Soros Fund Management",
-       "sub": "Soros Fund Management",
-       "dir": "buy",
-       "start": "2026-07-01",
-       "end": "2026-09-30",
-       "value": 3590000,
-       "trades": 1,
-       "detail": "New in Q3 2026",
-       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1029160&type=13F-HR"
-      },
-      {
-       "g": "insider",
-       "who": "Michael Rubiera",
-       "sub": "Chief Executive Officer & Director",
-       "dir": "buy",
-       "start": "2026-10-01",
-       "end": "2026-10-01",
-       "value": 3657600,
-       "trades": 2,
-       "detail": "2 trades; latest: Bought 3,200 sh @ $18.00",
-       "url": "https://www.sec.gov/Archives/edgar/data/2141406/000162828026065167/0001628280-26-065167-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Ginger M Jones",
-       "sub": "Director",
-       "dir": "buy",
-       "start": "2026-10-01",
-       "end": "2026-10-01",
-       "value": 180000,
-       "trades": 1,
-       "detail": "Bought 10,000 sh @ $18.00",
-       "url": "https://www.sec.gov/Archives/edgar/data/2141406/000162828026065157/0001628280-26-065157-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Paul D Donahue",
-       "sub": "Director",
-       "dir": "buy",
-       "start": "2026-10-01",
-       "end": "2026-10-01",
-       "value": 126000,
-       "trades": 1,
-       "detail": "Bought 7,000 sh @ $18.00",
-       "url": "https://www.sec.gov/Archives/edgar/data/2141406/000162828026065155/0001628280-26-065155-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Howard C Heckes",
-       "sub": "Director",
-       "dir": "buy",
-       "start": "2026-10-01",
-       "end": "2026-10-01",
-       "value": 90000,
-       "trades": 1,
-       "detail": "Bought 5,000 sh @ $18.00",
-       "url": "https://www.sec.gov/Archives/edgar/data/2141406/000162828026065156/0001628280-26-065156-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Brent C Jewell",
-       "sub": "Chief Operating Officer",
-       "dir": "buy",
-       "start": "2026-10-01",
-       "end": "2026-10-01",
-       "value": 45000,
-       "trades": 1,
-       "detail": "Bought 2,500 sh @ $18.00",
-       "url": "https://www.sec.gov/Archives/edgar/data/2141406/000162828026065154/0001628280-26-065154-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "OGP VIII, LLC",
-       "sub": "10% Owner",
-       "dir": "sell",
-       "start": "2026-10-01",
-       "end": "2026-10-01",
-       "value": 360000000,
-       "trades": 1,
-       "detail": "Sold 20,000,000 sh @ $18.00",
-       "url": "https://www.sec.gov/Archives/edgar/data/2141406/000162828026065149/0001628280-26-065149-index.htm"
-      }
-     ]
-    },
-    {
-     "key": "cik:313616",
-     "ticker": "DHR",
-     "company": "DANAHER CORP /DE/",
-     "buyers": 1,
-     "sellers": 6,
-     "buy_groups": {
-      "fund": 1
-     },
-     "sell_groups": {
-      "fund": 2,
-      "insider": 4
-     },
-     "start": "2026-07-01",
-     "end": "2026-11-24",
-     "buy_value": 231202934,
-     "sell_value": 128364854,
-     "people": [
-      {
-       "g": "fund",
-       "who": "Andreas Halvorsen",
-       "sub": "Viking Global",
-       "dir": "buy",
-       "start": "2026-07-01",
-       "end": "2026-09-30",
-       "value": 231202934,
-       "trades": 1,
-       "detail": "New in Q3 2026",
-       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1103804&type=13F-HR"
-      },
-      {
-       "g": "fund",
-       "who": "Dan Loeb",
-       "sub": "Third Point",
-       "dir": "sell",
-       "start": "2026-07-01",
-       "end": "2026-09-30",
-       "value": 102859200,
-       "trades": 1,
-       "detail": "Sold out in Q3 2026",
-       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1040273&type=13F-HR"
-      },
-      {
-       "g": "fund",
-       "who": "Stanley Druckenmiller",
-       "sub": "Duquesne Family Office",
-       "dir": "sell",
-       "start": "2026-07-01",
-       "end": "2026-09-30",
-       "value": 9581000,
-       "trades": 1,
-       "detail": "Sold out in Q3 2026",
-       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1536411&type=13F-HR"
-      },
-      {
-       "g": "insider",
-       "who": "Matthew McGrew",
-       "sub": "Executive Vice President",
-       "dir": "sell",
-       "start": "2026-10-28",
-       "end": "2026-11-09",
-       "value": 11111695,
-       "trades": 3,
-       "detail": "3 trades; latest: Sold 17,385 sh @ $235.69",
-       "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000223/0000313616-26-000223-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Christopher Bouda",
-       "sub": "VP, Chief Accounting Officer",
-       "dir": "sell",
-       "start": "2026-10-28",
-       "end": "2026-11-24",
-       "value": 3145093,
-       "trades": 4,
-       "detail": "4 trades; latest: Sold 2,893 sh @ $229.35",
-       "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000243/0000313616-26-000243-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Matthew E Gugino",
-       "sub": "EVP & Chief Financial Officer",
-       "dir": "sell",
-       "start": "2026-11-23",
-       "end": "2026-11-23",
-       "value": 1183564,
-       "trades": 2,
-       "detail": "2 trades; latest: Sold 4,210 sh @ $226.63",
-       "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000242/0000313616-26-000242-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Gregory M Milosevich",
-       "sub": "Executive Vice President",
-       "dir": "sell",
-       "start": "2026-11-09",
-       "end": "2026-11-09",
-       "value": 484302,
-       "trades": 1,
-       "detail": "Sold 2,100 sh @ $230.62",
-       "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000222/0000313616-26-000222-index.htm"
-      }
-     ]
-    },
-    {
-     "key": "cik:1116942",
-     "ticker": "TTMI",
-     "company": "TTM TECHNOLOGIES INC",
-     "buyers": 5,
-     "sellers": 2,
-     "buy_groups": {
-      "fund": 2,
-      "insider": 3
-     },
-     "sell_groups": {
-      "fund": 1,
-      "insider": 1
-     },
-     "start": "2026-07-01",
-     "end": "2026-11-25",
-     "buy_value": 31111138,
-     "sell_value": 94752956,
-     "people": [
-      {
-       "g": "fund",
-       "who": "Stanley Druckenmiller",
-       "sub": "Duquesne Family Office",
-       "dir": "buy",
-       "start": "2026-07-01",
-       "end": "2026-09-30",
-       "value": 27210000,
-       "trades": 1,
-       "detail": "New in Q3 2026",
-       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1536411&type=13F-HR"
-      },
-      {
-       "g": "fund",
-       "who": "Soros Fund Management",
-       "sub": "Soros Fund Management",
-       "dir": "buy",
-       "start": "2026-07-01",
-       "end": "2026-09-30",
-       "value": 1325198,
-       "trades": 1,
-       "detail": "New in Q3 2026",
-       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1029160&type=13F-HR"
-      },
-      {
-       "g": "insider",
-       "who": "Wajid Ali",
-       "sub": "Director",
-       "dir": "buy",
-       "start": "2026-10-28",
-       "end": "2026-11-05",
-       "value": 1534002,
-       "trades": 3,
-       "detail": "3 trades; latest: Bought 10,000 sh @ $63.15",
-       "url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526449379/0001193125-26-449379-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Philip G Franklin",
-       "sub": "Director",
-       "dir": "buy",
-       "start": "2026-11-05",
-       "end": "2026-11-20",
-       "value": 601588,
-       "trades": 2,
-       "detail": "2 trades; latest: Bought 5,000 sh @ $58.40",
-       "url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526470573/0001193125-26-470573-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Edwin Roks",
-       "sub": "President and CEO & Director",
-       "dir": "buy",
-       "start": "2026-10-28",
-       "end": "2026-10-28",
-       "value": 440350,
-       "trades": 1,
-       "detail": "Bought 5,000 sh @ $88.07",
-       "url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526436562/0001193125-26-436562-index.htm"
-      },
-      {
-       "g": "fund",
-       "who": "Dan Loeb",
-       "sub": "Third Point",
-       "dir": "sell",
-       "start": "2026-07-01",
-       "end": "2026-09-30",
-       "value": 94445100,
-       "trades": 1,
-       "detail": "Sold out in Q3 2026",
-       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1040273&type=13F-HR"
-      },
-      {
-       "g": "insider",
-       "who": "James P Walsh",
-       "sub": "Chief Operating Officer",
-       "dir": "sell",
-       "start": "2026-11-23",
-       "end": "2026-11-25",
-       "value": 307856,
-       "trades": 2,
-       "detail": "2 trades; latest: Sold 2,379 sh @ $58.01",
-       "url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526481512/0001193125-26-481512-index.htm"
-      }
-     ]
     }
    ]
   },
   "180": {
-   "from": "2026-06-06",
-   "to": "2026-12-03",
+   "from": "2026-06-07",
+   "to": "2026-12-04",
    "stats": {
-    "same": 534,
-    "cross_group": 275,
-    "conflicts": 226,
+    "same": 549,
+    "cross_group": 280,
+    "conflicts": 233,
     "top_combo": 6
    },
    "same": [
@@ -17210,6 +17123,75 @@
      ]
     },
     {
+     "key": "cik:1754301",
+     "ticker": "FOXA",
+     "company": "Fox Corp",
+     "buyers": 2,
+     "sellers": 2,
+     "buy_groups": {
+      "fund": 1,
+      "congress": 1
+     },
+     "sell_groups": {
+      "congress": 1,
+      "insider": 1
+     },
+     "start": "2026-06-16",
+     "end": "2026-12-02",
+     "buy_value": 52724834,
+     "sell_value": 358609,
+     "people": [
+      {
+       "g": "fund",
+       "who": "Stanley Druckenmiller",
+       "sub": "Duquesne Family Office",
+       "dir": "buy",
+       "start": "2026-07-01",
+       "end": "2026-09-30",
+       "value": 52716834,
+       "trades": 1,
+       "detail": "Added +38% in Q3 2026",
+       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1536411&type=13F-HR"
+      },
+      {
+       "g": "congress",
+       "who": "Gilbert Ray Cisneros, Jr.",
+       "sub": "D · CA31",
+       "dir": "buy",
+       "start": "2026-10-20",
+       "end": "2026-10-20",
+       "value": 8000,
+       "trades": 1,
+       "detail": "Purchase $1,001 - $15,000",
+       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
+      },
+      {
+       "g": "congress",
+       "who": "Gilbert Ray Cisneros, Jr.",
+       "sub": "D · CA31",
+       "dir": "sell",
+       "start": "2026-06-16",
+       "end": "2026-06-16",
+       "value": 8000,
+       "trades": 1,
+       "detail": "Sale $1,001 - $15,000",
+       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034906.pdf"
+      },
+      {
+       "g": "insider",
+       "who": "Paul D Ryan",
+       "sub": "Director",
+       "dir": "sell",
+       "start": "2026-12-02",
+       "end": "2026-12-02",
+       "value": 350609,
+       "trades": 1,
+       "detail": "Sold 5,102 sh @ $68.72",
+       "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026077282/0001628280-26-077282-index.htm"
+      }
+     ]
+    },
+    {
      "key": "cik:64803",
      "ticker": "CVS",
      "company": "CVS HEALTH Corp",
@@ -17223,9 +17205,9 @@
       "congress": 1
      },
      "start": "2026-07-01",
-     "end": "2026-11-06",
+     "end": "2026-11-09",
      "buy_value": 2001315,
-     "sell_value": 378982695,
+     "sell_value": 379023195,
      "people": [
       {
        "g": "insider",
@@ -17257,73 +17239,17 @@
        "sub": "R · WY00",
        "dir": "sell",
        "start": "2026-10-14",
-       "end": "2026-10-14",
-       "value": 8000,
-       "trades": 1,
-       "detail": "Sale (partial) $1,001 - $15,000 (Spouse)",
-       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
-      }
-     ]
-    },
-    {
-     "key": "cik:1341439",
-     "ticker": "ORCL",
-     "company": "ORACLE CORP",
-     "buyers": 2,
-     "sellers": 1,
-     "buy_groups": {
-      "fund": 1,
-      "insider": 1
-     },
-     "sell_groups": {
-      "congress": 1
-     },
-     "start": "2026-07-01",
-     "end": "2026-09-30",
-     "buy_value": 175648664,
-     "sell_value": 8000,
-     "people": [
-      {
-       "g": "fund",
-       "who": "David Tepper",
-       "sub": "Appaloosa",
-       "dir": "buy",
-       "start": "2026-07-01",
-       "end": "2026-09-30",
-       "value": 172164864,
-       "trades": 1,
-       "detail": "New in Q3 2026",
-       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1656456&type=13F-HR"
-      },
-      {
-       "g": "insider",
-       "who": "Stephen H Rusckowski",
-       "sub": "Director",
-       "dir": "buy",
-       "start": "2026-09-29",
-       "end": "2026-09-29",
-       "value": 3483800,
-       "trades": 1,
-       "detail": "Bought 25,000 sh @ $139.35",
-       "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000099/0001341439-26-000099-index.htm"
-      },
-      {
-       "g": "congress",
-       "who": "Harriet M. Hageman",
-       "sub": "R · WY00",
-       "dir": "sell",
-       "start": "2026-09-16",
-       "end": "2026-09-16",
-       "value": 8000,
-       "trades": 1,
-       "detail": "Sale (partial) $1,001 - $15,000 (Spouse)",
-       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+       "end": "2026-11-09",
+       "value": 48500,
+       "trades": 3,
+       "detail": "3 trades; latest: Sale $15,001 - $50,000 (Spouse)",
+       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
       }
      ]
     }
    ]
   }
  },
- "actions_count": 19264,
+ "actions_count": 19495,
  "errors": []
 }
