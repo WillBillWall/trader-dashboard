@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-04T19:51:35+00:00",
- "asof": "2026-12-04",
+ "generated_at": "2026-12-05T19:26:02+00:00",
+ "asof": "2026-12-05",
  "window_days": 30,
  "coverage": {
-  "from": "2026-11-04",
-  "to": "2026-12-03",
+  "from": "2026-11-05",
+  "to": "2026-12-04",
   "days": 30
  },
  "history_from": "2026-10-01",
@@ -48,8 +48,8 @@
    "avg_price": 150.37,
    "display_name": "BAKER BROS. ADVISORS LP",
    "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526482201/0001193125-26-482201-index.htm",
-   "return_pct": 15.9,
-   "last_price": 174.25
+   "return_pct": 14.6,
+   "last_price": 172.34
   },
   {
    "owner": "Harrison Street Real Assets Fund LLC",
@@ -69,8 +69,8 @@
    "avg_price": 26.4827,
    "display_name": "Harrison Street Real Assets Fund LLC",
    "url": "https://www.sec.gov/Archives/edgar/data/1969674/000168789826000013/0001687898-26-000013-index.htm",
-   "return_pct": 2.1,
-   "last_price": 27.03
+   "return_pct": 2.2,
+   "last_price": 27.06
   },
   {
    "owner": "PAGLIUCA STEPHEN G",
@@ -90,8 +90,8 @@
    "avg_price": 197.8753,
    "display_name": "Stephen G Pagliuca",
    "url": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001416/0000899140-26-001416-index.htm",
-   "return_pct": 26.5,
-   "last_price": 250.28
+   "return_pct": 23.5,
+   "last_price": 244.3
   },
   {
    "owner": "RA CAPITAL MANAGEMENT, L.P.",
@@ -111,8 +111,8 @@
    "avg_price": 5.0,
    "display_name": "RA CAPITAL MANAGEMENT, L.P.",
    "url": "https://www.sec.gov/Archives/edgar/data/1835597/000123191926001588/0001231919-26-001588-index.htm",
-   "return_pct": -11.8,
-   "last_price": 4.41
+   "return_pct": -11.3,
+   "last_price": 4.43
   },
   {
    "owner": "JAFFER REHAN",
@@ -123,17 +123,17 @@
    "issuer": "Six Flags Entertainment Corporation/NEW",
    "issuer_cik": "1999001",
    "ticker": "FUN",
-   "value": 38894050,
-   "shares": 3545000.0,
-   "trades": 15,
+   "value": 40735450,
+   "shares": 3700000.0,
+   "trades": 16,
    "first_date": "2026-11-06",
-   "last_date": "2026-12-03",
-   "owned_after": 8445000.0,
-   "avg_price": 10.9715,
+   "last_date": "2026-12-04",
+   "owned_after": 8600000.0,
+   "avg_price": 11.0096,
    "display_name": "Rehan Jaffer",
-   "url": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000127/0001999001-26-000127-index.htm",
-   "return_pct": 7.6,
-   "last_price": 11.81
+   "url": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000129/0001999001-26-000129-index.htm",
+   "return_pct": 9.9,
+   "last_price": 12.1
   },
   {
    "owner": "Troim Tor Olav",
@@ -153,29 +153,8 @@
    "avg_price": 3.474,
    "display_name": "Tor Olav Troim",
    "url": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026076150/0001628280-26-076150-index.htm",
-   "return_pct": 34.7,
-   "last_price": 4.68
-  },
-  {
-   "owner": "BAKER BROS. ADVISORS LP",
-   "owner_cik": "1263508",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 5,
-   "issuer": "MADRIGAL PHARMACEUTICALS, INC.",
-   "issuer_cik": "1157601",
-   "ticker": "MDGL",
-   "value": 35023032,
-   "shares": 91806.0,
-   "trades": 5,
-   "first_date": "2026-11-04",
-   "last_date": "2026-11-06",
-   "owned_after": 2040682.0,
-   "avg_price": 381.4896,
-   "display_name": "BAKER BROS. ADVISORS LP",
-   "url": "https://www.sec.gov/Archives/edgar/data/1157601/000119312526452132/0001193125-26-452132-index.htm",
-   "return_pct": 20.5,
-   "last_price": 459.71
+   "return_pct": 32.7,
+   "last_price": 4.61
   },
   {
    "owner": "PRUDENTIAL FINANCIAL INC",
@@ -195,8 +174,8 @@
    "avg_price": 35.0,
    "display_name": "PRUDENTIAL FINANCIAL INC",
    "url": "https://www.sec.gov/Archives/edgar/data/1517518/000113777426000240/0001137774-26-000240-index.htm",
-   "return_pct": 39.9,
-   "last_price": 48.96
+   "return_pct": 40.7,
+   "last_price": 49.25
   },
   {
    "owner": "Seglem Trygve",
@@ -216,8 +195,29 @@
    "avg_price": 12.5,
    "display_name": "Trygve Seglem",
    "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926130671/0001104659-26-130671-index.htm",
-   "return_pct": -24.1,
-   "last_price": 9.48
+   "return_pct": -24.2,
+   "last_price": 9.47
+  },
+  {
+   "owner": "Mindlin Marcos Marcelo",
+   "owner_cik": "2022936",
+   "role": "Director",
+   "is_exec": true,
+   "co_filers": 0,
+   "issuer": "Loma Negra Compania Industrial Argentina Sociedad Anonima",
+   "issuer_cik": "1711375",
+   "ticker": "LOMA",
+   "value": 31441167,
+   "shares": 345.91700000000003,
+   "trades": 2,
+   "first_date": "2026-12-03",
+   "last_date": "2026-12-04",
+   "owned_after": 345917.0,
+   "avg_price": 90892.2276,
+   "display_name": "Marcos Marcelo Mindlin",
+   "url": "https://www.sec.gov/Archives/edgar/data/1711375/000202293626000021/0002022936-26-000021-index.htm",
+   "return_pct": -100.0,
+   "last_price": 9.53
   }
  ],
  "top_exec": [
@@ -260,8 +260,8 @@
    "avg_price": 150.37,
    "display_name": "BAKER BROS. ADVISORS LP",
    "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526482201/0001193125-26-482201-index.htm",
-   "return_pct": 15.9,
-   "last_price": 174.25
+   "return_pct": 14.6,
+   "last_price": 172.34
   },
   {
    "owner": "PAGLIUCA STEPHEN G",
@@ -281,8 +281,8 @@
    "avg_price": 197.8753,
    "display_name": "Stephen G Pagliuca",
    "url": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001416/0000899140-26-001416-index.htm",
-   "return_pct": 26.5,
-   "last_price": 250.28
+   "return_pct": 23.5,
+   "last_price": 244.3
   },
   {
    "owner": "RA CAPITAL MANAGEMENT, L.P.",
@@ -302,8 +302,8 @@
    "avg_price": 5.0,
    "display_name": "RA CAPITAL MANAGEMENT, L.P.",
    "url": "https://www.sec.gov/Archives/edgar/data/1835597/000123191926001588/0001231919-26-001588-index.htm",
-   "return_pct": -11.8,
-   "last_price": 4.41
+   "return_pct": -11.3,
+   "last_price": 4.43
   },
   {
    "owner": "JAFFER REHAN",
@@ -314,17 +314,17 @@
    "issuer": "Six Flags Entertainment Corporation/NEW",
    "issuer_cik": "1999001",
    "ticker": "FUN",
-   "value": 38894050,
-   "shares": 3545000.0,
-   "trades": 15,
+   "value": 40735450,
+   "shares": 3700000.0,
+   "trades": 16,
    "first_date": "2026-11-06",
-   "last_date": "2026-12-03",
-   "owned_after": 8445000.0,
-   "avg_price": 10.9715,
+   "last_date": "2026-12-04",
+   "owned_after": 8600000.0,
+   "avg_price": 11.0096,
    "display_name": "Rehan Jaffer",
-   "url": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000127/0001999001-26-000127-index.htm",
-   "return_pct": 7.6,
-   "last_price": 11.81
+   "url": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000129/0001999001-26-000129-index.htm",
+   "return_pct": 9.9,
+   "last_price": 12.1
   },
   {
    "owner": "Troim Tor Olav",
@@ -344,29 +344,8 @@
    "avg_price": 3.474,
    "display_name": "Tor Olav Troim",
    "url": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026076150/0001628280-26-076150-index.htm",
-   "return_pct": 34.7,
-   "last_price": 4.68
-  },
-  {
-   "owner": "BAKER BROS. ADVISORS LP",
-   "owner_cik": "1263508",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 5,
-   "issuer": "MADRIGAL PHARMACEUTICALS, INC.",
-   "issuer_cik": "1157601",
-   "ticker": "MDGL",
-   "value": 35023032,
-   "shares": 91806.0,
-   "trades": 5,
-   "first_date": "2026-11-04",
-   "last_date": "2026-11-06",
-   "owned_after": 2040682.0,
-   "avg_price": 381.4896,
-   "display_name": "BAKER BROS. ADVISORS LP",
-   "url": "https://www.sec.gov/Archives/edgar/data/1157601/000119312526452132/0001193125-26-452132-index.htm",
-   "return_pct": 20.5,
-   "last_price": 459.71
+   "return_pct": 32.7,
+   "last_price": 4.61
   },
   {
    "owner": "Seglem Trygve",
@@ -386,8 +365,50 @@
    "avg_price": 12.5,
    "display_name": "Trygve Seglem",
    "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926130671/0001104659-26-130671-index.htm",
-   "return_pct": -24.1,
-   "last_price": 9.48
+   "return_pct": -24.2,
+   "last_price": 9.47
+  },
+  {
+   "owner": "Mindlin Marcos Marcelo",
+   "owner_cik": "2022936",
+   "role": "Director",
+   "is_exec": true,
+   "co_filers": 0,
+   "issuer": "Loma Negra Compania Industrial Argentina Sociedad Anonima",
+   "issuer_cik": "1711375",
+   "ticker": "LOMA",
+   "value": 31441167,
+   "shares": 345.91700000000003,
+   "trades": 2,
+   "first_date": "2026-12-03",
+   "last_date": "2026-12-04",
+   "owned_after": 345917.0,
+   "avg_price": 90892.2276,
+   "display_name": "Marcos Marcelo Mindlin",
+   "url": "https://www.sec.gov/Archives/edgar/data/1711375/000202293626000021/0002022936-26-000021-index.htm",
+   "return_pct": -100.0,
+   "last_price": 9.53
+  },
+  {
+   "owner": "BAKER BROS. ADVISORS LP",
+   "owner_cik": "1263508",
+   "role": "Director",
+   "is_exec": true,
+   "co_filers": 5,
+   "issuer": "MADRIGAL PHARMACEUTICALS, INC.",
+   "issuer_cik": "1157601",
+   "ticker": "MDGL",
+   "value": 29262431,
+   "shares": 76140.0,
+   "trades": 3,
+   "first_date": "2026-11-06",
+   "last_date": "2026-11-06",
+   "owned_after": 2040682.0,
+   "avg_price": 384.324,
+   "display_name": "BAKER BROS. ADVISORS LP",
+   "url": "https://www.sec.gov/Archives/edgar/data/1157601/000119312526452132/0001193125-26-452132-index.htm",
+   "return_pct": 18.1,
+   "last_price": 453.85
   },
   {
    "owner": "BIGLARI, SARDAR",
@@ -407,29 +428,8 @@
    "avg_price": 466.9921,
    "display_name": "Sardar Biglari",
    "url": "https://www.sec.gov/Archives/edgar/data/1726173/000092189526003269/0000921895-26-003269-index.htm",
-   "return_pct": -13.3,
-   "last_price": 405.03
-  },
-  {
-   "owner": "BAKER BROS. ADVISORS LP",
-   "owner_cik": "1263508",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 5,
-   "issuer": "Kodiak Sciences Inc.",
-   "issuer_cik": "1468748",
-   "ticker": "KOD",
-   "value": 24340836,
-   "shares": 247090.0,
-   "trades": 4,
-   "first_date": "2026-11-04",
-   "last_date": "2026-11-05",
-   "owned_after": 20424859.0,
-   "avg_price": 98.51,
-   "display_name": "BAKER BROS. ADVISORS LP",
-   "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526451994/0001193125-26-451994-index.htm",
-   "return_pct": 21.6,
-   "last_price": 119.83
+   "return_pct": -12.6,
+   "last_price": 408.34
   }
  ],
  "clusters": [
@@ -447,7 +447,7 @@
     "Bryan A Erman (President)",
     "William Thomas Elsener (EVP, Reservoir Engineering)"
    ],
-   "last_price": 48.98
+   "last_price": 49.52
   },
   {
    "issuer": "Global Net Lease, Inc.",
@@ -479,7 +479,7 @@
     "Mark R Matteson (Director)",
     "Mark Alan Jones (Chief Operating Officer)"
    ],
-   "last_price": 6.82
+   "last_price": 6.94
   },
   {
    "issuer": "Drilling Tools International Corp",
@@ -495,7 +495,7 @@
     "David Richard Johnson (Chief Financial Officer)",
     "Ira Harris Green Jr (Director)"
    ],
-   "last_price": 1.84
+   "last_price": 1.82
   },
   {
    "issuer": "Larimar Therapeutics, Inc.",
@@ -511,7 +511,7 @@
     "Frank E Thomas (Director)",
     "Gopi Shankar (Chief Development Officer)"
    ],
-   "last_price": 3.43
+   "last_price": 3.33
   },
   {
    "issuer": "Forgent Power Solutions, Inc.",
@@ -527,7 +527,7 @@
     "Neel Bhatia (Director)",
     "Inez Lund (Chief Accounting Officer)"
    ],
-   "last_price": 22.36
+   "last_price": 21.9
   },
   {
    "issuer": "AMDOCS LTD",
@@ -543,7 +543,7 @@
     "Yvette Kanouff (Director)",
     "John Anthony MacDonald (Director)"
    ],
-   "last_price": 44.7
+   "last_price": 44.73
   },
   {
    "issuer": "Green Plains Inc.",
@@ -559,7 +559,7 @@
     "Chris Osowski (President and CEO & Director)",
     "Ann Reis (Chief Financial Officer)"
    ],
-   "last_price": 12.43
+   "last_price": 12.44
   },
   {
    "issuer": "Csquare, Inc.",
@@ -574,7 +574,7 @@
     "Steven R. E. Cook (Chief Financial Officer)",
     "Terri Pizzuto (Director)"
    ],
-   "last_price": 16.62
+   "last_price": 16.74
   },
   {
    "issuer": "ITG, Inc./DE/",
@@ -589,12 +589,12 @@
     "William G Laperch (Director)",
     "Francis A Braun III (Director)"
    ],
-   "last_price": 6.78
+   "last_price": 6.8
   }
  ],
- "purchases_in_window": 2754,
- "sales_in_window": 2825,
+ "purchases_in_window": 2777,
+ "sales_in_window": 2744,
  "errors": [],
  "notes": [],
- "requests": 1171
+ "requests": 527
 }
