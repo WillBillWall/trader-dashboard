@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-05T19:26:02+00:00",
- "asof": "2026-12-05",
+ "generated_at": "2026-12-06T19:25:05+00:00",
+ "asof": "2026-12-06",
  "window_days": 30,
  "coverage": {
-  "from": "2026-11-05",
-  "to": "2026-12-04",
+  "from": "2026-11-06",
+  "to": "2026-12-05",
   "days": 30
  },
  "history_from": "2026-10-01",
@@ -60,16 +60,16 @@
    "issuer": "2023 ETF Series Trust",
    "issuer_cik": "1969674",
    "ticker": "NFRX",
-   "value": 124962533,
-   "shares": 4718653.0,
-   "trades": 4,
-   "first_date": "2026-11-05",
+   "value": 79762539,
+   "shares": 3006532.0,
+   "trades": 3,
+   "first_date": "2026-11-06",
    "last_date": "2026-11-13",
    "owned_after": 8921825.0,
-   "avg_price": 26.4827,
+   "avg_price": 26.5297,
    "display_name": "Harrison Street Real Assets Fund LLC",
    "url": "https://www.sec.gov/Archives/edgar/data/1969674/000168789826000013/0001687898-26-000013-index.htm",
-   "return_pct": 2.2,
+   "return_pct": 2.0,
    "last_price": 27.06
   },
   {
@@ -434,22 +434,6 @@
  ],
  "clusters": [
   {
-   "issuer": "Matador Resources Co",
-   "ticker": "MTDR",
-   "insiders": 9,
-   "value": 1372851,
-   "last_date": "2026-12-01",
-   "names": [
-    "Joseph Wm Foran (Chairman and CEO & Director)",
-    "Christopher P Calvert (EVP and CFO)",
-    "Shelley F Appel (Director)",
-    "Glenn W Stetson (EVP and COO)",
-    "Bryan A Erman (President)",
-    "William Thomas Elsener (EVP, Reservoir Engineering)"
-   ],
-   "last_price": 49.52
-  },
-  {
    "issuer": "Global Net Lease, Inc.",
    "ticker": "GNL",
    "insiders": 8,
@@ -590,11 +574,26 @@
     "Francis A Braun III (Director)"
    ],
    "last_price": 6.8
+  },
+  {
+   "issuer": "Babcock & Wilcox Enterprises, Inc.",
+   "ticker": "BW",
+   "insiders": 5,
+   "value": 1011834,
+   "last_date": "2026-11-16",
+   "names": [
+    "BRC Group Holdings, Inc. (10% Owner)",
+    "Joseph A Tato (Director)",
+    "Kenneth M Young (Chief Executive Officer & Director)",
+    "Cameron M Frymyer (Chief Financial Officer)",
+    "Philip D Moeller (Director)"
+   ],
+   "last_price": 4.48
   }
  ],
- "purchases_in_window": 2777,
- "sales_in_window": 2744,
+ "purchases_in_window": 2664,
+ "sales_in_window": 2624,
  "errors": [],
  "notes": [],
- "requests": 527
+ "requests": 1
 }
