@@ -1,59 +1,59 @@
 {
  "sources": {
   "funds": {
-   "last_attempt": "2026-12-08T00:34:02+00:00",
+   "last_attempt": "2026-12-08T22:27:41+00:00",
    "ok": true,
-   "last_success": "2026-12-08T00:34:02+00:00",
+   "last_success": "2026-12-08T22:27:41+00:00",
    "error": null,
    "warnings": [],
    "notes": [],
    "seconds": 1
   },
   "congress": {
-   "last_attempt": "2026-12-08T00:34:04+00:00",
+   "last_attempt": "2026-12-08T22:27:42+00:00",
    "ok": true,
-   "last_success": "2026-12-08T00:34:04+00:00",
+   "last_success": "2026-12-08T22:27:42+00:00",
    "error": null,
    "warnings": [],
    "notes": [],
-   "seconds": 233
+   "seconds": 236
   },
   "insiders": {
-   "last_attempt": "2026-12-08T00:37:56+00:00",
+   "last_attempt": "2026-12-08T22:31:38+00:00",
    "ok": true,
-   "last_success": "2026-12-08T00:37:56+00:00",
+   "last_success": "2026-12-08T22:31:38+00:00",
    "error": null,
    "warnings": [],
    "notes": [],
    "seconds": 8
   },
   "overlap": {
-   "last_attempt": "2026-12-08T00:38:04+00:00",
+   "last_attempt": "2026-12-08T22:31:46+00:00",
    "ok": true,
-   "last_success": "2026-12-08T00:38:04+00:00",
+   "last_success": "2026-12-08T22:31:46+00:00",
    "error": null,
    "warnings": [],
    "notes": [],
    "seconds": 0
   },
   "backtest": {
-   "last_attempt": "2026-12-08T00:38:05+00:00",
+   "last_attempt": "2026-12-08T22:31:46+00:00",
    "ok": true,
-   "last_success": "2026-12-08T00:38:05+00:00",
+   "last_success": "2026-12-08T22:31:46+00:00",
    "error": null,
    "warnings": [],
    "notes": [],
    "seconds": 8
   },
   "watchlist": {
-   "last_attempt": "2026-12-08T00:38:13+00:00",
+   "last_attempt": "2026-12-08T22:31:53+00:00",
    "ok": true,
-   "last_success": "2026-12-08T00:38:13+00:00",
+   "last_success": "2026-12-08T22:31:53+00:00",
    "error": null,
    "warnings": [],
    "notes": [],
-   "seconds": 2
+   "seconds": 1
   }
  },
- "generated_at": "2026-12-08T00:38:15+00:00"
+ "generated_at": "2026-12-08T22:31:55+00:00"
 }

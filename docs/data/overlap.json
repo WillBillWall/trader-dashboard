@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T00:38:04+00:00",
+ "generated_at": "2026-12-08T22:31:46+00:00",
  "asof": "2026-12-08",
  "rules": {
   "min_actors": 3,
@@ -4140,7 +4140,7 @@
    "stats": {
     "same": 477,
     "cross_group": 198,
-    "conflicts": 188,
+    "conflicts": 189,
     "top_combo": 1
    },
    "same": [
@@ -6211,6 +6211,107 @@
      ]
     },
     {
+     "key": "cik:93410",
+     "ticker": "CVX",
+     "company": "CHEVRON CORP",
+     "dir": "sell",
+     "top": false,
+     "actors": 7,
+     "groups": {
+      "congress": 3,
+      "insider": 4
+     },
+     "start": "2026-09-23",
+     "end": "2026-11-23",
+     "value": 31567251,
+     "people": [
+      {
+       "g": "congress",
+       "who": "Kevin Hern",
+       "sub": "– · OK01",
+       "dir": "sell",
+       "start": "2026-09-23",
+       "end": "2026-09-23",
+       "value": 32500,
+       "trades": 1,
+       "detail": "Sale (partial) $15,001 - $50,000 (Joint)",
+       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf"
+      },
+      {
+       "g": "congress",
+       "who": "Pete Sessions",
+       "sub": "R · TX17",
+       "dir": "sell",
+       "start": "2026-10-14",
+       "end": "2026-10-14",
+       "value": 32500,
+       "trades": 1,
+       "detail": "Sale $15,001 - $50,000",
+       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf"
+      },
+      {
+       "g": "congress",
+       "who": "Carol D. Miller",
+       "sub": "R · WV01",
+       "dir": "sell",
+       "start": "2026-11-02",
+       "end": "2026-11-02",
+       "value": 32500,
+       "trades": 1,
+       "detail": "Sale (partial) $15,001 - $50,000 (Spouse)",
+       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf"
+      },
+      {
+       "g": "insider",
+       "who": "Mark A Nelson",
+       "sub": "Vice Chairman",
+       "dir": "sell",
+       "start": "2026-11-10",
+       "end": "2026-11-10",
+       "value": 23573303,
+       "trades": 2,
+       "detail": "2 trades; latest: Sold 30,100 sh @ $210.48",
+       "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000202/0000093410-26-000202-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Jeff B Gustavson",
+       "sub": "President, New Energies",
+       "dir": "sell",
+       "start": "2026-11-02",
+       "end": "2026-11-02",
+       "value": 5638275,
+       "trades": 1,
+       "detail": "Sold 24,439 sh @ $230.71",
+       "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000198/0000093410-26-000198-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Thomas Ryder Booth",
+       "sub": "Chief Technology & Eng Ofr",
+       "dir": "sell",
+       "start": "2026-11-11",
+       "end": "2026-11-11",
+       "value": 1272822,
+       "trades": 1,
+       "detail": "Sold 6,000 sh @ $212.14",
+       "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000204/0000093410-26-000204-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "R. Hewitt Pate",
+       "sub": "Chief Legal Officer",
+       "dir": "sell",
+       "start": "2026-11-23",
+       "end": "2026-11-23",
+       "value": 985351,
+       "trades": 1,
+       "detail": "Sold 4,790 sh @ $205.71",
+       "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000206/0000093410-26-000206-index.htm"
+      }
+     ]
+    },
+    {
      "key": "cik:2046386",
      "ticker": "MDLN",
      "company": "Medline Inc.",
@@ -6830,95 +6931,6 @@
        "trades": 1,
        "detail": "Sold 600 sh @ $208.50",
        "url": "https://www.sec.gov/Archives/edgar/data/1179929/000126704326000006/0001267043-26-000006-index.htm"
-      }
-     ]
-    },
-    {
-     "key": "cik:93410",
-     "ticker": "CVX",
-     "company": "CHEVRON CORP",
-     "dir": "sell",
-     "top": false,
-     "actors": 6,
-     "groups": {
-      "congress": 2,
-      "insider": 4
-     },
-     "start": "2026-09-23",
-     "end": "2026-11-23",
-     "value": 31534751,
-     "people": [
-      {
-       "g": "congress",
-       "who": "Kevin Hern",
-       "sub": "– · OK01",
-       "dir": "sell",
-       "start": "2026-09-23",
-       "end": "2026-09-23",
-       "value": 32500,
-       "trades": 1,
-       "detail": "Sale (partial) $15,001 - $50,000 (Joint)",
-       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf"
-      },
-      {
-       "g": "congress",
-       "who": "Pete Sessions",
-       "sub": "R · TX17",
-       "dir": "sell",
-       "start": "2026-10-14",
-       "end": "2026-10-14",
-       "value": 32500,
-       "trades": 1,
-       "detail": "Sale $15,001 - $50,000",
-       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf"
-      },
-      {
-       "g": "insider",
-       "who": "Mark A Nelson",
-       "sub": "Vice Chairman",
-       "dir": "sell",
-       "start": "2026-11-10",
-       "end": "2026-11-10",
-       "value": 23573303,
-       "trades": 2,
-       "detail": "2 trades; latest: Sold 30,100 sh @ $210.48",
-       "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000202/0000093410-26-000202-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Jeff B Gustavson",
-       "sub": "President, New Energies",
-       "dir": "sell",
-       "start": "2026-11-02",
-       "end": "2026-11-02",
-       "value": 5638275,
-       "trades": 1,
-       "detail": "Sold 24,439 sh @ $230.71",
-       "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000198/0000093410-26-000198-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "Thomas Ryder Booth",
-       "sub": "Chief Technology & Eng Ofr",
-       "dir": "sell",
-       "start": "2026-11-11",
-       "end": "2026-11-11",
-       "value": 1272822,
-       "trades": 1,
-       "detail": "Sold 6,000 sh @ $212.14",
-       "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000204/0000093410-26-000204-index.htm"
-      },
-      {
-       "g": "insider",
-       "who": "R. Hewitt Pate",
-       "sub": "Chief Legal Officer",
-       "dir": "sell",
-       "start": "2026-11-23",
-       "end": "2026-11-23",
-       "value": 985351,
-       "trades": 1,
-       "detail": "Sold 4,790 sh @ $205.71",
-       "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000206/0000093410-26-000206-index.htm"
       }
      ]
     },
@@ -10219,7 +10231,7 @@
    "stats": {
     "same": 556,
     "cross_group": 280,
-    "conflicts": 237,
+    "conflicts": 238,
     "top_combo": 6
    },
    "same": [
@@ -17412,6 +17424,6 @@
    ]
   }
  },
- "actions_count": 19640,
+ "actions_count": 19644,
  "errors": []
 }
