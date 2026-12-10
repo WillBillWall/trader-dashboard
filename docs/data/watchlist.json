@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T22:31:55+00:00",
- "asof": "2026-12-08",
+ "generated_at": "2026-12-10T01:37:27+00:00",
+ "asof": "2026-12-10",
  "horizons": [
   {
    "key": "1m",
@@ -226,7 +226,7 @@
    "label": "★ Top combo: any member of Congress + company CEO/CFO/President",
    "why": "The backtest's best combination: typical pick beat the S&P 500 over 12 months in both years.",
    "since": "2026-11-29",
-   "picks": 0,
+   "picks": 1,
    "stats": {
     "1m": {
      "n": 0
@@ -246,7 +246,26 @@
     "avg": null,
     "beating": 0
    },
-   "events": []
+   "events": [
+    {
+     "key": "cik:78003",
+     "company": "PFIZER INC",
+     "ticker": "PFE",
+     "date": "2026-12-08",
+     "who": [
+      "Albert Bourla (Chairman & CEO & Director)",
+      "Maria Elvira Salazar (R · FL27)"
+     ],
+     "logged": "2026-12-10",
+     "actors": 2,
+     "groups": {},
+     "type": "",
+     "mix": "",
+     "entry": null,
+     "r": {},
+     "status": "pending"
+    }
+   ]
   }
  ],
  "errors": []

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T22:31:53+00:00",
+ "generated_at": "2026-12-10T01:37:25+00:00",
  "asof": "2026-12-06",
  "full_run": "2026-12-06",
  "period": {
@@ -22572,7 +22572,7 @@
  ],
  "live": {
   "started": "2026-11-29",
-  "count": 17,
+  "count": 19,
   "stats": {
    "1m": {
     "all": {
@@ -22656,6 +22656,54 @@
    }
   },
   "signals": [
+   {
+    "key": "cik:1045810",
+    "date": "2026-12-08",
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "actors": 5,
+    "groups": {
+     "congress": 3,
+     "fund": 2
+    },
+    "type": "cross",
+    "mix": "Hedge funds + Congress",
+    "top": false,
+    "who": [
+     "Cleo Fields (Congress)",
+     "Dan Loeb (Hedge fund)",
+     "David Tepper (Hedge fund)",
+     "Maria Elvira Salazar (Congress)",
+     "Rand Paul (Congress)"
+    ],
+    "logged": "2026-12-10",
+    "entry": null,
+    "r": {},
+    "status": "pending"
+   },
+   {
+    "key": "cik:1018724",
+    "date": "2026-12-08",
+    "ticker": "AMZN",
+    "company": "AMAZON COM INC",
+    "actors": 3,
+    "groups": {
+     "fund": 1,
+     "congress": 2
+    },
+    "type": "cross",
+    "mix": "Hedge funds + Congress",
+    "top": false,
+    "who": [
+     "John J. McGuire III (Congress)",
+     "Maria Elvira Salazar (Congress)",
+     "Stanley Druckenmiller (Hedge fund)"
+    ],
+    "logged": "2026-12-10",
+    "entry": null,
+    "r": {},
+    "status": "pending"
+   },
    {
     "key": "cik:1533615",
     "date": "2026-12-04",
@@ -22888,30 +22936,30 @@
     "entry": "2026-12-04",
     "r": {
      "1m": {
-      "ret": 13.45,
+      "ret": 13.25,
       "spy": -0.51,
-      "ex": 13.96,
+      "ex": 13.76,
       "done": false,
       "exit": "2026-12-08"
      },
      "3m": {
-      "ret": 13.45,
+      "ret": 13.25,
       "spy": -0.51,
-      "ex": 13.96,
+      "ex": 13.76,
       "done": false,
       "exit": "2026-12-08"
      },
      "6m": {
-      "ret": 13.45,
+      "ret": 13.25,
       "spy": -0.51,
-      "ex": 13.96,
+      "ex": 13.76,
       "done": false,
       "exit": "2026-12-08"
      },
      "12m": {
-      "ret": 13.45,
+      "ret": 13.25,
       "spy": -0.51,
-      "ex": 13.96,
+      "ex": 13.76,
       "done": false,
       "exit": "2026-12-08"
      }

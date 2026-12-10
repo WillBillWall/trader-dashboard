@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T22:31:46+00:00",
- "asof": "2026-12-08",
+ "generated_at": "2026-12-10T01:37:17+00:00",
+ "asof": "2026-12-10",
  "window_days": 30,
  "coverage": {
-  "from": "2026-11-08",
+  "from": "2026-11-10",
   "to": "2026-12-06",
-  "days": 29
+  "days": 27
  },
  "history_from": "2026-10-01",
  "top_all": [
@@ -153,8 +153,8 @@
    "avg_price": 35.0,
    "display_name": "PRUDENTIAL FINANCIAL INC",
    "url": "https://www.sec.gov/Archives/edgar/data/1517518/000113777426000240/0001137774-26-000240-index.htm",
-   "return_pct": 42.5,
-   "last_price": 49.86
+   "return_pct": 42.1,
+   "last_price": 49.75
   },
   {
    "owner": "Seglem Trygve",
@@ -178,27 +178,6 @@
    "last_price": 10.29
   },
   {
-   "owner": "JAFFER REHAN",
-   "owner_cik": "1364501",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 0,
-   "issuer": "Six Flags Entertainment Corporation/NEW",
-   "issuer_cik": "1999001",
-   "ticker": "FUN",
-   "value": 33735450,
-   "shares": 3000000.0,
-   "trades": 15,
-   "first_date": "2026-11-09",
-   "last_date": "2026-12-04",
-   "owned_after": 8600000.0,
-   "avg_price": 11.2452,
-   "display_name": "Rehan Jaffer",
-   "url": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000129/0001999001-26-000129-index.htm",
-   "return_pct": -2.8,
-   "last_price": 10.93
-  },
-  {
    "owner": "Mindlin Marcos Marcelo",
    "owner_cik": "2022936",
    "role": "Director",
@@ -218,6 +197,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1711375/000202293626000021/0002022936-26-000021-index.htm",
    "return_pct": -100.0,
    "last_price": 9.45
+  },
+  {
+   "owner": "JAFFER REHAN",
+   "owner_cik": "1364501",
+   "role": "Director",
+   "is_exec": true,
+   "co_filers": 0,
+   "issuer": "Six Flags Entertainment Corporation/NEW",
+   "issuer_cik": "1999001",
+   "ticker": "FUN",
+   "value": 29934450,
+   "shares": 2650000.0,
+   "trades": 14,
+   "first_date": "2026-11-10",
+   "last_date": "2026-12-04",
+   "owned_after": 8600000.0,
+   "avg_price": 11.296,
+   "display_name": "Rehan Jaffer",
+   "url": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000129/0001999001-26-000129-index.htm",
+   "return_pct": -3.2,
+   "last_price": 10.93
   }
  ],
  "top_exec": [
@@ -348,27 +348,6 @@
    "last_price": 10.29
   },
   {
-   "owner": "JAFFER REHAN",
-   "owner_cik": "1364501",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 0,
-   "issuer": "Six Flags Entertainment Corporation/NEW",
-   "issuer_cik": "1999001",
-   "ticker": "FUN",
-   "value": 33735450,
-   "shares": 3000000.0,
-   "trades": 15,
-   "first_date": "2026-11-09",
-   "last_date": "2026-12-04",
-   "owned_after": 8600000.0,
-   "avg_price": 11.2452,
-   "display_name": "Rehan Jaffer",
-   "url": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000129/0001999001-26-000129-index.htm",
-   "return_pct": -2.8,
-   "last_price": 10.93
-  },
-  {
    "owner": "Mindlin Marcos Marcelo",
    "owner_cik": "2022936",
    "role": "Director",
@@ -388,6 +367,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1711375/000202293626000021/0002022936-26-000021-index.htm",
    "return_pct": -100.0,
    "last_price": 9.45
+  },
+  {
+   "owner": "JAFFER REHAN",
+   "owner_cik": "1364501",
+   "role": "Director",
+   "is_exec": true,
+   "co_filers": 0,
+   "issuer": "Six Flags Entertainment Corporation/NEW",
+   "issuer_cik": "1999001",
+   "ticker": "FUN",
+   "value": 29934450,
+   "shares": 2650000.0,
+   "trades": 14,
+   "first_date": "2026-11-10",
+   "last_date": "2026-12-04",
+   "owned_after": 8600000.0,
+   "avg_price": 11.296,
+   "display_name": "Rehan Jaffer",
+   "url": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000129/0001999001-26-000129-index.htm",
+   "return_pct": -3.2,
+   "last_price": 10.93
   },
   {
    "owner": "BIGLARI, SARDAR",
@@ -466,22 +466,6 @@
    "last_price": 6.62
   },
   {
-   "issuer": "Drilling Tools International Corp",
-   "ticker": "DTI",
-   "insiders": 7,
-   "value": 794120,
-   "last_date": "2026-11-25",
-   "names": [
-    "Jack D Furst (Director)",
-    "Robert Wayne Prejean (Chief Executive Officer & Director)",
-    "Aldo Rodriguez (Vice President of Sales)",
-    "Eric C Neuman (Director)",
-    "David Richard Johnson (Chief Financial Officer)",
-    "Ira Harris Green Jr (Director)"
-   ],
-   "last_price": 1.75
-  },
-  {
    "issuer": "Larimar Therapeutics, Inc.",
    "ticker": "LRMR",
    "insiders": 7,
@@ -512,22 +496,6 @@
     "Inez Lund (Chief Accounting Officer)"
    ],
    "last_price": 20.71
-  },
-  {
-   "issuer": "AMDOCS LTD",
-   "ticker": "DOX",
-   "insiders": 6,
-   "value": 713778,
-   "last_date": "2026-11-12",
-   "names": [
-    "Adrian Gardner (Director)",
-    "Amos Genish (Director)",
-    "Eliahu Meir Gelman (Director)",
-    "La Vega Rafael De (Director)",
-    "Yvette Kanouff (Director)",
-    "John Anthony MacDonald (Director)"
-   ],
-   "last_price": 44.48
   },
   {
    "issuer": "Green Plains Inc.",
@@ -589,10 +557,40 @@
     "Philip D Moeller (Director)"
    ],
    "last_price": 4.03
+  },
+  {
+   "issuer": "Lineage Cell Therapeutics, Inc.",
+   "ticker": "LCTX",
+   "insiders": 5,
+   "value": 874663,
+   "last_date": "2026-11-25",
+   "names": [
+    "BROADWOOD PARTNERS, L.P. (Director)",
+    "Brian M Culley (President and CEO & Director)",
+    "Michael H. Mulroy (Director)",
+    "Deborah J Andrews (Director)",
+    "Jill Ann Howe (Chief Financial Officer)"
+   ],
+   "last_price": 0.77
+  },
+  {
+   "issuer": "Once Upon a Farm, PBC",
+   "ticker": "OFRM",
+   "insiders": 5,
+   "value": 815516,
+   "last_date": "2026-11-19",
+   "names": [
+    "Larry Peiros (Director)",
+    "Scott James Morris (Director)",
+    "Jennifer Anne Garner (Director)",
+    "John M. Foraker (See Remarks)",
+    "Walter E Robb Iv (Director)"
+   ],
+   "last_price": 11.38
   }
  ],
- "purchases_in_window": 2521,
- "sales_in_window": 2426,
+ "purchases_in_window": 2408,
+ "sales_in_window": 2214,
  "errors": [],
  "notes": [],
  "requests": 1
