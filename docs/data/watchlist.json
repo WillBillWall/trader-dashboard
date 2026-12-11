@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T01:37:27+00:00",
- "asof": "2026-12-10",
+ "generated_at": "2026-12-11T04:32:34+00:00",
+ "asof": "2026-12-11",
  "horizons": [
   {
    "key": "1m",
@@ -242,9 +242,9 @@
     }
    },
    "so_far": {
-    "n": 0,
-    "avg": null,
-    "beating": 0
+    "n": 1,
+    "avg": 1.8,
+    "beating": 1
    },
    "events": [
     {
@@ -261,9 +261,39 @@
      "groups": {},
      "type": "",
      "mix": "",
-     "entry": null,
-     "r": {},
-     "status": "pending"
+     "entry": "2026-12-09",
+     "r": {
+      "1m": {
+       "ret": -1.13,
+       "spy": -2.93,
+       "ex": 1.8,
+       "done": false,
+       "exit": "2026-12-10"
+      },
+      "3m": {
+       "ret": -1.13,
+       "spy": -2.93,
+       "ex": 1.8,
+       "done": false,
+       "exit": "2026-12-10"
+      },
+      "6m": {
+       "ret": -1.13,
+       "spy": -2.93,
+       "ex": 1.8,
+       "done": false,
+       "exit": "2026-12-10"
+      },
+      "12m": {
+       "ret": -1.13,
+       "spy": -2.93,
+       "ex": 1.8,
+       "done": false,
+       "exit": "2026-12-10"
+      }
+     },
+     "entry_price": 28.37,
+     "status": "ok"
     }
    ]
   }
