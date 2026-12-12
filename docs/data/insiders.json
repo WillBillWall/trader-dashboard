@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-11T04:32:23+00:00",
- "asof": "2026-12-11",
+ "generated_at": "2026-12-12T04:21:56+00:00",
+ "asof": "2026-12-12",
  "window_days": 30,
  "coverage": {
-  "from": "2026-11-11",
-  "to": "2026-12-06",
+  "from": "2026-11-12",
+  "to": "2026-12-07",
   "days": 26
  },
  "history_from": "2026-10-01",
@@ -28,7 +28,7 @@
    "display_name": "Jeffrey Richart Geygan",
    "url": "https://www.sec.gov/Archives/edgar/data/1504678/000173354726000004/0001733547-26-000004-index.htm",
    "return_pct": -99.9,
-   "last_price": 0.17
+   "last_price": 0.15
   },
   {
    "owner": "BAKER BROS. ADVISORS LP",
@@ -48,8 +48,8 @@
    "avg_price": 150.37,
    "display_name": "BAKER BROS. ADVISORS LP",
    "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526482201/0001193125-26-482201-index.htm",
-   "return_pct": 5.9,
-   "last_price": 159.17
+   "return_pct": 1.8,
+   "last_price": 153.05
   },
   {
    "owner": "PAGLIUCA STEPHEN G",
@@ -69,8 +69,8 @@
    "avg_price": 197.8753,
    "display_name": "Stephen G Pagliuca",
    "url": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001416/0000899140-26-001416-index.htm",
-   "return_pct": 20.9,
-   "last_price": 239.19
+   "return_pct": 29.3,
+   "last_price": 255.83
   },
   {
    "owner": "RA CAPITAL MANAGEMENT, L.P.",
@@ -90,8 +90,8 @@
    "avg_price": 5.0,
    "display_name": "RA CAPITAL MANAGEMENT, L.P.",
    "url": "https://www.sec.gov/Archives/edgar/data/1835597/000123191926001588/0001231919-26-001588-index.htm",
-   "return_pct": -12.6,
-   "last_price": 4.37
+   "return_pct": -5.0,
+   "last_price": 4.75
   },
   {
    "owner": "Troim Tor Olav",
@@ -111,8 +111,8 @@
    "avg_price": 3.474,
    "display_name": "Tor Olav Troim",
    "url": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026076150/0001628280-26-076150-index.htm",
-   "return_pct": 31.5,
-   "last_price": 4.57
+   "return_pct": 26.9,
+   "last_price": 4.41
   },
   {
    "owner": "PRUDENTIAL FINANCIAL INC",
@@ -132,8 +132,8 @@
    "avg_price": 35.0,
    "display_name": "PRUDENTIAL FINANCIAL INC",
    "url": "https://www.sec.gov/Archives/edgar/data/1517518/000113777426000240/0001137774-26-000240-index.htm",
-   "return_pct": 40.0,
-   "last_price": 49.0
+   "return_pct": 34.8,
+   "last_price": 47.19
   },
   {
    "owner": "Seglem Trygve",
@@ -153,8 +153,8 @@
    "avg_price": 12.5,
    "display_name": "Trygve Seglem",
    "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926130671/0001104659-26-130671-index.htm",
-   "return_pct": -23.0,
-   "last_price": 9.63
+   "return_pct": -23.9,
+   "last_price": 9.51
   },
   {
    "owner": "Mindlin Marcos Marcelo",
@@ -175,28 +175,7 @@
    "display_name": "Marcos Marcelo Mindlin",
    "url": "https://www.sec.gov/Archives/edgar/data/1711375/000202293626000021/0002022936-26-000021-index.htm",
    "return_pct": -100.0,
-   "last_price": 9.28
-  },
-  {
-   "owner": "JAFFER REHAN",
-   "owner_cik": "1364501",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 0,
-   "issuer": "Six Flags Entertainment Corporation/NEW",
-   "issuer_cik": "1999001",
-   "ticker": "FUN",
-   "value": 25806450,
-   "shares": 2250000.0,
-   "trades": 13,
-   "first_date": "2026-11-11",
-   "last_date": "2026-12-04",
-   "owned_after": 8600000.0,
-   "avg_price": 11.4695,
-   "display_name": "Rehan Jaffer",
-   "url": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000129/0001999001-26-000129-index.htm",
-   "return_pct": -9.5,
-   "last_price": 10.38
+   "last_price": 9.31
   },
   {
    "owner": "BIGLARI, SARDAR",
@@ -207,17 +186,38 @@
    "issuer": "Biglari Holdings Inc.",
    "issuer_cik": "1726173",
    "ticker": "BH",
-   "value": 24786075,
-   "shares": 53076.0,
-   "trades": 15,
-   "first_date": "2026-11-11",
+   "value": 23029055,
+   "shares": 52059.0,
+   "trades": 14,
+   "first_date": "2026-11-12",
    "last_date": "2026-11-30",
    "owned_after": 1449378.0,
-   "avg_price": 466.9921,
+   "avg_price": 442.3645,
    "display_name": "Sardar Biglari",
    "url": "https://www.sec.gov/Archives/edgar/data/1726173/000092189526003269/0000921895-26-003269-index.htm",
-   "return_pct": -15.3,
-   "last_price": 395.56
+   "return_pct": -8.4,
+   "last_price": 405.0
+  },
+  {
+   "owner": "JAFFER REHAN",
+   "owner_cik": "1364501",
+   "role": "Director",
+   "is_exec": true,
+   "co_filers": 0,
+   "issuer": "Six Flags Entertainment Corporation/NEW",
+   "issuer_cik": "1999001",
+   "ticker": "FUN",
+   "value": 21924950,
+   "shares": 1900000.0,
+   "trades": 12,
+   "first_date": "2026-11-12",
+   "last_date": "2026-12-04",
+   "owned_after": 8600000.0,
+   "avg_price": 11.5394,
+   "display_name": "Rehan Jaffer",
+   "url": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000129/0001999001-26-000129-index.htm",
+   "return_pct": -11.3,
+   "last_price": 10.23
   }
  ],
  "top_exec": [
@@ -240,7 +240,7 @@
    "display_name": "Jeffrey Richart Geygan",
    "url": "https://www.sec.gov/Archives/edgar/data/1504678/000173354726000004/0001733547-26-000004-index.htm",
    "return_pct": -99.9,
-   "last_price": 0.17
+   "last_price": 0.15
   },
   {
    "owner": "BAKER BROS. ADVISORS LP",
@@ -260,8 +260,8 @@
    "avg_price": 150.37,
    "display_name": "BAKER BROS. ADVISORS LP",
    "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526482201/0001193125-26-482201-index.htm",
-   "return_pct": 5.9,
-   "last_price": 159.17
+   "return_pct": 1.8,
+   "last_price": 153.05
   },
   {
    "owner": "PAGLIUCA STEPHEN G",
@@ -281,8 +281,8 @@
    "avg_price": 197.8753,
    "display_name": "Stephen G Pagliuca",
    "url": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001416/0000899140-26-001416-index.htm",
-   "return_pct": 20.9,
-   "last_price": 239.19
+   "return_pct": 29.3,
+   "last_price": 255.83
   },
   {
    "owner": "RA CAPITAL MANAGEMENT, L.P.",
@@ -302,8 +302,8 @@
    "avg_price": 5.0,
    "display_name": "RA CAPITAL MANAGEMENT, L.P.",
    "url": "https://www.sec.gov/Archives/edgar/data/1835597/000123191926001588/0001231919-26-001588-index.htm",
-   "return_pct": -12.6,
-   "last_price": 4.37
+   "return_pct": -5.0,
+   "last_price": 4.75
   },
   {
    "owner": "Troim Tor Olav",
@@ -323,8 +323,8 @@
    "avg_price": 3.474,
    "display_name": "Tor Olav Troim",
    "url": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026076150/0001628280-26-076150-index.htm",
-   "return_pct": 31.5,
-   "last_price": 4.57
+   "return_pct": 26.9,
+   "last_price": 4.41
   },
   {
    "owner": "Seglem Trygve",
@@ -344,8 +344,8 @@
    "avg_price": 12.5,
    "display_name": "Trygve Seglem",
    "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926130671/0001104659-26-130671-index.htm",
-   "return_pct": -23.0,
-   "last_price": 9.63
+   "return_pct": -23.9,
+   "last_price": 9.51
   },
   {
    "owner": "Mindlin Marcos Marcelo",
@@ -366,28 +366,7 @@
    "display_name": "Marcos Marcelo Mindlin",
    "url": "https://www.sec.gov/Archives/edgar/data/1711375/000202293626000021/0002022936-26-000021-index.htm",
    "return_pct": -100.0,
-   "last_price": 9.28
-  },
-  {
-   "owner": "JAFFER REHAN",
-   "owner_cik": "1364501",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 0,
-   "issuer": "Six Flags Entertainment Corporation/NEW",
-   "issuer_cik": "1999001",
-   "ticker": "FUN",
-   "value": 25806450,
-   "shares": 2250000.0,
-   "trades": 13,
-   "first_date": "2026-11-11",
-   "last_date": "2026-12-04",
-   "owned_after": 8600000.0,
-   "avg_price": 11.4695,
-   "display_name": "Rehan Jaffer",
-   "url": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000129/0001999001-26-000129-index.htm",
-   "return_pct": -9.5,
-   "last_price": 10.38
+   "last_price": 9.31
   },
   {
    "owner": "BIGLARI, SARDAR",
@@ -398,17 +377,38 @@
    "issuer": "Biglari Holdings Inc.",
    "issuer_cik": "1726173",
    "ticker": "BH",
-   "value": 24786075,
-   "shares": 53076.0,
-   "trades": 15,
-   "first_date": "2026-11-11",
+   "value": 23029055,
+   "shares": 52059.0,
+   "trades": 14,
+   "first_date": "2026-11-12",
    "last_date": "2026-11-30",
    "owned_after": 1449378.0,
-   "avg_price": 466.9921,
+   "avg_price": 442.3645,
    "display_name": "Sardar Biglari",
    "url": "https://www.sec.gov/Archives/edgar/data/1726173/000092189526003269/0000921895-26-003269-index.htm",
-   "return_pct": -15.3,
-   "last_price": 395.56
+   "return_pct": -8.4,
+   "last_price": 405.0
+  },
+  {
+   "owner": "JAFFER REHAN",
+   "owner_cik": "1364501",
+   "role": "Director",
+   "is_exec": true,
+   "co_filers": 0,
+   "issuer": "Six Flags Entertainment Corporation/NEW",
+   "issuer_cik": "1999001",
+   "ticker": "FUN",
+   "value": 21924950,
+   "shares": 1900000.0,
+   "trades": 12,
+   "first_date": "2026-11-12",
+   "last_date": "2026-12-04",
+   "owned_after": 8600000.0,
+   "avg_price": 11.5394,
+   "display_name": "Rehan Jaffer",
+   "url": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000129/0001999001-26-000129-index.htm",
+   "return_pct": -11.3,
+   "last_price": 10.23
   },
   {
    "owner": "NATUZZI PASQUALE",
@@ -447,7 +447,7 @@
     "Lisa Kabnick (Director)",
     "Ori Kravel (Chief Operating Officer)"
    ],
-   "last_price": 5.93
+   "last_price": 5.99
   },
   {
    "issuer": "Suncrete, Inc.",
@@ -463,23 +463,7 @@
     "Mark R Matteson (Director)",
     "Mark Alan Jones (Chief Operating Officer)"
    ],
-   "last_price": 5.76
-  },
-  {
-   "issuer": "Larimar Therapeutics, Inc.",
-   "ticker": "LRMR",
-   "insiders": 7,
-   "value": 382352,
-   "last_date": "2026-11-16",
-   "names": [
-    "Thomas Edward Hamilton (Director)",
-    "Michael Celano (Chief Financial Officer)",
-    "Carole Ben-Maimon (President and CEO & Director)",
-    "John B. Harlow Jr. (President and COO)",
-    "Frank E Thomas (Director)",
-    "Gopi Shankar (Chief Development Officer)"
-   ],
-   "last_price": 2.71
+   "last_price": 6.2
   },
   {
    "issuer": "Forgent Power Solutions, Inc.",
@@ -495,7 +479,7 @@
     "Neel Bhatia (Director)",
     "Inez Lund (Chief Accounting Officer)"
    ],
-   "last_price": 21.04
+   "last_price": 21.15
   },
   {
    "issuer": "Green Plains Inc.",
@@ -511,22 +495,7 @@
     "Chris Osowski (President and CEO & Director)",
     "Ann Reis (Chief Financial Officer)"
    ],
-   "last_price": 12.27
-  },
-  {
-   "issuer": "Csquare, Inc.",
-   "ticker": "CSQR",
-   "insiders": 5,
-   "value": 4788329,
-   "last_date": "2026-11-20",
-   "names": [
-    "BROOKFIELD Corp /ON/ (10% Owner)",
-    "Spencer Edward Mullee (Chief Executive Officer & Director)",
-    "Philip M Kelley (Director)",
-    "Steven R. E. Cook (Chief Financial Officer)",
-    "Terri Pizzuto (Director)"
-   ],
-   "last_price": 14.89
+   "last_price": 12.08
   },
   {
    "issuer": "ITG, Inc./DE/",
@@ -541,22 +510,7 @@
     "William G Laperch (Director)",
     "Francis A Braun III (Director)"
    ],
-   "last_price": 6.15
-  },
-  {
-   "issuer": "Babcock & Wilcox Enterprises, Inc.",
-   "ticker": "BW",
-   "insiders": 5,
-   "value": 1011834,
-   "last_date": "2026-11-16",
-   "names": [
-    "BRC Group Holdings, Inc. (10% Owner)",
-    "Joseph A Tato (Director)",
-    "Kenneth M Young (Chief Executive Officer & Director)",
-    "Cameron M Frymyer (Chief Financial Officer)",
-    "Philip D Moeller (Director)"
-   ],
-   "last_price": 3.82
+   "last_price": 6.41
   },
   {
    "issuer": "Lineage Cell Therapeutics, Inc.",
@@ -571,7 +525,7 @@
     "Deborah J Andrews (Director)",
     "Jill Ann Howe (Chief Financial Officer)"
    ],
-   "last_price": 0.78
+   "last_price": 0.77
   },
   {
    "issuer": "Once Upon a Farm, PBC",
@@ -586,11 +540,56 @@
     "John M. Foraker (See Remarks)",
     "Walter E Robb Iv (Director)"
    ],
-   "last_price": 11.17
+   "last_price": 11.43
+  },
+  {
+   "issuer": "Solaris Energy Infrastructure, Inc.",
+   "ticker": "SEI",
+   "insiders": 5,
+   "value": 771974,
+   "last_date": "2026-11-25",
+   "names": [
+    "Amanda M Brock (Co-Chief Executive Officer & Director)",
+    "William A Zartler (Chairman and Co-CEO & Director)",
+    "Kyle S. Ramachandran (President)",
+    "Aj Teague (Director)",
+    "James R Burke (Director)"
+   ],
+   "last_price": 61.09
+  },
+  {
+   "issuer": "PEDEVCO CORP",
+   "ticker": "PED",
+   "insiders": 5,
+   "value": 747021,
+   "last_date": "2026-12-02",
+   "names": [
+    "Edward Geiser (Director)",
+    "Juniper Capital IV GP, L.P. (10% Owner)",
+    "KUKES SIMON G (10% Owner)",
+    "John K Howie (Director)",
+    "Reagan Tuck Dukes (COO, Interim CEO and President)"
+   ],
+   "last_price": 12.44
+  },
+  {
+   "issuer": "FutureFuel Corp.",
+   "ticker": "FF",
+   "insiders": 5,
+   "value": 591781,
+   "last_date": "2026-11-12",
+   "names": [
+    "Ronald J Kruszewski (Director)",
+    "Roeland Polet (Chief Executive Officer & Director)",
+    "Donald C. Bedell (Director)",
+    "Rose Sparks (Chief Financial Officer)",
+    "Pamela R Butcher (Director)"
+   ],
+   "last_price": 2.83
   }
  ],
- "purchases_in_window": 2307,
- "sales_in_window": 2014,
+ "purchases_in_window": 2201,
+ "sales_in_window": 1902,
  "errors": [],
  "notes": [],
  "requests": 1
