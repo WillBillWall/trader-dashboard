@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T04:21:49+00:00",
- "asof": "2026-12-12",
+ "generated_at": "2026-12-13T03:02:58+00:00",
+ "asof": "2026-12-13",
  "method": {
   "window_days": 365,
   "min_hold_days": 30,
@@ -861,12 +861,12 @@
    "chamber": "House",
    "state_dst": "TX37",
    "party": "D",
-   "excess_return_pct": 12.9,
-   "avg_return_pct": 12.3,
-   "win_rate_pct": 86,
-   "scored_trades": 22,
-   "total_trades": 23,
-   "est_volume": 184012,
+   "excess_return_pct": 14.1,
+   "avg_return_pct": 13.0,
+   "win_rate_pct": 90,
+   "scored_trades": 20,
+   "total_trades": 21,
+   "est_volume": 168010,
    "last_trade": "2026-11-16",
    "recent_trades": [
     {
@@ -1027,178 +1027,6 @@
     }
    ],
    "rank": 6
-  },
-  {
-   "member": "Gary C. Peters",
-   "chamber": "Senate",
-   "state_dst": "MI",
-   "party": "D",
-   "excess_return_pct": 12.0,
-   "avg_return_pct": 12.8,
-   "win_rate_pct": 67,
-   "scored_trades": 6,
-   "total_trades": 10,
-   "est_volume": 202505,
-   "last_trade": "2026-07-23",
-   "recent_trades": [
-    {
-     "tx_date": "2026-07-23",
-     "filed": "2026-08-07",
-     "type": "Purchase",
-     "ticker": "O",
-     "asset": "Realty Income Corporation Common Stock",
-     "asset_type": "ST",
-     "owner": "Self",
-     "amount_text": "$1,001 - $15,000",
-     "amount_low": 1001.0,
-     "amount_high": 15000.0,
-     "url": "https://efdsearch.senate.gov/search/view/ptr/328a9b36-1205-4117-bdc4-cd7c3ccbcbbc/"
-    },
-    {
-     "tx_date": "2026-06-29",
-     "filed": "2026-07-02",
-     "type": "Purchase",
-     "ticker": "T",
-     "asset": "AT&T Inc.",
-     "asset_type": "ST",
-     "owner": "Self",
-     "amount_text": "$1,001 - $15,000",
-     "amount_low": 1001.0,
-     "amount_high": 15000.0,
-     "url": "https://efdsearch.senate.gov/search/view/ptr/40fbe259-f282-4982-a53f-1c7278d041cd/"
-    },
-    {
-     "tx_date": "2026-05-21",
-     "filed": "2026-06-11",
-     "type": "Purchase",
-     "ticker": "KHC",
-     "asset": "The Kraft Heinz Company - Common Stock",
-     "asset_type": "ST",
-     "owner": "Self",
-     "amount_text": "$1,001 - $15,000",
-     "amount_low": 1001.0,
-     "amount_high": 15000.0,
-     "url": "https://efdsearch.senate.gov/search/view/ptr/be9bb561-8290-4364-85b4-06a59ef0ec01/"
-    },
-    {
-     "tx_date": "2026-04-23",
-     "filed": "2026-05-11",
-     "type": "Sale",
-     "ticker": "CTVA",
-     "asset": "Corteva, Inc. Common Stock",
-     "asset_type": "ST",
-     "owner": "Self",
-     "amount_text": "$15,001 - $50,000",
-     "amount_low": 15001.0,
-     "amount_high": 50000.0,
-     "url": "https://efdsearch.senate.gov/search/view/ptr/969f5bc0-89d8-4c76-a55e-944fb03aff0d/"
-    },
-    {
-     "tx_date": "2026-04-23",
-     "filed": "2026-05-11",
-     "type": "Purchase",
-     "ticker": null,
-     "asset": "SJM - The J.M. Smucker Company Common Stock",
-     "asset_type": "ST",
-     "owner": "Self",
-     "amount_text": "$1,001 - $15,000",
-     "amount_low": 1001.0,
-     "amount_high": 15000.0,
-     "url": "https://efdsearch.senate.gov/search/view/ptr/969f5bc0-89d8-4c76-a55e-944fb03aff0d/"
-    },
-    {
-     "tx_date": "2026-04-23",
-     "filed": "2026-05-11",
-     "type": "Purchase",
-     "ticker": null,
-     "asset": "PEP - PepsiCo, Inc. - Common Stock",
-     "asset_type": "ST",
-     "owner": "Self",
-     "amount_text": "$15,001 - $50,000",
-     "amount_low": 15001.0,
-     "amount_high": 50000.0,
-     "url": "https://efdsearch.senate.gov/search/view/ptr/969f5bc0-89d8-4c76-a55e-944fb03aff0d/"
-    },
-    {
-     "tx_date": "2026-01-12",
-     "filed": "2026-01-20",
-     "type": "Purchase",
-     "ticker": "WPC",
-     "asset": "W. P. Carey Inc. REIT",
-     "asset_type": "ST",
-     "owner": "Self",
-     "amount_text": "$15,001 - $50,000",
-     "amount_low": 15001.0,
-     "amount_high": 50000.0,
-     "url": "https://efdsearch.senate.gov/search/view/ptr/5dfd6dd1-5c2f-4398-984b-79c88380fc84/"
-    },
-    {
-     "tx_date": "2026-01-12",
-     "filed": "2026-01-20",
-     "type": "Purchase",
-     "ticker": "SWK",
-     "asset": "Stanley Black & Decker Inc",
-     "asset_type": "ST",
-     "owner": "Self",
-     "amount_text": "$15,001 - $50,000",
-     "amount_low": 15001.0,
-     "amount_high": 50000.0,
-     "url": "https://efdsearch.senate.gov/search/view/ptr/5dfd6dd1-5c2f-4398-984b-79c88380fc84/"
-    },
-    {
-     "tx_date": "2025-12-12",
-     "filed": "2026-01-07",
-     "type": "Sale",
-     "ticker": "INTC",
-     "asset": "Intel Corp",
-     "asset_type": "ST",
-     "owner": "Spouse",
-     "amount_text": "$15,001 - $50,000",
-     "amount_low": 15001.0,
-     "amount_high": 50000.0,
-     "url": "https://efdsearch.senate.gov/search/view/ptr/0dbb004e-a36f-4554-986d-d8b1a9a4769a/"
-    },
-    {
-     "tx_date": "2025-12-12",
-     "filed": "2026-01-07",
-     "type": "Purchase",
-     "ticker": "VZ",
-     "asset": "Verizon Communications Inc",
-     "asset_type": "ST",
-     "owner": "Self",
-     "amount_text": "$1,001 - $15,000",
-     "amount_low": 1001.0,
-     "amount_high": 15000.0,
-     "url": "https://efdsearch.senate.gov/search/view/ptr/0dbb004e-a36f-4554-986d-d8b1a9a4769a/"
-    },
-    {
-     "tx_date": "2025-11-14",
-     "filed": "2025-12-04",
-     "type": "Purchase",
-     "ticker": "CAG",
-     "asset": "Conagra Brands Inc",
-     "asset_type": "ST",
-     "owner": "Self",
-     "amount_text": "$1,001 - $15,000",
-     "amount_low": 1001.0,
-     "amount_high": 15000.0,
-     "url": "https://efdsearch.senate.gov/search/view/ptr/b9164fd3-7f99-4060-8e86-7ad89350cd03/"
-    },
-    {
-     "tx_date": "2025-07-10",
-     "filed": "2025-11-24",
-     "type": "Sale",
-     "ticker": "OGN",
-     "asset": "Organon & Co.",
-     "asset_type": "ST",
-     "owner": "Self",
-     "amount_text": "$1,001 - $15,000",
-     "amount_low": 1001.0,
-     "amount_high": 15000.0,
-     "url": "https://efdsearch.senate.gov/search/view/ptr/18a1aea6-282e-4152-b3dd-d773e0302c7e/"
-    }
-   ],
-   "rank": 7
   },
   {
    "member": "Jared Moskowitz",
@@ -1370,7 +1198,7 @@
      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034963.pdf"
     }
    ],
-   "rank": 8
+   "rank": 7
   },
   {
    "member": "Richard McCormick",
@@ -1381,8 +1209,8 @@
    "avg_return_pct": 13.6,
    "win_rate_pct": 69,
    "scored_trades": 16,
-   "total_trades": 64,
-   "est_volume": 679032,
+   "total_trades": 63,
+   "est_volume": 504032,
    "last_trade": "2026-09-18",
    "recent_trades": [
     {
@@ -1540,6 +1368,178 @@
      "amount_low": 1001.0,
      "amount_high": 15000.0,
      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035204.pdf"
+    }
+   ],
+   "rank": 8
+  },
+  {
+   "member": "Gary C. Peters",
+   "chamber": "Senate",
+   "state_dst": "MI",
+   "party": "D",
+   "excess_return_pct": 11.3,
+   "avg_return_pct": 11.7,
+   "win_rate_pct": 60,
+   "scored_trades": 5,
+   "total_trades": 8,
+   "est_volume": 162004,
+   "last_trade": "2026-07-23",
+   "recent_trades": [
+    {
+     "tx_date": "2026-07-23",
+     "filed": "2026-08-07",
+     "type": "Purchase",
+     "ticker": "O",
+     "asset": "Realty Income Corporation Common Stock",
+     "asset_type": "ST",
+     "owner": "Self",
+     "amount_text": "$1,001 - $15,000",
+     "amount_low": 1001.0,
+     "amount_high": 15000.0,
+     "url": "https://efdsearch.senate.gov/search/view/ptr/328a9b36-1205-4117-bdc4-cd7c3ccbcbbc/"
+    },
+    {
+     "tx_date": "2026-06-29",
+     "filed": "2026-07-02",
+     "type": "Purchase",
+     "ticker": "T",
+     "asset": "AT&T Inc.",
+     "asset_type": "ST",
+     "owner": "Self",
+     "amount_text": "$1,001 - $15,000",
+     "amount_low": 1001.0,
+     "amount_high": 15000.0,
+     "url": "https://efdsearch.senate.gov/search/view/ptr/40fbe259-f282-4982-a53f-1c7278d041cd/"
+    },
+    {
+     "tx_date": "2026-05-21",
+     "filed": "2026-06-11",
+     "type": "Purchase",
+     "ticker": "KHC",
+     "asset": "The Kraft Heinz Company - Common Stock",
+     "asset_type": "ST",
+     "owner": "Self",
+     "amount_text": "$1,001 - $15,000",
+     "amount_low": 1001.0,
+     "amount_high": 15000.0,
+     "url": "https://efdsearch.senate.gov/search/view/ptr/be9bb561-8290-4364-85b4-06a59ef0ec01/"
+    },
+    {
+     "tx_date": "2026-04-23",
+     "filed": "2026-05-11",
+     "type": "Sale",
+     "ticker": "CTVA",
+     "asset": "Corteva, Inc. Common Stock",
+     "asset_type": "ST",
+     "owner": "Self",
+     "amount_text": "$15,001 - $50,000",
+     "amount_low": 15001.0,
+     "amount_high": 50000.0,
+     "url": "https://efdsearch.senate.gov/search/view/ptr/969f5bc0-89d8-4c76-a55e-944fb03aff0d/"
+    },
+    {
+     "tx_date": "2026-04-23",
+     "filed": "2026-05-11",
+     "type": "Purchase",
+     "ticker": null,
+     "asset": "SJM - The J.M. Smucker Company Common Stock",
+     "asset_type": "ST",
+     "owner": "Self",
+     "amount_text": "$1,001 - $15,000",
+     "amount_low": 1001.0,
+     "amount_high": 15000.0,
+     "url": "https://efdsearch.senate.gov/search/view/ptr/969f5bc0-89d8-4c76-a55e-944fb03aff0d/"
+    },
+    {
+     "tx_date": "2026-04-23",
+     "filed": "2026-05-11",
+     "type": "Purchase",
+     "ticker": null,
+     "asset": "PEP - PepsiCo, Inc. - Common Stock",
+     "asset_type": "ST",
+     "owner": "Self",
+     "amount_text": "$15,001 - $50,000",
+     "amount_low": 15001.0,
+     "amount_high": 50000.0,
+     "url": "https://efdsearch.senate.gov/search/view/ptr/969f5bc0-89d8-4c76-a55e-944fb03aff0d/"
+    },
+    {
+     "tx_date": "2026-01-12",
+     "filed": "2026-01-20",
+     "type": "Purchase",
+     "ticker": "WPC",
+     "asset": "W. P. Carey Inc. REIT",
+     "asset_type": "ST",
+     "owner": "Self",
+     "amount_text": "$15,001 - $50,000",
+     "amount_low": 15001.0,
+     "amount_high": 50000.0,
+     "url": "https://efdsearch.senate.gov/search/view/ptr/5dfd6dd1-5c2f-4398-984b-79c88380fc84/"
+    },
+    {
+     "tx_date": "2026-01-12",
+     "filed": "2026-01-20",
+     "type": "Purchase",
+     "ticker": "SWK",
+     "asset": "Stanley Black & Decker Inc",
+     "asset_type": "ST",
+     "owner": "Self",
+     "amount_text": "$15,001 - $50,000",
+     "amount_low": 15001.0,
+     "amount_high": 50000.0,
+     "url": "https://efdsearch.senate.gov/search/view/ptr/5dfd6dd1-5c2f-4398-984b-79c88380fc84/"
+    },
+    {
+     "tx_date": "2025-12-12",
+     "filed": "2026-01-07",
+     "type": "Sale",
+     "ticker": "INTC",
+     "asset": "Intel Corp",
+     "asset_type": "ST",
+     "owner": "Spouse",
+     "amount_text": "$15,001 - $50,000",
+     "amount_low": 15001.0,
+     "amount_high": 50000.0,
+     "url": "https://efdsearch.senate.gov/search/view/ptr/0dbb004e-a36f-4554-986d-d8b1a9a4769a/"
+    },
+    {
+     "tx_date": "2025-12-12",
+     "filed": "2026-01-07",
+     "type": "Purchase",
+     "ticker": "VZ",
+     "asset": "Verizon Communications Inc",
+     "asset_type": "ST",
+     "owner": "Self",
+     "amount_text": "$1,001 - $15,000",
+     "amount_low": 1001.0,
+     "amount_high": 15000.0,
+     "url": "https://efdsearch.senate.gov/search/view/ptr/0dbb004e-a36f-4554-986d-d8b1a9a4769a/"
+    },
+    {
+     "tx_date": "2025-11-14",
+     "filed": "2025-12-04",
+     "type": "Purchase",
+     "ticker": "CAG",
+     "asset": "Conagra Brands Inc",
+     "asset_type": "ST",
+     "owner": "Self",
+     "amount_text": "$1,001 - $15,000",
+     "amount_low": 1001.0,
+     "amount_high": 15000.0,
+     "url": "https://efdsearch.senate.gov/search/view/ptr/b9164fd3-7f99-4060-8e86-7ad89350cd03/"
+    },
+    {
+     "tx_date": "2025-07-10",
+     "filed": "2025-11-24",
+     "type": "Sale",
+     "ticker": "OGN",
+     "asset": "Organon & Co.",
+     "asset_type": "ST",
+     "owner": "Self",
+     "amount_text": "$1,001 - $15,000",
+     "amount_low": 1001.0,
+     "amount_high": 15000.0,
+     "url": "https://efdsearch.senate.gov/search/view/ptr/18a1aea6-282e-4152-b3dd-d773e0302c7e/"
     }
    ],
    "rank": 9
@@ -2997,15 +2997,15 @@
   }
  ],
  "stats": {
-  "ok": 1035,
+  "ok": 1033,
   "scanned": 161,
-  "house_trades": 13138,
+  "house_trades": 13046,
   "senate_ok": 331,
   "senate_scanned": 36,
-  "trades": 15984
+  "trades": 15892
  },
  "price_lookups": 645,
  "price_failures": 4,
  "errors": [],
- "requests": 7
+ "requests": 4
 }
