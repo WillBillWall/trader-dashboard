@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T03:02:58+00:00",
- "asof": "2026-12-13",
+ "generated_at": "2026-12-14T02:35:20+00:00",
+ "asof": "2026-12-14",
  "method": {
   "window_days": 365,
   "min_hold_days": 30,
@@ -2997,12 +2997,12 @@
   }
  ],
  "stats": {
-  "ok": 1033,
-  "scanned": 161,
-  "house_trades": 13046,
-  "senate_ok": 331,
+  "ok": 1032,
+  "scanned": 160,
+  "house_trades": 12989,
+  "senate_ok": 329,
   "senate_scanned": 36,
-  "trades": 15892
+  "trades": 15832
  },
  "price_lookups": 645,
  "price_failures": 4,

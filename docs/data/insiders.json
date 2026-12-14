@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-13T03:03:05+00:00",
- "asof": "2026-12-13",
+ "generated_at": "2026-12-14T02:35:27+00:00",
+ "asof": "2026-12-14",
  "window_days": 30,
  "coverage": {
-  "from": "2026-11-13",
-  "to": "2026-12-12",
-  "days": 27
+  "from": "2026-11-14",
+  "to": "2026-12-13",
+  "days": 28
  },
  "history_from": "2026-10-01",
  "top_all": [
@@ -71,27 +71,6 @@
    "url": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001416/0000899140-26-001416-index.htm",
    "return_pct": 29.3,
    "last_price": 255.83
-  },
-  {
-   "owner": "RA CAPITAL MANAGEMENT, L.P.",
-   "owner_cik": "1346824",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 4,
-   "issuer": "PepGen Inc.",
-   "issuer_cik": "1835597",
-   "ticker": "PEPG",
-   "value": 43125000,
-   "shares": 8625000.0,
-   "trades": 1,
-   "first_date": "2026-11-13",
-   "last_date": "2026-11-13",
-   "owned_after": 27179273.0,
-   "avg_price": 5.0,
-   "display_name": "RA CAPITAL MANAGEMENT, L.P.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1835597/000123191926001588/0001231919-26-001588-index.htm",
-   "return_pct": -5.0,
-   "last_price": 4.75
   },
   {
    "owner": "Troim Tor Olav",
@@ -218,6 +197,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/2145089/000094787126001039/0000947871-26-001039-index.htm",
    "return_pct": 58.4,
    "last_price": 26.93
+  },
+  {
+   "owner": "ORBIMED ADVISORS LLC",
+   "owner_cik": "1055951",
+   "role": "Director",
+   "is_exec": true,
+   "co_filers": 1,
+   "issuer": "WINDWARD BIO GROUP AG",
+   "issuer_cik": "2145089",
+   "ticker": "WWB",
+   "value": 20000007,
+   "shares": 1176471.0,
+   "trades": 1,
+   "first_date": "2026-11-16",
+   "last_date": "2026-11-16",
+   "owned_after": 1708103.0,
+   "avg_price": 17.0,
+   "display_name": "ORBIMED ADVISORS LLC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2145089/000094787126001038/0000947871-26-001038-index.htm",
+   "return_pct": 58.4,
+   "last_price": 26.93
   }
  ],
  "top_exec": [
@@ -283,27 +283,6 @@
    "url": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001416/0000899140-26-001416-index.htm",
    "return_pct": 29.3,
    "last_price": 255.83
-  },
-  {
-   "owner": "RA CAPITAL MANAGEMENT, L.P.",
-   "owner_cik": "1346824",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 4,
-   "issuer": "PepGen Inc.",
-   "issuer_cik": "1835597",
-   "ticker": "PEPG",
-   "value": 43125000,
-   "shares": 8625000.0,
-   "trades": 1,
-   "first_date": "2026-11-13",
-   "last_date": "2026-11-13",
-   "owned_after": 27179273.0,
-   "avg_price": 5.0,
-   "display_name": "RA CAPITAL MANAGEMENT, L.P.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1835597/000123191926001588/0001231919-26-001588-index.htm",
-   "return_pct": -5.0,
-   "last_price": 4.75
   },
   {
    "owner": "Troim Tor Olav",
@@ -430,6 +409,27 @@
    "url": "https://www.sec.gov/Archives/edgar/data/2145089/000094787126001038/0000947871-26-001038-index.htm",
    "return_pct": 58.4,
    "last_price": 26.93
+  },
+  {
+   "owner": "EcoR1 Capital, LLC",
+   "owner_cik": "1587114",
+   "role": "Director",
+   "is_exec": true,
+   "co_filers": 1,
+   "issuer": "ANAPTYSBIO, INC",
+   "issuer_cik": "1370053",
+   "ticker": "ANAB",
+   "value": 19401521,
+   "shares": 420969.0,
+   "trades": 6,
+   "first_date": "2026-11-16",
+   "last_date": "2026-11-23",
+   "owned_after": 8301063.0,
+   "avg_price": 46.0878,
+   "display_name": "EcoR1 Capital, LLC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1370053/000093583626000658/0000935836-26-000658-index.htm",
+   "return_pct": 11.2,
+   "last_price": 51.24
   }
  ],
  "clusters": [
@@ -498,21 +498,6 @@
    "last_price": 12.08
   },
   {
-   "issuer": "ITG, Inc./DE/",
-   "ticker": "ITG",
-   "insiders": 5,
-   "value": 1181660,
-   "last_date": "2026-11-13",
-   "names": [
-    "Peter Giacalone (Director)",
-    "Michael George Brooks (Director)",
-    "Andrew Parrott (Chief Executive Officer & Director)",
-    "William G Laperch (Director)",
-    "Francis A Braun III (Director)"
-   ],
-   "last_price": 6.41
-  },
-  {
    "issuer": "Lineage Cell Therapeutics, Inc.",
    "ticker": "LCTX",
    "insiders": 5,
@@ -546,7 +531,7 @@
    "issuer": "Solaris Energy Infrastructure, Inc.",
    "ticker": "SEI",
    "insiders": 5,
-   "value": 761921,
+   "value": 746932,
    "last_date": "2026-11-25",
    "names": [
     "Amanda M Brock (Co-Chief Executive Officer & Director)",
@@ -561,13 +546,13 @@
    "issuer": "PEDEVCO CORP",
    "ticker": "PED",
    "insiders": 5,
-   "value": 747021,
+   "value": 639078,
    "last_date": "2026-12-02",
    "names": [
     "Edward Geiser (Director)",
     "Juniper Capital IV GP, L.P. (10% Owner)",
-    "KUKES SIMON G (10% Owner)",
     "John K Howie (Director)",
+    "KUKES SIMON G (10% Owner)",
     "Reagan Tuck Dukes (COO, Interim CEO and President)"
    ],
    "last_price": 12.44
@@ -586,10 +571,25 @@
     "Vincent Capponi (President and COO)"
    ],
    "last_price": 3.7
+  },
+  {
+   "issuer": "Proficient Auto Logistics, Inc",
+   "ticker": "PAL",
+   "insiders": 5,
+   "value": 425432,
+   "last_date": "2026-11-20",
+   "names": [
+    "Rohit Lal (Director)",
+    "Douglas L Col (Director)",
+    "John Schraudenbach (Director)",
+    "James B Gattoni (Director)",
+    "Bradley J. Wright (Chief Financial Officer)"
+   ],
+   "last_price": 3.29
   }
  ],
- "purchases_in_window": 2087,
- "sales_in_window": 1789,
+ "purchases_in_window": 1918,
+ "sales_in_window": 1670,
  "errors": [],
  "notes": [],
  "requests": 1

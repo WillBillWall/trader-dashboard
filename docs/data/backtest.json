@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T03:11:00+00:00",
+ "generated_at": "2026-12-14T02:35:36+00:00",
  "asof": "2026-12-13",
  "full_run": "2026-12-13",
  "period": {
@@ -23742,7 +23742,7 @@
    }
   ]
  },
- "price_failures": 52,
- "price_lookups": 1350,
+ "price_failures": 0,
+ "price_lookups": 21,
  "errors": []
 }
