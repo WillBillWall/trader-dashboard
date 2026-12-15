@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T02:35:38+00:00",
- "asof": "2026-12-14",
+ "generated_at": "2026-12-15T08:52:12+00:00",
+ "asof": "2026-12-15",
  "horizons": [
   {
    "key": "1m",
@@ -170,7 +170,7 @@
    "label": "Druckenmiller + company CEO/CFO/President",
    "why": "Past 2 years: 70% beat the S&P 500 over 6 months (10 cases), but lagged over 12 months.",
    "since": "2026-11-29",
-   "picks": 0,
+   "picks": 1,
    "stats": {
     "1m": {
      "n": 0
@@ -186,11 +186,60 @@
     }
    },
    "so_far": {
-    "n": 0,
-    "avg": null,
+    "n": 1,
+    "avg": 0.0,
     "beating": 0
    },
-   "events": []
+   "events": [
+    {
+     "key": "cik:904851",
+     "company": "YPF SOCIEDAD ANONIMA",
+     "ticker": "YPF",
+     "date": "2026-12-11",
+     "who": [
+      "Horacio Daniel Marin (Board Chairman and CEO & Director)",
+      "Stanley Druckenmiller (Duquesne Family Office)"
+     ],
+     "logged": "2026-12-15",
+     "actors": 2,
+     "groups": {},
+     "type": "",
+     "mix": "",
+     "entry": "2026-12-14",
+     "r": {
+      "1m": {
+       "ret": 0.0,
+       "spy": 0.0,
+       "ex": 0.0,
+       "done": false,
+       "exit": "2026-12-14"
+      },
+      "3m": {
+       "ret": 0.0,
+       "spy": 0.0,
+       "ex": 0.0,
+       "done": false,
+       "exit": "2026-12-14"
+      },
+      "6m": {
+       "ret": 0.0,
+       "spy": 0.0,
+       "ex": 0.0,
+       "done": false,
+       "exit": "2026-12-14"
+      },
+      "12m": {
+       "ret": 0.0,
+       "spy": 0.0,
+       "ex": 0.0,
+       "done": false,
+       "exit": "2026-12-14"
+      }
+     },
+     "entry_price": 34.21,
+     "status": "ok"
+    }
+   ]
   },
   {
    "id": "soros-ceo",
@@ -243,7 +292,7 @@
    },
    "so_far": {
     "n": 1,
-    "avg": 0.75,
+    "avg": 2.32,
     "beating": 1
    },
    "events": [
@@ -264,32 +313,32 @@
      "entry": "2026-12-09",
      "r": {
       "1m": {
-       "ret": -1.94,
-       "spy": -2.69,
-       "ex": 0.75,
+       "ret": -1.45,
+       "spy": -3.77,
+       "ex": 2.32,
        "done": false,
-       "exit": "2026-12-11"
+       "exit": "2026-12-14"
       },
       "3m": {
-       "ret": -1.94,
-       "spy": -2.69,
-       "ex": 0.75,
+       "ret": -1.45,
+       "spy": -3.77,
+       "ex": 2.32,
        "done": false,
-       "exit": "2026-12-11"
+       "exit": "2026-12-14"
       },
       "6m": {
-       "ret": -1.94,
-       "spy": -2.69,
-       "ex": 0.75,
+       "ret": -1.45,
+       "spy": -3.77,
+       "ex": 2.32,
        "done": false,
-       "exit": "2026-12-11"
+       "exit": "2026-12-14"
       },
       "12m": {
-       "ret": -1.94,
-       "spy": -2.69,
-       "ex": 0.75,
+       "ret": -1.45,
+       "spy": -3.77,
+       "ex": 2.32,
        "done": false,
-       "exit": "2026-12-11"
+       "exit": "2026-12-14"
       }
      },
      "entry_price": 28.37,

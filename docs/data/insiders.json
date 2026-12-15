@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T02:35:27+00:00",
- "asof": "2026-12-14",
+ "generated_at": "2026-12-15T08:51:58+00:00",
+ "asof": "2026-12-15",
  "window_days": 30,
  "coverage": {
-  "from": "2026-11-14",
-  "to": "2026-12-13",
-  "days": 28
+  "from": "2026-11-15",
+  "to": "2026-12-14",
+  "days": 30
  },
  "history_from": "2026-10-01",
  "top_all": [
@@ -49,7 +49,7 @@
    "display_name": "BAKER BROS. ADVISORS LP",
    "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526482201/0001193125-26-482201-index.htm",
    "return_pct": 1.8,
-   "last_price": 153.05
+   "last_price": 153.09
   },
   {
    "owner": "PAGLIUCA STEPHEN G",
@@ -69,8 +69,8 @@
    "avg_price": 197.8753,
    "display_name": "Stephen G Pagliuca",
    "url": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001416/0000899140-26-001416-index.htm",
-   "return_pct": 29.3,
-   "last_price": 255.83
+   "return_pct": 27.4,
+   "last_price": 252.12
   },
   {
    "owner": "Troim Tor Olav",
@@ -90,8 +90,8 @@
    "avg_price": 3.474,
    "display_name": "Tor Olav Troim",
    "url": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026076150/0001628280-26-076150-index.htm",
-   "return_pct": 26.9,
-   "last_price": 4.41
+   "return_pct": 22.9,
+   "last_price": 4.27
   },
   {
    "owner": "Seglem Trygve",
@@ -111,8 +111,29 @@
    "avg_price": 12.5,
    "display_name": "Trygve Seglem",
    "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926130671/0001104659-26-130671-index.htm",
-   "return_pct": -23.9,
-   "last_price": 9.51
+   "return_pct": -26.5,
+   "last_price": 9.19
+  },
+  {
+   "owner": "Coliseum Capital Management, LLC",
+   "owner_cik": "1409751",
+   "role": "Director",
+   "is_exec": true,
+   "co_filers": 4,
+   "issuer": "UNIVERSAL TECHNICAL INSTITUTE INC",
+   "issuer_cik": "1261654",
+   "ticker": "UTI",
+   "value": 32518082,
+   "shares": 1547546.0,
+   "trades": 4,
+   "first_date": "2026-12-08",
+   "last_date": "2026-12-10",
+   "owned_after": 2518986.0,
+   "avg_price": 21.0127,
+   "display_name": "Coliseum Capital Management, LLC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1261654/000119312526493596/0001193125-26-493596-index.htm",
+   "return_pct": 18.3,
+   "last_price": 24.86
   },
   {
    "owner": "Mindlin Marcos Marcelo",
@@ -133,7 +154,28 @@
    "display_name": "Marcos Marcelo Mindlin",
    "url": "https://www.sec.gov/Archives/edgar/data/1711375/000202293626000021/0002022936-26-000021-index.htm",
    "return_pct": -100.0,
-   "last_price": 9.31
+   "last_price": 9.41
+  },
+  {
+   "owner": "Cardinale Gerald J.",
+   "owner_cik": "1447258",
+   "role": "Director",
+   "is_exec": true,
+   "co_filers": 0,
+   "issuer": "Skydance Corp",
+   "issuer_cik": "2041610",
+   "ticker": "SKYD",
+   "value": 26346054,
+   "shares": 4014299.0,
+   "trades": 8,
+   "first_date": "2026-11-17",
+   "last_date": "2026-12-10",
+   "owned_after": 3810419.0,
+   "avg_price": 6.5631,
+   "display_name": "Gerald J. Cardinale",
+   "url": "https://www.sec.gov/Archives/edgar/data/2041610/000089534526000521/0000895345-26-000521-index.htm",
+   "return_pct": 17.9,
+   "last_price": 7.74
   },
   {
    "owner": "NATUZZI PASQUALE",
@@ -174,50 +216,8 @@
    "avg_price": 24.9783,
    "display_name": "Saba Capital Management, L.P.",
    "url": "https://www.sec.gov/Archives/edgar/data/1843974/000151028126000511/0001510281-26-000511-index.htm",
-   "return_pct": -4.0,
-   "last_price": 23.97
-  },
-  {
-   "owner": "Bonita David P",
-   "owner_cik": "1572451",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 0,
-   "issuer": "WINDWARD BIO GROUP AG",
-   "issuer_cik": "2145089",
-   "ticker": "WWB",
-   "value": 20000007,
-   "shares": 1176471.0,
-   "trades": 1,
-   "first_date": "2026-11-16",
-   "last_date": "2026-11-16",
-   "owned_after": 1708103.0,
-   "avg_price": 17.0,
-   "display_name": "David P Bonita",
-   "url": "https://www.sec.gov/Archives/edgar/data/2145089/000094787126001039/0000947871-26-001039-index.htm",
-   "return_pct": 58.4,
-   "last_price": 26.93
-  },
-  {
-   "owner": "ORBIMED ADVISORS LLC",
-   "owner_cik": "1055951",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 1,
-   "issuer": "WINDWARD BIO GROUP AG",
-   "issuer_cik": "2145089",
-   "ticker": "WWB",
-   "value": 20000007,
-   "shares": 1176471.0,
-   "trades": 1,
-   "first_date": "2026-11-16",
-   "last_date": "2026-11-16",
-   "owned_after": 1708103.0,
-   "avg_price": 17.0,
-   "display_name": "ORBIMED ADVISORS LLC",
-   "url": "https://www.sec.gov/Archives/edgar/data/2145089/000094787126001038/0000947871-26-001038-index.htm",
-   "return_pct": 58.4,
-   "last_price": 26.93
+   "return_pct": -3.2,
+   "last_price": 24.17
   }
  ],
  "top_exec": [
@@ -261,7 +261,7 @@
    "display_name": "BAKER BROS. ADVISORS LP",
    "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526482201/0001193125-26-482201-index.htm",
    "return_pct": 1.8,
-   "last_price": 153.05
+   "last_price": 153.09
   },
   {
    "owner": "PAGLIUCA STEPHEN G",
@@ -281,8 +281,8 @@
    "avg_price": 197.8753,
    "display_name": "Stephen G Pagliuca",
    "url": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001416/0000899140-26-001416-index.htm",
-   "return_pct": 29.3,
-   "last_price": 255.83
+   "return_pct": 27.4,
+   "last_price": 252.12
   },
   {
    "owner": "Troim Tor Olav",
@@ -302,8 +302,8 @@
    "avg_price": 3.474,
    "display_name": "Tor Olav Troim",
    "url": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026076150/0001628280-26-076150-index.htm",
-   "return_pct": 26.9,
-   "last_price": 4.41
+   "return_pct": 22.9,
+   "last_price": 4.27
   },
   {
    "owner": "Seglem Trygve",
@@ -323,8 +323,29 @@
    "avg_price": 12.5,
    "display_name": "Trygve Seglem",
    "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926130671/0001104659-26-130671-index.htm",
-   "return_pct": -23.9,
-   "last_price": 9.51
+   "return_pct": -26.5,
+   "last_price": 9.19
+  },
+  {
+   "owner": "Coliseum Capital Management, LLC",
+   "owner_cik": "1409751",
+   "role": "Director",
+   "is_exec": true,
+   "co_filers": 4,
+   "issuer": "UNIVERSAL TECHNICAL INSTITUTE INC",
+   "issuer_cik": "1261654",
+   "ticker": "UTI",
+   "value": 32518082,
+   "shares": 1547546.0,
+   "trades": 4,
+   "first_date": "2026-12-08",
+   "last_date": "2026-12-10",
+   "owned_after": 2518986.0,
+   "avg_price": 21.0127,
+   "display_name": "Coliseum Capital Management, LLC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1261654/000119312526493596/0001193125-26-493596-index.htm",
+   "return_pct": 18.3,
+   "last_price": 24.86
   },
   {
    "owner": "Mindlin Marcos Marcelo",
@@ -345,7 +366,28 @@
    "display_name": "Marcos Marcelo Mindlin",
    "url": "https://www.sec.gov/Archives/edgar/data/1711375/000202293626000021/0002022936-26-000021-index.htm",
    "return_pct": -100.0,
-   "last_price": 9.31
+   "last_price": 9.41
+  },
+  {
+   "owner": "Cardinale Gerald J.",
+   "owner_cik": "1447258",
+   "role": "Director",
+   "is_exec": true,
+   "co_filers": 0,
+   "issuer": "Skydance Corp",
+   "issuer_cik": "2041610",
+   "ticker": "SKYD",
+   "value": 26346054,
+   "shares": 4014299.0,
+   "trades": 8,
+   "first_date": "2026-11-17",
+   "last_date": "2026-12-10",
+   "owned_after": 3810419.0,
+   "avg_price": 6.5631,
+   "display_name": "Gerald J. Cardinale",
+   "url": "https://www.sec.gov/Archives/edgar/data/2041610/000089534526000521/0000895345-26-000521-index.htm",
+   "return_pct": 17.9,
+   "last_price": 7.74
   },
   {
    "owner": "NATUZZI PASQUALE",
@@ -386,50 +428,8 @@
    "avg_price": 17.0,
    "display_name": "David P Bonita",
    "url": "https://www.sec.gov/Archives/edgar/data/2145089/000094787126001039/0000947871-26-001039-index.htm",
-   "return_pct": 58.4,
-   "last_price": 26.93
-  },
-  {
-   "owner": "ORBIMED ADVISORS LLC",
-   "owner_cik": "1055951",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 1,
-   "issuer": "WINDWARD BIO GROUP AG",
-   "issuer_cik": "2145089",
-   "ticker": "WWB",
-   "value": 20000007,
-   "shares": 1176471.0,
-   "trades": 1,
-   "first_date": "2026-11-16",
-   "last_date": "2026-11-16",
-   "owned_after": 1708103.0,
-   "avg_price": 17.0,
-   "display_name": "ORBIMED ADVISORS LLC",
-   "url": "https://www.sec.gov/Archives/edgar/data/2145089/000094787126001038/0000947871-26-001038-index.htm",
-   "return_pct": 58.4,
-   "last_price": 26.93
-  },
-  {
-   "owner": "EcoR1 Capital, LLC",
-   "owner_cik": "1587114",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 1,
-   "issuer": "ANAPTYSBIO, INC",
-   "issuer_cik": "1370053",
-   "ticker": "ANAB",
-   "value": 19401521,
-   "shares": 420969.0,
-   "trades": 6,
-   "first_date": "2026-11-16",
-   "last_date": "2026-11-23",
-   "owned_after": 8301063.0,
-   "avg_price": 46.0878,
-   "display_name": "EcoR1 Capital, LLC",
-   "url": "https://www.sec.gov/Archives/edgar/data/1370053/000093583626000658/0000935836-26-000658-index.htm",
-   "return_pct": 11.2,
-   "last_price": 51.24
+   "return_pct": 57.3,
+   "last_price": 26.74
   }
  ],
  "clusters": [
@@ -447,7 +447,7 @@
     "Lisa Kabnick (Director)",
     "Ori Kravel (Chief Operating Officer)"
    ],
-   "last_price": 5.99
+   "last_price": 6.04
   },
   {
    "issuer": "Suncrete, Inc.",
@@ -463,7 +463,7 @@
     "Mark R Matteson (Director)",
     "Mark Alan Jones (Chief Operating Officer)"
    ],
-   "last_price": 6.2
+   "last_price": 5.96
   },
   {
    "issuer": "Forgent Power Solutions, Inc.",
@@ -479,7 +479,7 @@
     "Neel Bhatia (Director)",
     "Inez Lund (Chief Accounting Officer)"
    ],
-   "last_price": 21.15
+   "last_price": 21.22
   },
   {
    "issuer": "Green Plains Inc.",
@@ -495,7 +495,7 @@
     "Chris Osowski (President and CEO & Director)",
     "Ann Reis (Chief Financial Officer)"
    ],
-   "last_price": 12.08
+   "last_price": 12.3
   },
   {
    "issuer": "Lineage Cell Therapeutics, Inc.",
@@ -510,7 +510,7 @@
     "Deborah J Andrews (Director)",
     "Jill Ann Howe (Chief Financial Officer)"
    ],
-   "last_price": 0.77
+   "last_price": 0.79
   },
   {
    "issuer": "Once Upon a Farm, PBC",
@@ -525,7 +525,7 @@
     "John M. Foraker (See Remarks)",
     "Walter E Robb Iv (Director)"
    ],
-   "last_price": 11.43
+   "last_price": 11.88
   },
   {
    "issuer": "Solaris Energy Infrastructure, Inc.",
@@ -540,7 +540,7 @@
     "Aj Teague (Director)",
     "James R Burke (Director)"
    ],
-   "last_price": 61.09
+   "last_price": 59.85
   },
   {
    "issuer": "PEDEVCO CORP",
@@ -555,7 +555,7 @@
     "KUKES SIMON G (10% Owner)",
     "Reagan Tuck Dukes (COO, Interim CEO and President)"
    ],
-   "last_price": 12.44
+   "last_price": 11.98
   },
   {
    "issuer": "Cytosorbents Corp",
@@ -570,7 +570,7 @@
     "Alan D. Sobel (Director)",
     "Vincent Capponi (President and COO)"
    ],
-   "last_price": 3.7
+   "last_price": 3.35
   },
   {
    "issuer": "Proficient Auto Logistics, Inc",
@@ -585,12 +585,12 @@
     "James B Gattoni (Director)",
     "Bradley J. Wright (Chief Financial Officer)"
    ],
-   "last_price": 3.29
+   "last_price": 2.99
   }
  ],
- "purchases_in_window": 1918,
- "sales_in_window": 1670,
+ "purchases_in_window": 2307,
+ "sales_in_window": 1921,
  "errors": [],
  "notes": [],
- "requests": 1
+ "requests": 1919
 }
