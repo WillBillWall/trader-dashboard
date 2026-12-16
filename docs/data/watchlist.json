@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:10:26+00:00",
+ "generated_at": "2026-12-16T20:23:53+00:00",
  "asof": "2026-12-16",
  "horizons": [
   {
@@ -186,8 +186,8 @@
     }
    },
    "so_far": {
-    "n": 1,
-    "avg": 0.0,
+    "n": 2,
+    "avg": -0.32,
     "beating": 0
    },
    "events": [
@@ -205,9 +205,39 @@
      "groups": {},
      "type": "",
      "mix": "",
-     "entry": null,
-     "r": {},
-     "status": "pending"
+     "entry": "2026-12-16",
+     "r": {
+      "1m": {
+       "ret": 0.0,
+       "spy": 0.0,
+       "ex": 0.0,
+       "done": false,
+       "exit": "2026-12-16"
+      },
+      "3m": {
+       "ret": 0.0,
+       "spy": 0.0,
+       "ex": 0.0,
+       "done": false,
+       "exit": "2026-12-16"
+      },
+      "6m": {
+       "ret": 0.0,
+       "spy": 0.0,
+       "ex": 0.0,
+       "done": false,
+       "exit": "2026-12-16"
+      },
+      "12m": {
+       "ret": 0.0,
+       "spy": 0.0,
+       "ex": 0.0,
+       "done": false,
+       "exit": "2026-12-16"
+      }
+     },
+     "entry_price": 14.665,
+     "status": "ok"
     },
     {
      "key": "cik:904851",
@@ -226,32 +256,32 @@
      "entry": "2026-12-14",
      "r": {
       "1m": {
-       "ret": 0.0,
-       "spy": 0.0,
-       "ex": 0.0,
+       "ret": -0.56,
+       "spy": 0.08,
+       "ex": -0.63,
        "done": false,
-       "exit": "2026-12-14"
+       "exit": "2026-12-16"
       },
       "3m": {
-       "ret": 0.0,
-       "spy": 0.0,
-       "ex": 0.0,
+       "ret": -0.56,
+       "spy": 0.08,
+       "ex": -0.63,
        "done": false,
-       "exit": "2026-12-14"
+       "exit": "2026-12-16"
       },
       "6m": {
-       "ret": 0.0,
-       "spy": 0.0,
-       "ex": 0.0,
+       "ret": -0.56,
+       "spy": 0.08,
+       "ex": -0.63,
        "done": false,
-       "exit": "2026-12-14"
+       "exit": "2026-12-16"
       },
       "12m": {
-       "ret": 0.0,
-       "spy": 0.0,
-       "ex": 0.0,
+       "ret": -0.56,
+       "spy": 0.08,
+       "ex": -0.63,
        "done": false,
-       "exit": "2026-12-14"
+       "exit": "2026-12-16"
       }
      },
      "entry_price": 34.21,
@@ -293,7 +323,7 @@
    "label": "★ Top combo: any member of Congress + company CEO/CFO/President",
    "why": "The backtest's best combination: typical pick beat the S&P 500 over 12 months in both years.",
    "since": "2026-11-29",
-   "picks": 1,
+   "picks": 5,
    "stats": {
     "1m": {
      "n": 0
@@ -309,11 +339,203 @@
     }
    },
    "so_far": {
-    "n": 1,
-    "avg": 2.32,
-    "beating": 1
+    "n": 5,
+    "avg": -1.27,
+    "beating": 0
    },
    "events": [
+    {
+     "key": "cik:1610250",
+     "company": "Boot Barn Holdings, Inc.",
+     "ticker": "BOOT",
+     "date": "2026-12-15",
+     "who": [
+      "Gilbert Ray Cisneros, Jr. (D · CA31)",
+      "James M Watkins (CFO & SECRETARY)"
+     ],
+     "logged": "2026-12-16",
+     "actors": 2,
+     "groups": {},
+     "type": "",
+     "mix": "",
+     "entry": "2026-12-16",
+     "r": {
+      "1m": {
+       "ret": 0.0,
+       "spy": 0.0,
+       "ex": 0.0,
+       "done": false,
+       "exit": "2026-12-16"
+      },
+      "3m": {
+       "ret": 0.0,
+       "spy": 0.0,
+       "ex": 0.0,
+       "done": false,
+       "exit": "2026-12-16"
+      },
+      "6m": {
+       "ret": 0.0,
+       "spy": 0.0,
+       "ex": 0.0,
+       "done": false,
+       "exit": "2026-12-16"
+      },
+      "12m": {
+       "ret": 0.0,
+       "spy": 0.0,
+       "ex": 0.0,
+       "done": false,
+       "exit": "2026-12-16"
+      }
+     },
+     "entry_price": 133.265,
+     "status": "ok"
+    },
+    {
+     "key": "cik:877860",
+     "company": "NATIONAL HEALTH INVESTORS INC",
+     "ticker": "NHI",
+     "date": "2026-12-15",
+     "who": [
+      "D. Eric Mendelsohn (CEO and President & Director)",
+      "Gilbert Ray Cisneros, Jr. (D · CA31)"
+     ],
+     "logged": "2026-12-16",
+     "actors": 2,
+     "groups": {},
+     "type": "",
+     "mix": "",
+     "entry": "2026-12-16",
+     "r": {
+      "1m": {
+       "ret": 0.0,
+       "spy": 0.0,
+       "ex": 0.0,
+       "done": false,
+       "exit": "2026-12-16"
+      },
+      "3m": {
+       "ret": 0.0,
+       "spy": 0.0,
+       "ex": 0.0,
+       "done": false,
+       "exit": "2026-12-16"
+      },
+      "6m": {
+       "ret": 0.0,
+       "spy": 0.0,
+       "ex": 0.0,
+       "done": false,
+       "exit": "2026-12-16"
+      },
+      "12m": {
+       "ret": 0.0,
+       "spy": 0.0,
+       "ex": 0.0,
+       "done": false,
+       "exit": "2026-12-16"
+      }
+     },
+     "entry_price": 60.935,
+     "status": "ok"
+    },
+    {
+     "key": "cik:820318",
+     "company": "COHERENT CORP.",
+     "ticker": "COHR",
+     "date": "2026-12-15",
+     "who": [
+      "Gilbert Ray Cisneros, Jr. (D · CA31)",
+      "James Robert Anderson (CEO & Director)"
+     ],
+     "logged": "2026-12-16",
+     "actors": 2,
+     "groups": {},
+     "type": "",
+     "mix": "",
+     "entry": "2026-12-16",
+     "r": {
+      "1m": {
+       "ret": 0.0,
+       "spy": 0.0,
+       "ex": 0.0,
+       "done": false,
+       "exit": "2026-12-16"
+      },
+      "3m": {
+       "ret": 0.0,
+       "spy": 0.0,
+       "ex": 0.0,
+       "done": false,
+       "exit": "2026-12-16"
+      },
+      "6m": {
+       "ret": 0.0,
+       "spy": 0.0,
+       "ex": 0.0,
+       "done": false,
+       "exit": "2026-12-16"
+      },
+      "12m": {
+       "ret": 0.0,
+       "spy": 0.0,
+       "ex": 0.0,
+       "done": false,
+       "exit": "2026-12-16"
+      }
+     },
+     "entry_price": 259.225,
+     "status": "ok"
+    },
+    {
+     "key": "cik:1467373",
+     "company": "Accenture plc",
+     "ticker": "ACN",
+     "date": "2026-12-15",
+     "who": [
+      "Gilbert Ray Cisneros, Jr. (D · CA31)",
+      "Julie Spellman Sweet (Chair and CEO & Director)"
+     ],
+     "logged": "2026-12-16",
+     "actors": 2,
+     "groups": {},
+     "type": "",
+     "mix": "",
+     "entry": "2026-12-16",
+     "r": {
+      "1m": {
+       "ret": 0.0,
+       "spy": 0.0,
+       "ex": 0.0,
+       "done": false,
+       "exit": "2026-12-16"
+      },
+      "3m": {
+       "ret": 0.0,
+       "spy": 0.0,
+       "ex": 0.0,
+       "done": false,
+       "exit": "2026-12-16"
+      },
+      "6m": {
+       "ret": 0.0,
+       "spy": 0.0,
+       "ex": 0.0,
+       "done": false,
+       "exit": "2026-12-16"
+      },
+      "12m": {
+       "ret": 0.0,
+       "spy": 0.0,
+       "ex": 0.0,
+       "done": false,
+       "exit": "2026-12-16"
+      }
+     },
+     "entry_price": 219.11,
+     "status": "ok"
+    },
     {
      "key": "cik:78003",
      "company": "PFIZER INC",
@@ -331,32 +553,32 @@
      "entry": "2026-12-09",
      "r": {
       "1m": {
-       "ret": -1.45,
-       "spy": -3.77,
-       "ex": 2.32,
+       "ret": -10.03,
+       "spy": -3.7,
+       "ex": -6.33,
        "done": false,
-       "exit": "2026-12-14"
+       "exit": "2026-12-16"
       },
       "3m": {
-       "ret": -1.45,
-       "spy": -3.77,
-       "ex": 2.32,
+       "ret": -10.03,
+       "spy": -3.7,
+       "ex": -6.33,
        "done": false,
-       "exit": "2026-12-14"
+       "exit": "2026-12-16"
       },
       "6m": {
-       "ret": -1.45,
-       "spy": -3.77,
-       "ex": 2.32,
+       "ret": -10.03,
+       "spy": -3.7,
+       "ex": -6.33,
        "done": false,
-       "exit": "2026-12-14"
+       "exit": "2026-12-16"
       },
       "12m": {
-       "ret": -1.45,
-       "spy": -3.77,
-       "ex": 2.32,
+       "ret": -10.03,
+       "spy": -3.7,
+       "ex": -6.33,
        "done": false,
-       "exit": "2026-12-14"
+       "exit": "2026-12-16"
       }
      },
      "entry_price": 28.37,

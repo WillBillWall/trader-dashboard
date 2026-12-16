@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:10:24+00:00",
+ "generated_at": "2026-12-16T20:23:49+00:00",
  "asof": "2026-12-13",
  "full_run": "2026-12-13",
  "period": {
@@ -22585,7 +22585,7 @@
  ],
  "live": {
   "started": "2026-11-29",
-  "count": 40,
+  "count": 47,
   "stats": {
    "1m": {
     "all": {
@@ -22601,6 +22601,10 @@
      "n": 0
     },
     "mix": [
+     {
+      "label": "Congress + Insiders",
+      "n": 0
+     },
      {
       "label": "Hedge funds + Congress",
       "n": 0
@@ -22630,6 +22634,10 @@
     },
     "mix": [
      {
+      "label": "Congress + Insiders",
+      "n": 0
+     },
+     {
       "label": "Hedge funds + Congress",
       "n": 0
      },
@@ -22657,6 +22665,10 @@
      "n": 0
     },
     "mix": [
+     {
+      "label": "Congress + Insiders",
+      "n": 0
+     },
      {
       "label": "Hedge funds + Congress",
       "n": 0
@@ -22686,6 +22698,10 @@
     },
     "mix": [
      {
+      "label": "Congress + Insiders",
+      "n": 0
+     },
+     {
       "label": "Hedge funds + Congress",
       "n": 0
      },
@@ -22701,6 +22717,371 @@
    }
   },
   "signals": [
+   {
+    "key": "cik:106040",
+    "date": "2026-12-15",
+    "ticker": "WDC",
+    "company": "WESTERN DIGITAL CORP",
+    "actors": 2,
+    "groups": {
+     "fund": 1,
+     "congress": 1
+    },
+    "type": "cross",
+    "mix": "Hedge funds + Congress",
+    "top": false,
+    "who": [
+     "Gilbert Ray Cisneros, Jr. (Congress)",
+     "Stanley Druckenmiller (Hedge fund)"
+    ],
+    "logged": "2026-12-16",
+    "entry": "2026-12-16",
+    "r": {
+     "1m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "3m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "6m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "12m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     }
+    },
+    "entry_price": 347.68,
+    "status": "ok"
+   },
+   {
+    "key": "cik:1318605",
+    "date": "2026-12-15",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "actors": 3,
+    "groups": {
+     "fund": 2,
+     "congress": 1
+    },
+    "type": "cross",
+    "mix": "Hedge funds + Congress",
+    "top": false,
+    "who": [
+     "Andreas Halvorsen (Hedge fund)",
+     "Gilbert Ray Cisneros, Jr. (Congress)",
+     "Philippe Laffont (Hedge fund)"
+    ],
+    "logged": "2026-12-16",
+    "entry": "2026-12-16",
+    "r": {
+     "1m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "3m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "6m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "12m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     }
+    },
+    "entry_price": 367.45,
+    "status": "ok"
+   },
+   {
+    "key": "cik:2041610",
+    "date": "2026-12-15",
+    "ticker": "SKYD",
+    "company": "Skydance Corp",
+    "actors": 2,
+    "groups": {
+     "insider": 1,
+     "congress": 1
+    },
+    "type": "cross",
+    "mix": "Congress + Insiders",
+    "top": false,
+    "who": [
+     "Gerald J. Cardinale (Insider)",
+     "Gilbert Ray Cisneros, Jr. (Congress)"
+    ],
+    "logged": "2026-12-16",
+    "entry": "2026-12-16",
+    "r": {
+     "1m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "3m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "6m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "12m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     }
+    },
+    "entry_price": 7.74,
+    "status": "ok"
+   },
+   {
+    "key": "cik:877860",
+    "date": "2026-12-15",
+    "ticker": "NHI",
+    "company": "NATIONAL HEALTH INVESTORS INC",
+    "actors": 2,
+    "groups": {
+     "insider": 1,
+     "congress": 1
+    },
+    "type": "cross",
+    "mix": "Congress + Insiders",
+    "top": true,
+    "who": [
+     "D. Eric Mendelsohn (Insider)",
+     "Gilbert Ray Cisneros, Jr. (Congress)"
+    ],
+    "logged": "2026-12-16",
+    "entry": "2026-12-16",
+    "r": {
+     "1m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "3m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "6m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "12m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     }
+    },
+    "entry_price": 60.935,
+    "status": "ok"
+   },
+   {
+    "key": "cik:319201",
+    "date": "2026-12-15",
+    "ticker": "KLAC",
+    "company": "KLA CORP",
+    "actors": 2,
+    "groups": {
+     "fund": 1,
+     "congress": 1
+    },
+    "type": "cross",
+    "mix": "Hedge funds + Congress",
+    "top": false,
+    "who": [
+     "Gilbert Ray Cisneros, Jr. (Congress)",
+     "Philippe Laffont (Hedge fund)"
+    ],
+    "logged": "2026-12-16",
+    "entry": "2026-12-16",
+    "r": {
+     "1m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "3m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "6m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "12m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     }
+    },
+    "entry_price": 142.2806,
+    "status": "ok"
+   },
+   {
+    "key": "cik:711404",
+    "date": "2026-12-15",
+    "ticker": "COO",
+    "company": "COOPER COMPANIES, INC.",
+    "actors": 2,
+    "groups": {
+     "insider": 1,
+     "congress": 1
+    },
+    "type": "cross",
+    "mix": "Congress + Insiders",
+    "top": false,
+    "who": [
+     "Gilbert Ray Cisneros, Jr. (Congress)",
+     "Lawrence Erik Kurzius (Insider)"
+    ],
+    "logged": "2026-12-16",
+    "entry": "2026-12-16",
+    "r": {
+     "1m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "3m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "6m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "12m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     }
+    },
+    "entry_price": 58.94,
+    "status": "ok"
+   },
+   {
+    "key": "cik:1610250",
+    "date": "2026-12-15",
+    "ticker": "BOOT",
+    "company": "Boot Barn Holdings, Inc.",
+    "actors": 2,
+    "groups": {
+     "insider": 1,
+     "congress": 1
+    },
+    "type": "cross",
+    "mix": "Congress + Insiders",
+    "top": true,
+    "who": [
+     "Gilbert Ray Cisneros, Jr. (Congress)",
+     "James M Watkins (Insider)"
+    ],
+    "logged": "2026-12-16",
+    "entry": "2026-12-16",
+    "r": {
+     "1m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "3m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "6m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "12m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     }
+    },
+    "entry_price": 133.265,
+    "status": "ok"
+   },
    {
     "key": "cik:1786108",
     "date": "2026-12-15",
@@ -22720,9 +23101,39 @@
      "Steve Louis Brown (Insider)"
     ],
     "logged": "2026-12-16",
-    "entry": null,
-    "r": {},
-    "status": "pending"
+    "entry": "2026-12-16",
+    "r": {
+     "1m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "3m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "6m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "12m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     }
+    },
+    "entry_price": 15.815,
+    "status": "ok"
    },
    {
     "key": "cik:1452477",
@@ -22742,9 +23153,39 @@
      "Thomas J. Lorenzini (Insider)"
     ],
     "logged": "2026-12-16",
-    "entry": null,
-    "r": {},
-    "status": "pending"
+    "entry": "2026-12-16",
+    "r": {
+     "1m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "3m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "6m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "12m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     }
+    },
+    "entry_price": 6.66,
+    "status": "ok"
    },
    {
     "key": "cik:948320",
@@ -22765,9 +23206,39 @@
      "William J Febbo (Insider)"
     ],
     "logged": "2026-12-16",
-    "entry": null,
-    "r": {},
-    "status": "pending"
+    "entry": "2026-12-16",
+    "r": {
+     "1m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "3m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "6m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "12m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     }
+    },
+    "entry_price": 1.64,
+    "status": "ok"
    },
    {
     "key": "cik:1436425",
@@ -22787,9 +23258,39 @@
      "Darren M Hill (Insider)"
     ],
     "logged": "2026-12-16",
-    "entry": null,
-    "r": {},
-    "status": "pending"
+    "entry": "2026-12-16",
+    "r": {
+     "1m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "3m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "6m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "12m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     }
+    },
+    "entry_price": 56.39,
+    "status": "ok"
    },
    {
     "key": "cik:1868941",
@@ -22809,9 +23310,39 @@
      "Ricardo Manuel Falu (Insider)"
     ],
     "logged": "2026-12-16",
-    "entry": null,
-    "r": {},
-    "status": "pending"
+    "entry": "2026-12-16",
+    "r": {
+     "1m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "3m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "6m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "12m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     }
+    },
+    "entry_price": 6.3495,
+    "status": "ok"
    },
    {
     "key": "cik:1449794",
@@ -22833,7 +23364,7 @@
     "logged": "2026-12-16",
     "entry": null,
     "r": {},
-    "status": "pending"
+    "status": "unpriced"
    },
    {
     "key": "cik:915779",
@@ -22854,9 +23385,39 @@
      "Vandana Sriram (Insider)"
     ],
     "logged": "2026-12-16",
-    "entry": null,
-    "r": {},
-    "status": "pending"
+    "entry": "2026-12-16",
+    "r": {
+     "1m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "3m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "6m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "12m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     }
+    },
+    "entry_price": 14.67,
+    "status": "ok"
    },
    {
     "key": "cik:1538849",
@@ -22876,9 +23437,39 @@
      "Mickey Kim (Insider)"
     ],
     "logged": "2026-12-16",
-    "entry": null,
-    "r": {},
-    "status": "pending"
+    "entry": "2026-12-16",
+    "r": {
+     "1m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "3m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "6m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "12m": {
+      "ret": 0.0,
+      "spy": 0.0,
+      "ex": 0.0,
+      "done": false,
+      "exit": "2026-12-16"
+     }
+    },
+    "entry_price": 16.3255,
+    "status": "ok"
    },
    {
     "key": "cik:1901637",
@@ -22898,9 +23489,39 @@
      "Ramon M. Rodriguez (Insider)"
     ],
     "logged": "2026-12-15",
-    "entry": null,
-    "r": {},
-    "status": "pending"
+    "entry": "2026-12-15",
+    "r": {
+     "1m": {
+      "ret": 2.27,
+      "spy": 1.36,
+      "ex": 0.91,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "3m": {
+      "ret": 2.27,
+      "spy": 1.36,
+      "ex": 0.91,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "6m": {
+      "ret": 2.27,
+      "spy": 1.36,
+      "ex": 0.91,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "12m": {
+      "ret": 2.27,
+      "spy": 1.36,
+      "ex": 0.91,
+      "done": false,
+      "exit": "2026-12-16"
+     }
+    },
+    "entry_price": 16.5,
+    "status": "ok"
    },
    {
     "key": "cik:1647639",
@@ -22920,9 +23541,39 @@
      "Peter J Bernard (Insider)"
     ],
     "logged": "2026-12-15",
-    "entry": null,
-    "r": {},
-    "status": "pending"
+    "entry": "2026-12-15",
+    "r": {
+     "1m": {
+      "ret": 5.0,
+      "spy": 1.36,
+      "ex": 3.64,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "3m": {
+      "ret": 5.0,
+      "spy": 1.36,
+      "ex": 3.64,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "6m": {
+      "ret": 5.0,
+      "spy": 1.36,
+      "ex": 3.64,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "12m": {
+      "ret": 5.0,
+      "spy": 1.36,
+      "ex": 3.64,
+      "done": false,
+      "exit": "2026-12-16"
+     }
+    },
+    "entry_price": 15.59,
+    "status": "ok"
    },
    {
     "key": "cik:1801834",
@@ -22942,9 +23593,39 @@
      "Ehud Geller (Insider)"
     ],
     "logged": "2026-12-15",
-    "entry": null,
-    "r": {},
-    "status": "pending"
+    "entry": "2026-12-15",
+    "r": {
+     "1m": {
+      "ret": -8.09,
+      "spy": 1.36,
+      "ex": -9.45,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "3m": {
+      "ret": -8.09,
+      "spy": 1.36,
+      "ex": -9.45,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "6m": {
+      "ret": -8.09,
+      "spy": 1.36,
+      "ex": -9.45,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "12m": {
+      "ret": -8.09,
+      "spy": 1.36,
+      "ex": -9.45,
+      "done": false,
+      "exit": "2026-12-16"
+     }
+    },
+    "entry_price": 1.175,
+    "status": "ok"
    },
    {
     "key": "cik:1547546",
@@ -22964,9 +23645,39 @@
      "Walter C Keenan (Insider)"
     ],
     "logged": "2026-12-15",
-    "entry": null,
-    "r": {},
-    "status": "pending"
+    "entry": "2026-12-15",
+    "r": {
+     "1m": {
+      "ret": 1.24,
+      "spy": 1.36,
+      "ex": -0.12,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "3m": {
+      "ret": 1.24,
+      "spy": 1.36,
+      "ex": -0.12,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "6m": {
+      "ret": 1.24,
+      "spy": 1.36,
+      "ex": -0.12,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "12m": {
+      "ret": 1.24,
+      "spy": 1.36,
+      "ex": -0.12,
+      "done": false,
+      "exit": "2026-12-16"
+     }
+    },
+    "entry_price": 3.22,
+    "status": "ok"
    },
    {
     "key": "cik:1928446",
@@ -22986,9 +23697,39 @@
      "Ronald Kyle Kettler (Insider)"
     ],
     "logged": "2026-12-15",
-    "entry": null,
-    "r": {},
-    "status": "pending"
+    "entry": "2026-12-15",
+    "r": {
+     "1m": {
+      "ret": 0.73,
+      "spy": 1.36,
+      "ex": -0.63,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "3m": {
+      "ret": 0.73,
+      "spy": 1.36,
+      "ex": -0.63,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "6m": {
+      "ret": 0.73,
+      "spy": 1.36,
+      "ex": -0.63,
+      "done": false,
+      "exit": "2026-12-16"
+     },
+     "12m": {
+      "ret": 0.73,
+      "spy": 1.36,
+      "ex": -0.63,
+      "done": false,
+      "exit": "2026-12-16"
+     }
+    },
+    "entry_price": 4.77,
+    "status": "ok"
    },
    {
     "key": "cik:1334933",
@@ -23011,32 +23752,32 @@
     "entry": "2026-12-14",
     "r": {
      "1m": {
-      "ret": 0.0,
-      "spy": 0.0,
-      "ex": 0.0,
+      "ret": -4.57,
+      "spy": 0.07,
+      "ex": -4.64,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": 0.0,
-      "spy": 0.0,
-      "ex": 0.0,
+      "ret": -4.57,
+      "spy": 0.07,
+      "ex": -4.64,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": 0.0,
-      "spy": 0.0,
-      "ex": 0.0,
+      "ret": -4.57,
+      "spy": 0.07,
+      "ex": -4.64,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": 0.0,
-      "spy": 0.0,
-      "ex": 0.0,
+      "ret": -4.57,
+      "spy": 0.07,
+      "ex": -4.64,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 5.37,
@@ -23063,32 +23804,32 @@
     "entry": "2026-12-14",
     "r": {
      "1m": {
-      "ret": 0.0,
-      "spy": 0.0,
-      "ex": 0.0,
+      "ret": -1.38,
+      "spy": 0.07,
+      "ex": -1.45,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": 0.0,
-      "spy": 0.0,
-      "ex": 0.0,
+      "ret": -1.38,
+      "spy": 0.07,
+      "ex": -1.45,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": 0.0,
-      "spy": 0.0,
-      "ex": 0.0,
+      "ret": -1.38,
+      "spy": 0.07,
+      "ex": -1.45,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": 0.0,
-      "spy": 0.0,
-      "ex": 0.0,
+      "ret": -1.38,
+      "spy": 0.07,
+      "ex": -1.45,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 0.9,
@@ -23115,32 +23856,32 @@
     "entry": "2026-12-14",
     "r": {
      "1m": {
-      "ret": 0.0,
-      "spy": 0.0,
-      "ex": 0.0,
+      "ret": -5.93,
+      "spy": 0.07,
+      "ex": -6.01,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": 0.0,
-      "spy": 0.0,
-      "ex": 0.0,
+      "ret": -5.93,
+      "spy": 0.07,
+      "ex": -6.01,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": 0.0,
-      "spy": 0.0,
-      "ex": 0.0,
+      "ret": -5.93,
+      "spy": 0.07,
+      "ex": -6.01,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": 0.0,
-      "spy": 0.0,
-      "ex": 0.0,
+      "ret": -5.93,
+      "spy": 0.07,
+      "ex": -6.01,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 67.07,
@@ -23167,32 +23908,32 @@
     "entry": "2026-12-14",
     "r": {
      "1m": {
-      "ret": 0.0,
-      "spy": 0.0,
-      "ex": 0.0,
+      "ret": -0.63,
+      "spy": 0.07,
+      "ex": -0.7,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": 0.0,
-      "spy": 0.0,
-      "ex": 0.0,
+      "ret": -0.63,
+      "spy": 0.07,
+      "ex": -0.7,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": 0.0,
-      "spy": 0.0,
-      "ex": 0.0,
+      "ret": -0.63,
+      "spy": 0.07,
+      "ex": -0.7,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": 0.0,
-      "spy": 0.0,
-      "ex": 0.0,
+      "ret": -0.63,
+      "spy": 0.07,
+      "ex": -0.7,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 87.3,
@@ -23219,32 +23960,32 @@
     "entry": "2026-12-11",
     "r": {
      "1m": {
-      "ret": -2.22,
-      "spy": -1.11,
-      "ex": -1.1,
+      "ret": -2.36,
+      "spy": -1.04,
+      "ex": -1.32,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": -2.22,
-      "spy": -1.11,
-      "ex": -1.1,
+      "ret": -2.36,
+      "spy": -1.04,
+      "ex": -1.32,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": -2.22,
-      "spy": -1.11,
-      "ex": -1.1,
+      "ret": -2.36,
+      "spy": -1.04,
+      "ex": -1.32,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": -2.22,
-      "spy": -1.11,
-      "ex": -1.1,
+      "ret": -2.36,
+      "spy": -1.04,
+      "ex": -1.32,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 1456.27,
@@ -23272,32 +24013,32 @@
     "entry": "2026-12-11",
     "r": {
      "1m": {
-      "ret": -2.69,
-      "spy": -1.11,
-      "ex": -1.57,
+      "ret": 2.5,
+      "spy": -1.04,
+      "ex": 3.54,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": -2.69,
-      "spy": -1.11,
-      "ex": -1.57,
+      "ret": 2.5,
+      "spy": -1.04,
+      "ex": 3.54,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": -2.69,
-      "spy": -1.11,
-      "ex": -1.57,
+      "ret": 2.5,
+      "spy": -1.04,
+      "ex": 3.54,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": -2.69,
-      "spy": -1.11,
-      "ex": -1.57,
+      "ret": 2.5,
+      "spy": -1.04,
+      "ex": 3.54,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 10.42,
@@ -23324,32 +24065,32 @@
     "entry": "2026-12-11",
     "r": {
      "1m": {
-      "ret": -3.97,
-      "spy": -1.11,
-      "ex": -2.86,
+      "ret": -7.05,
+      "spy": -1.04,
+      "ex": -6.01,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": -3.97,
-      "spy": -1.11,
-      "ex": -2.86,
+      "ret": -7.05,
+      "spy": -1.04,
+      "ex": -6.01,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": -3.97,
-      "spy": -1.11,
-      "ex": -2.86,
+      "ret": -7.05,
+      "spy": -1.04,
+      "ex": -6.01,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": -3.97,
-      "spy": -1.11,
-      "ex": -2.86,
+      "ret": -7.05,
+      "spy": -1.04,
+      "ex": -6.01,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 127.58,
@@ -23376,32 +24117,32 @@
     "entry": "2026-12-11",
     "r": {
      "1m": {
-      "ret": -2.91,
-      "spy": -1.11,
-      "ex": -1.79,
+      "ret": -3.65,
+      "spy": -1.04,
+      "ex": -2.61,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": -2.91,
-      "spy": -1.11,
-      "ex": -1.79,
+      "ret": -3.65,
+      "spy": -1.04,
+      "ex": -2.61,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": -2.91,
-      "spy": -1.11,
-      "ex": -1.79,
+      "ret": -3.65,
+      "spy": -1.04,
+      "ex": -2.61,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": -2.91,
-      "spy": -1.11,
-      "ex": -1.79,
+      "ret": -3.65,
+      "spy": -1.04,
+      "ex": -2.61,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 302.9,
@@ -23431,32 +24172,32 @@
     "entry": "2026-12-09",
     "r": {
      "1m": {
-      "ret": -6.93,
-      "spy": -3.77,
-      "ex": -3.16,
+      "ret": -7.15,
+      "spy": -3.7,
+      "ex": -3.46,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": -6.93,
-      "spy": -3.77,
-      "ex": -3.16,
+      "ret": -7.15,
+      "spy": -3.7,
+      "ex": -3.46,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": -6.93,
-      "spy": -3.77,
-      "ex": -3.16,
+      "ret": -7.15,
+      "spy": -3.7,
+      "ex": -3.46,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": -6.93,
-      "spy": -3.77,
-      "ex": -3.16,
+      "ret": -7.15,
+      "spy": -3.7,
+      "ex": -3.46,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 132.82,
@@ -23484,32 +24225,32 @@
     "entry": "2026-12-09",
     "r": {
      "1m": {
-      "ret": -1.66,
-      "spy": -3.77,
-      "ex": 2.11,
+      "ret": -2.99,
+      "spy": -3.7,
+      "ex": 0.71,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": -1.66,
-      "spy": -3.77,
-      "ex": 2.11,
+      "ret": -2.99,
+      "spy": -3.7,
+      "ex": 0.71,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": -1.66,
-      "spy": -3.77,
-      "ex": 2.11,
+      "ret": -2.99,
+      "spy": -3.7,
+      "ex": 0.71,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": -1.66,
-      "spy": -3.77,
-      "ex": 2.11,
+      "ret": -2.99,
+      "spy": -3.7,
+      "ex": 0.71,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 257.55,
@@ -23536,32 +24277,32 @@
     "entry": "2026-12-07",
     "r": {
      "1m": {
-      "ret": 12.01,
-      "spy": -3.29,
-      "ex": 15.3,
+      "ret": 12.85,
+      "spy": -3.22,
+      "ex": 16.06,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": 12.01,
-      "spy": -3.29,
-      "ex": 15.3,
+      "ret": 12.85,
+      "spy": -3.22,
+      "ex": 16.06,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": 12.01,
-      "spy": -3.29,
-      "ex": 15.3,
+      "ret": 12.85,
+      "spy": -3.22,
+      "ex": 16.06,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": 12.01,
-      "spy": -3.29,
-      "ex": 15.3,
+      "ret": 12.85,
+      "spy": -3.22,
+      "ex": 16.06,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 33.31,
@@ -23588,35 +24329,35 @@
     "entry": "2026-12-04",
     "r": {
      "1m": {
-      "ret": -0.47,
-      "spy": -4.21,
-      "ex": 3.74,
+      "ret": -2.04,
+      "spy": -4.14,
+      "ex": 2.1,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": -0.47,
-      "spy": -4.21,
-      "ex": 3.74,
+      "ret": -2.04,
+      "spy": -4.14,
+      "ex": 2.1,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": -0.47,
-      "spy": -4.21,
-      "ex": 3.74,
+      "ret": -2.04,
+      "spy": -4.14,
+      "ex": 2.1,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": -0.47,
-      "spy": -4.21,
-      "ex": 3.74,
+      "ret": -2.04,
+      "spy": -4.14,
+      "ex": 2.1,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
-    "entry_price": 8.43,
+    "entry_price": 8.3607,
     "status": "ok"
    },
    {
@@ -23643,32 +24384,32 @@
     "entry": "2026-12-04",
     "r": {
      "1m": {
-      "ret": -1.13,
-      "spy": -4.21,
-      "ex": 3.08,
+      "ret": -0.24,
+      "spy": -4.14,
+      "ex": 3.9,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": -1.13,
-      "spy": -4.21,
-      "ex": 3.08,
+      "ret": -0.24,
+      "spy": -4.14,
+      "ex": 3.9,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": -1.13,
-      "spy": -4.21,
-      "ex": 3.08,
+      "ret": -0.24,
+      "spy": -4.14,
+      "ex": 3.9,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": -1.13,
-      "spy": -4.21,
-      "ex": 3.08,
+      "ret": -0.24,
+      "spy": -4.14,
+      "ex": 3.9,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 12.44,
@@ -23695,32 +24436,32 @@
     "entry": "2026-12-04",
     "r": {
      "1m": {
-      "ret": 16.18,
-      "spy": -4.21,
-      "ex": 20.39,
+      "ret": 4.6,
+      "spy": -4.14,
+      "ex": 8.73,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": 16.18,
-      "spy": -4.21,
-      "ex": 20.39,
+      "ret": 4.6,
+      "spy": -4.14,
+      "ex": 8.73,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": 16.18,
-      "spy": -4.21,
-      "ex": 20.39,
+      "ret": 4.6,
+      "spy": -4.14,
+      "ex": 8.73,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": 16.18,
-      "spy": -4.21,
-      "ex": 20.39,
+      "ret": 4.6,
+      "spy": -4.14,
+      "ex": 8.73,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 2.72,
@@ -23747,32 +24488,32 @@
     "entry": "2026-12-04",
     "r": {
      "1m": {
-      "ret": 19.28,
-      "spy": -4.21,
-      "ex": 23.49,
+      "ret": 9.63,
+      "spy": -4.14,
+      "ex": 13.76,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": 19.28,
-      "spy": -4.21,
-      "ex": 23.49,
+      "ret": 9.63,
+      "spy": -4.14,
+      "ex": 13.76,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": 19.28,
-      "spy": -4.21,
-      "ex": 23.49,
+      "ret": 9.63,
+      "spy": -4.14,
+      "ex": 13.76,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": 19.28,
-      "spy": -4.21,
-      "ex": 23.49,
+      "ret": 9.63,
+      "spy": -4.14,
+      "ex": 13.76,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 0.83,
@@ -23799,32 +24540,32 @@
     "entry": "2026-12-04",
     "r": {
      "1m": {
-      "ret": -6.73,
-      "spy": -4.21,
-      "ex": -2.52,
+      "ret": -13.86,
+      "spy": -4.14,
+      "ex": -9.72,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": -6.73,
-      "spy": -4.21,
-      "ex": -2.52,
+      "ret": -13.86,
+      "spy": -4.14,
+      "ex": -9.72,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": -6.73,
-      "spy": -4.21,
-      "ex": -2.52,
+      "ret": -13.86,
+      "spy": -4.14,
+      "ex": -9.72,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": -6.73,
-      "spy": -4.21,
-      "ex": -2.52,
+      "ret": -13.86,
+      "spy": -4.14,
+      "ex": -9.72,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 1.04,
@@ -23851,32 +24592,32 @@
     "entry": "2026-12-03",
     "r": {
      "1m": {
-      "ret": -27.3,
-      "spy": -5.65,
-      "ex": -21.65,
+      "ret": -33.33,
+      "spy": -5.58,
+      "ex": -27.76,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": -27.3,
-      "spy": -5.65,
-      "ex": -21.65,
+      "ret": -33.33,
+      "spy": -5.58,
+      "ex": -27.76,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": -27.3,
-      "spy": -5.65,
-      "ex": -21.65,
+      "ret": -33.33,
+      "spy": -5.58,
+      "ex": -27.76,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": -27.3,
-      "spy": -5.65,
-      "ex": -21.65,
+      "ret": -33.33,
+      "spy": -5.58,
+      "ex": -27.76,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 3.48,
@@ -23909,32 +24650,32 @@
     "entry": "2026-12-03",
     "r": {
      "1m": {
-      "ret": -12.19,
-      "spy": -5.65,
-      "ex": -6.54,
+      "ret": -12.89,
+      "spy": -5.58,
+      "ex": -7.31,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": -12.19,
-      "spy": -5.65,
-      "ex": -6.54,
+      "ret": -12.89,
+      "spy": -5.58,
+      "ex": -7.31,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": -12.19,
-      "spy": -5.65,
-      "ex": -6.54,
+      "ret": -12.89,
+      "spy": -5.58,
+      "ex": -7.31,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": -12.19,
-      "spy": -5.65,
-      "ex": -6.54,
+      "ret": -12.89,
+      "spy": -5.58,
+      "ex": -7.31,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 48.49,
@@ -23961,32 +24702,32 @@
     "entry": "2026-12-03",
     "r": {
      "1m": {
-      "ret": -14.35,
-      "spy": -5.65,
-      "ex": -8.7,
+      "ret": -12.18,
+      "spy": -5.58,
+      "ex": -6.6,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": -14.35,
-      "spy": -5.65,
-      "ex": -8.7,
+      "ret": -12.18,
+      "spy": -5.58,
+      "ex": -6.6,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": -14.35,
-      "spy": -5.65,
-      "ex": -8.7,
+      "ret": -12.18,
+      "spy": -5.58,
+      "ex": -6.6,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": -14.35,
-      "spy": -5.65,
-      "ex": -8.7,
+      "ret": -12.18,
+      "spy": -5.58,
+      "ex": -6.6,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 203.25,
@@ -24013,32 +24754,32 @@
     "entry": "2026-12-02",
     "r": {
      "1m": {
-      "ret": -13.88,
-      "spy": -5.61,
-      "ex": -8.27,
+      "ret": -13.97,
+      "spy": -5.54,
+      "ex": -8.44,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": -13.88,
-      "spy": -5.61,
-      "ex": -8.27,
+      "ret": -13.97,
+      "spy": -5.54,
+      "ex": -8.44,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": -13.88,
-      "spy": -5.61,
-      "ex": -8.27,
+      "ret": -13.97,
+      "spy": -5.54,
+      "ex": -8.44,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": -13.88,
-      "spy": -5.61,
-      "ex": -8.27,
+      "ret": -13.97,
+      "spy": -5.54,
+      "ex": -8.44,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 5.26,
@@ -24065,32 +24806,32 @@
     "entry": "2026-12-02",
     "r": {
      "1m": {
-      "ret": -28.31,
-      "spy": -5.61,
-      "ex": -22.7,
+      "ret": -23.28,
+      "spy": -5.54,
+      "ex": -17.74,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": -28.31,
-      "spy": -5.61,
-      "ex": -22.7,
+      "ret": -23.28,
+      "spy": -5.54,
+      "ex": -17.74,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": -28.31,
-      "spy": -5.61,
-      "ex": -22.7,
+      "ret": -23.28,
+      "spy": -5.54,
+      "ex": -17.74,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": -28.31,
-      "spy": -5.61,
-      "ex": -22.7,
+      "ret": -23.28,
+      "spy": -5.54,
+      "ex": -17.74,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 3.78,
@@ -24117,32 +24858,32 @@
     "entry": "2026-12-02",
     "r": {
      "1m": {
-      "ret": 6.6,
-      "spy": -5.61,
-      "ex": 12.21,
+      "ret": 1.05,
+      "spy": -5.54,
+      "ex": 6.58,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": 6.6,
-      "spy": -5.61,
-      "ex": 12.21,
+      "ret": 1.05,
+      "spy": -5.54,
+      "ex": 6.58,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": 6.6,
-      "spy": -5.61,
-      "ex": 12.21,
+      "ret": 1.05,
+      "spy": -5.54,
+      "ex": 6.58,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": 6.6,
-      "spy": -5.61,
-      "ex": 12.21,
+      "ret": 1.05,
+      "spy": -5.54,
+      "ex": 6.58,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 9.54,
@@ -24169,32 +24910,32 @@
     "entry": "2026-12-02",
     "r": {
      "1m": {
-      "ret": -17.1,
-      "spy": -5.61,
-      "ex": -11.49,
+      "ret": -13.47,
+      "spy": -5.54,
+      "ex": -7.93,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": -17.1,
-      "spy": -5.61,
-      "ex": -11.49,
+      "ret": -13.47,
+      "spy": -5.54,
+      "ex": -7.93,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": -17.1,
-      "spy": -5.61,
-      "ex": -11.49,
+      "ret": -13.47,
+      "spy": -5.54,
+      "ex": -7.93,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": -17.1,
-      "spy": -5.61,
-      "ex": -11.49,
+      "ret": -13.47,
+      "spy": -5.54,
+      "ex": -7.93,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 1.93,
@@ -24221,32 +24962,32 @@
     "entry": "2026-12-01",
     "r": {
      "1m": {
-      "ret": 23.76,
-      "spy": -5.63,
-      "ex": 29.4,
+      "ret": 18.31,
+      "spy": -5.56,
+      "ex": 23.88,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": 23.76,
-      "spy": -5.63,
-      "ex": 29.4,
+      "ret": 18.31,
+      "spy": -5.56,
+      "ex": 23.88,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": 23.76,
-      "spy": -5.63,
-      "ex": 29.4,
+      "ret": 18.31,
+      "spy": -5.56,
+      "ex": 23.88,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": 23.76,
-      "spy": -5.63,
-      "ex": 29.4,
+      "ret": 18.31,
+      "spy": -5.56,
+      "ex": 23.88,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 14.77,
@@ -24273,32 +25014,32 @@
     "entry": "2026-12-01",
     "r": {
      "1m": {
-      "ret": 6.31,
-      "spy": -5.63,
-      "ex": 11.94,
+      "ret": 15.9,
+      "spy": -5.56,
+      "ex": 21.46,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": 6.31,
-      "spy": -5.63,
-      "ex": 11.94,
+      "ret": 15.9,
+      "spy": -5.56,
+      "ex": 21.46,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": 6.31,
-      "spy": -5.63,
-      "ex": 11.94,
+      "ret": 15.9,
+      "spy": -5.56,
+      "ex": 21.46,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": 6.31,
-      "spy": -5.63,
-      "ex": 11.94,
+      "ret": 15.9,
+      "spy": -5.56,
+      "ex": 21.46,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 4.12,
@@ -24326,32 +25067,32 @@
     "entry": "2026-12-01",
     "r": {
      "1m": {
-      "ret": -15.73,
-      "spy": -5.63,
-      "ex": -10.1,
+      "ret": -15.53,
+      "spy": -5.56,
+      "ex": -9.96,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": -15.73,
-      "spy": -5.63,
-      "ex": -10.1,
+      "ret": -15.53,
+      "spy": -5.56,
+      "ex": -9.96,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": -15.73,
-      "spy": -5.63,
-      "ex": -10.1,
+      "ret": -15.53,
+      "spy": -5.56,
+      "ex": -9.96,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": -15.73,
-      "spy": -5.63,
-      "ex": -10.1,
+      "ret": -15.53,
+      "spy": -5.56,
+      "ex": -9.96,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 12.27,
@@ -24379,32 +25120,32 @@
     "entry": "2026-12-01",
     "r": {
      "1m": {
-      "ret": -2.22,
-      "spy": -5.63,
-      "ex": 3.41,
+      "ret": -8.33,
+      "spy": -5.56,
+      "ex": -2.77,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "3m": {
-      "ret": -2.22,
-      "spy": -5.63,
-      "ex": 3.41,
+      "ret": -8.33,
+      "spy": -5.56,
+      "ex": -2.77,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "6m": {
-      "ret": -2.22,
-      "spy": -5.63,
-      "ex": 3.41,
+      "ret": -8.33,
+      "spy": -5.56,
+      "ex": -2.77,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      },
      "12m": {
-      "ret": -2.22,
-      "spy": -5.63,
-      "ex": 3.41,
+      "ret": -8.33,
+      "spy": -5.56,
+      "ex": -2.77,
       "done": false,
-      "exit": "2026-12-14"
+      "exit": "2026-12-16"
      }
     },
     "entry_price": 1.8,
@@ -24413,6 +25154,6 @@
   ]
  },
  "price_failures": 0,
- "price_lookups": 28,
+ "price_lookups": 48,
  "errors": []
 }
