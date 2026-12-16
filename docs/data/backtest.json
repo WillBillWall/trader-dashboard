@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T08:52:09+00:00",
+ "generated_at": "2026-12-16T05:10:24+00:00",
  "asof": "2026-12-13",
  "full_run": "2026-12-13",
  "period": {
@@ -22585,7 +22585,7 @@
  ],
  "live": {
   "started": "2026-11-29",
-  "count": 32,
+  "count": 40,
   "stats": {
    "1m": {
     "all": {
@@ -22701,6 +22701,185 @@
    }
   },
   "signals": [
+   {
+    "key": "cik:1786108",
+    "date": "2026-12-15",
+    "ticker": "TRIN",
+    "company": "Trinity Capital Inc.",
+    "actors": 4,
+    "groups": {
+     "insider": 4
+    },
+    "type": "same",
+    "mix": "Insiders",
+    "top": false,
+    "who": [
+     "Irma Lockridge (Insider)",
+     "Kyle Steven Brown (Insider)",
+     "Ronald E. Estes (Insider)",
+     "Steve Louis Brown (Insider)"
+    ],
+    "logged": "2026-12-16",
+    "entry": null,
+    "r": {},
+    "status": "pending"
+   },
+   {
+    "key": "cik:1452477",
+    "date": "2026-12-15",
+    "ticker": "SEVN",
+    "company": "Seven Hills Realty Trust",
+    "actors": 3,
+    "groups": {
+     "insider": 3
+    },
+    "type": "same",
+    "mix": "Insiders",
+    "top": false,
+    "who": [
+     "Adam D. Portnoy (Insider)",
+     "Matthew P. Jordan (Insider)",
+     "Thomas J. Lorenzini (Insider)"
+    ],
+    "logged": "2026-12-16",
+    "entry": null,
+    "r": {},
+    "status": "pending"
+   },
+   {
+    "key": "cik:948320",
+    "date": "2026-12-15",
+    "ticker": "LFMD",
+    "company": "LifeMD, Inc.",
+    "actors": 4,
+    "groups": {
+     "insider": 4
+    },
+    "type": "same",
+    "mix": "Insiders",
+    "top": false,
+    "who": [
+     "Calum Archibald Macrae (Insider)",
+     "Joseph DiTrolio (Insider)",
+     "Roberto Simon (Insider)",
+     "William J Febbo (Insider)"
+    ],
+    "logged": "2026-12-16",
+    "entry": null,
+    "r": {},
+    "status": "pending"
+   },
+   {
+    "key": "cik:1436425",
+    "date": "2026-12-15",
+    "ticker": "HBCP",
+    "company": "HOME BANCORP, INC.",
+    "actors": 3,
+    "groups": {
+     "insider": 3
+    },
+    "type": "same",
+    "mix": "Insiders",
+    "top": false,
+    "who": [
+     "Chris P Rader (Insider)",
+     "Darren E. Guidry (Insider)",
+     "Darren M Hill (Insider)"
+    ],
+    "logged": "2026-12-16",
+    "entry": null,
+    "r": {},
+    "status": "pending"
+   },
+   {
+    "key": "cik:1868941",
+    "date": "2026-12-15",
+    "ticker": "FLNC",
+    "company": "Fluence Energy, Inc.",
+    "actors": 3,
+    "groups": {
+     "insider": 3
+    },
+    "type": "same",
+    "mix": "Insiders",
+    "top": false,
+    "who": [
+     "Herman E Bulls (Insider)",
+     "Heynitz Harald von (Insider)",
+     "Ricardo Manuel Falu (Insider)"
+    ],
+    "logged": "2026-12-16",
+    "entry": null,
+    "r": {},
+    "status": "pending"
+   },
+   {
+    "key": "cik:1449794",
+    "date": "2026-12-15",
+    "ticker": "EMYB",
+    "company": "Embassy Bancorp, Inc.",
+    "actors": 3,
+    "groups": {
+     "insider": 3
+    },
+    "type": "same",
+    "mix": "Insiders",
+    "top": false,
+    "who": [
+     "Bernard M Lesavoy (Insider)",
+     "David M Lobach Jr (Insider)",
+     "John T Yurconic (Insider)"
+    ],
+    "logged": "2026-12-16",
+    "entry": null,
+    "r": {},
+    "status": "pending"
+   },
+   {
+    "key": "cik:915779",
+    "date": "2026-12-15",
+    "ticker": "DAKT",
+    "company": "DAKTRONICS INC /SD/",
+    "actors": 3,
+    "groups": {
+     "fund": 1,
+     "insider": 2
+    },
+    "type": "cross",
+    "mix": "Hedge funds + Insiders",
+    "top": false,
+    "who": [
+     "Ramesh Jayaraman (Insider)",
+     "Stanley Druckenmiller (Hedge fund)",
+     "Vandana Sriram (Insider)"
+    ],
+    "logged": "2026-12-16",
+    "entry": null,
+    "r": {},
+    "status": "pending"
+   },
+   {
+    "key": "cik:1538849",
+    "date": "2026-12-15",
+    "ticker": "CAPL",
+    "company": "CrossAmerica Partners LP",
+    "actors": 3,
+    "groups": {
+     "insider": 3
+    },
+    "type": "same",
+    "mix": "Insiders",
+    "top": false,
+    "who": [
+     "Joseph V. Topper Jr. (Insider)",
+     "Kenneth G Valosky (Insider)",
+     "Mickey Kim (Insider)"
+    ],
+    "logged": "2026-12-16",
+    "entry": null,
+    "r": {},
+    "status": "pending"
+   },
    {
     "key": "cik:1901637",
     "date": "2026-12-14",

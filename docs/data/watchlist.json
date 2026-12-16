@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T08:52:12+00:00",
- "asof": "2026-12-15",
+ "generated_at": "2026-12-16T05:10:26+00:00",
+ "asof": "2026-12-16",
  "horizons": [
   {
    "key": "1m",
@@ -170,7 +170,7 @@
    "label": "Druckenmiller + company CEO/CFO/President",
    "why": "Past 2 years: 70% beat the S&P 500 over 6 months (10 cases), but lagged over 12 months.",
    "since": "2026-11-29",
-   "picks": 1,
+   "picks": 2,
    "stats": {
     "1m": {
      "n": 0
@@ -191,6 +191,24 @@
     "beating": 0
    },
    "events": [
+    {
+     "key": "cik:915779",
+     "company": "DAKTRONICS INC /SD/",
+     "ticker": "DAKT",
+     "date": "2026-12-15",
+     "who": [
+      "Stanley Druckenmiller (Duquesne Family Office)",
+      "Vandana Sriram (Chief Financial Officer)"
+     ],
+     "logged": "2026-12-16",
+     "actors": 2,
+     "groups": {},
+     "type": "",
+     "mix": "",
+     "entry": null,
+     "r": {},
+     "status": "pending"
+    },
     {
      "key": "cik:904851",
      "company": "YPF SOCIEDAD ANONIMA",
