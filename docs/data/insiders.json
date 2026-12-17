@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-16T20:23:31+00:00",
- "asof": "2026-12-16",
+ "generated_at": "2026-12-17T17:20:25+00:00",
+ "asof": "2026-12-17",
  "window_days": 30,
  "coverage": {
-  "from": "2026-11-16",
-  "to": "2026-12-15",
+  "from": "2026-11-17",
+  "to": "2026-12-16",
   "days": 30
  },
  "history_from": "2026-10-01",
@@ -48,8 +48,8 @@
    "avg_price": 150.37,
    "display_name": "BAKER BROS. ADVISORS LP",
    "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526482201/0001193125-26-482201-index.htm",
-   "return_pct": 3.2,
-   "last_price": 155.14
+   "return_pct": 5.2,
+   "last_price": 158.22
   },
   {
    "owner": "PAGLIUCA STEPHEN G",
@@ -69,8 +69,8 @@
    "avg_price": 197.8753,
    "display_name": "Stephen G Pagliuca",
    "url": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001416/0000899140-26-001416-index.htm",
-   "return_pct": 30.9,
-   "last_price": 259.06
+   "return_pct": 43.2,
+   "last_price": 283.29
   },
   {
    "owner": "Liberty 77 Capital L.P.",
@@ -90,8 +90,29 @@
    "avg_price": 9.1893,
    "display_name": "Liberty 77 Capital L.P.",
    "url": "https://www.sec.gov/Archives/edgar/data/910073/000095014226003295/0000950142-26-003295-index.htm",
-   "return_pct": 0.4,
-   "last_price": 9.23
+   "return_pct": 2.8,
+   "last_price": 9.45
+  },
+  {
+   "owner": "TRAGER STEVE",
+   "owner_cik": "1078587",
+   "role": "EXECUTIVE CHAIR & CEO & Director",
+   "is_exec": true,
+   "co_filers": 0,
+   "issuer": "REPUBLIC BANCORP INC /KY/",
+   "issuer_cik": "921557",
+   "ticker": "RBCAA",
+   "value": 46345351,
+   "shares": 595851.774,
+   "trades": 1,
+   "first_date": "2026-12-14",
+   "last_date": "2026-12-14",
+   "owned_after": 1015215.0,
+   "avg_price": 77.78,
+   "display_name": "Steve Trager",
+   "url": "https://www.sec.gov/Archives/edgar/data/921557/000107858726000002/0001078587-26-000002-index.htm",
+   "return_pct": -1.6,
+   "last_price": 76.53
   },
   {
    "owner": "Troim Tor Olav",
@@ -111,8 +132,8 @@
    "avg_price": 3.474,
    "display_name": "Tor Olav Troim",
    "url": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026076150/0001628280-26-076150-index.htm",
-   "return_pct": 32.6,
-   "last_price": 4.61
+   "return_pct": 37.9,
+   "last_price": 4.79
   },
   {
    "owner": "Seglem Trygve",
@@ -132,8 +153,8 @@
    "avg_price": 12.5,
    "display_name": "Trygve Seglem",
    "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926130671/0001104659-26-130671-index.htm",
-   "return_pct": -23.7,
-   "last_price": 9.54
+   "return_pct": -20.2,
+   "last_price": 9.98
   },
   {
    "owner": "Coliseum Capital Management, LLC",
@@ -153,8 +174,8 @@
    "avg_price": 21.0127,
    "display_name": "Coliseum Capital Management, LLC",
    "url": "https://www.sec.gov/Archives/edgar/data/1261654/000119312526493596/0001193125-26-493596-index.htm",
-   "return_pct": 16.3,
-   "last_price": 24.44
+   "return_pct": 16.5,
+   "last_price": 24.47
   },
   {
    "owner": "Mindlin Marcos Marcelo",
@@ -175,7 +196,7 @@
    "display_name": "Marcos Marcelo Mindlin",
    "url": "https://www.sec.gov/Archives/edgar/data/1711375/000202293626000021/0002022936-26-000021-index.htm",
    "return_pct": -100.0,
-   "last_price": 9.27
+   "last_price": 9.48
   },
   {
    "owner": "Malka Meyer",
@@ -195,29 +216,8 @@
    "avg_price": 64.7324,
    "display_name": "Meyer Malka",
    "url": "https://www.sec.gov/Archives/edgar/data/1783879/000110465926137350/0001104659-26-137350-index.htm",
-   "return_pct": -0.9,
-   "last_price": 64.13
-  },
-  {
-   "owner": "Legorreta Pablo G.",
-   "owner_cik": "1507678",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 0,
-   "issuer": "PROKIDNEY CORP.",
-   "issuer_cik": "1850270",
-   "ticker": "PROK",
-   "value": 28749998,
-   "shares": 24364405.0,
-   "trades": 1,
-   "first_date": "2026-12-11",
-   "last_date": "2026-12-11",
-   "owned_after": 46982314.0,
-   "avg_price": 1.18,
-   "display_name": "Pablo G. Legorreta",
-   "url": "https://www.sec.gov/Archives/edgar/data/1850270/000119312526497465/0001193125-26-497465-index.htm",
-   "return_pct": -10.2,
-   "last_price": 1.06
+   "return_pct": 9.4,
+   "last_price": 70.81
   }
  ],
  "top_exec": [
@@ -260,8 +260,8 @@
    "avg_price": 150.37,
    "display_name": "BAKER BROS. ADVISORS LP",
    "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526482201/0001193125-26-482201-index.htm",
-   "return_pct": 3.2,
-   "last_price": 155.14
+   "return_pct": 5.2,
+   "last_price": 158.22
   },
   {
    "owner": "PAGLIUCA STEPHEN G",
@@ -281,8 +281,8 @@
    "avg_price": 197.8753,
    "display_name": "Stephen G Pagliuca",
    "url": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001416/0000899140-26-001416-index.htm",
-   "return_pct": 30.9,
-   "last_price": 259.06
+   "return_pct": 43.2,
+   "last_price": 283.29
   },
   {
    "owner": "Liberty 77 Capital L.P.",
@@ -302,8 +302,29 @@
    "avg_price": 9.1893,
    "display_name": "Liberty 77 Capital L.P.",
    "url": "https://www.sec.gov/Archives/edgar/data/910073/000095014226003295/0000950142-26-003295-index.htm",
-   "return_pct": 0.4,
-   "last_price": 9.23
+   "return_pct": 2.8,
+   "last_price": 9.45
+  },
+  {
+   "owner": "TRAGER STEVE",
+   "owner_cik": "1078587",
+   "role": "EXECUTIVE CHAIR & CEO & Director",
+   "is_exec": true,
+   "co_filers": 0,
+   "issuer": "REPUBLIC BANCORP INC /KY/",
+   "issuer_cik": "921557",
+   "ticker": "RBCAA",
+   "value": 46345351,
+   "shares": 595851.774,
+   "trades": 1,
+   "first_date": "2026-12-14",
+   "last_date": "2026-12-14",
+   "owned_after": 1015215.0,
+   "avg_price": 77.78,
+   "display_name": "Steve Trager",
+   "url": "https://www.sec.gov/Archives/edgar/data/921557/000107858726000002/0001078587-26-000002-index.htm",
+   "return_pct": -1.6,
+   "last_price": 76.53
   },
   {
    "owner": "Troim Tor Olav",
@@ -323,8 +344,8 @@
    "avg_price": 3.474,
    "display_name": "Tor Olav Troim",
    "url": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026076150/0001628280-26-076150-index.htm",
-   "return_pct": 32.6,
-   "last_price": 4.61
+   "return_pct": 37.9,
+   "last_price": 4.79
   },
   {
    "owner": "Seglem Trygve",
@@ -344,8 +365,8 @@
    "avg_price": 12.5,
    "display_name": "Trygve Seglem",
    "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926130671/0001104659-26-130671-index.htm",
-   "return_pct": -23.7,
-   "last_price": 9.54
+   "return_pct": -20.2,
+   "last_price": 9.98
   },
   {
    "owner": "Coliseum Capital Management, LLC",
@@ -365,8 +386,8 @@
    "avg_price": 21.0127,
    "display_name": "Coliseum Capital Management, LLC",
    "url": "https://www.sec.gov/Archives/edgar/data/1261654/000119312526493596/0001193125-26-493596-index.htm",
-   "return_pct": 16.3,
-   "last_price": 24.44
+   "return_pct": 16.5,
+   "last_price": 24.47
   },
   {
    "owner": "Mindlin Marcos Marcelo",
@@ -387,7 +408,7 @@
    "display_name": "Marcos Marcelo Mindlin",
    "url": "https://www.sec.gov/Archives/edgar/data/1711375/000202293626000021/0002022936-26-000021-index.htm",
    "return_pct": -100.0,
-   "last_price": 9.27
+   "last_price": 9.48
   },
   {
    "owner": "Malka Meyer",
@@ -407,29 +428,8 @@
    "avg_price": 64.7324,
    "display_name": "Meyer Malka",
    "url": "https://www.sec.gov/Archives/edgar/data/1783879/000110465926137350/0001104659-26-137350-index.htm",
-   "return_pct": -0.9,
-   "last_price": 64.13
-  },
-  {
-   "owner": "Legorreta Pablo G.",
-   "owner_cik": "1507678",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 0,
-   "issuer": "PROKIDNEY CORP.",
-   "issuer_cik": "1850270",
-   "ticker": "PROK",
-   "value": 28749998,
-   "shares": 24364405.0,
-   "trades": 1,
-   "first_date": "2026-12-11",
-   "last_date": "2026-12-11",
-   "owned_after": 46982314.0,
-   "avg_price": 1.18,
-   "display_name": "Pablo G. Legorreta",
-   "url": "https://www.sec.gov/Archives/edgar/data/1850270/000119312526497465/0001193125-26-497465-index.htm",
-   "return_pct": -10.2,
-   "last_price": 1.06
+   "return_pct": 9.4,
+   "last_price": 70.81
   }
  ],
  "clusters": [
@@ -447,7 +447,7 @@
     "Lisa Kabnick (Director)",
     "Ori Kravel (Chief Operating Officer)"
    ],
-   "last_price": 5.99
+   "last_price": 6.05
   },
   {
    "issuer": "Suncrete, Inc.",
@@ -463,13 +463,13 @@
     "Mark R Matteson (Director)",
     "Mark Alan Jones (Chief Operating Officer)"
    ],
-   "last_price": 5.97
+   "last_price": 6.26
   },
   {
    "issuer": "Matador Resources Co",
    "ticker": "MTDR",
-   "insiders": 6,
-   "value": 1719116,
+   "insiders": 7,
+   "value": 1927836,
    "last_date": "2026-12-15",
    "names": [
     "Joseph Wm Foran (Chairman and CEO & Director)",
@@ -479,23 +479,7 @@
     "Glenn W Stetson (EVP and COO)",
     "Benjamin T Colodney (SVP & Chief Accounting Officer)"
    ],
-   "last_price": 42.24
-  },
-  {
-   "issuer": "Forgent Power Solutions, Inc.",
-   "ticker": "FPS",
-   "insiders": 6,
-   "value": 1605314,
-   "last_date": "2026-11-20",
-   "names": [
-    "Gregory M Spierkel (Director)",
-    "Gary John Niederpruem (Chief Executive Officer & Director)",
-    "Amy E Ard (Chief Financial Officer)",
-    "Tyson Hottinger (Chief Legal Officer)",
-    "Neel Bhatia (Director)",
-    "Inez Lund (Chief Accounting Officer)"
-   ],
-   "last_price": 21.96
+   "last_price": 43.01
   },
   {
    "issuer": "Green Plains Inc.",
@@ -511,43 +495,29 @@
     "Chris Osowski (President and CEO & Director)",
     "Ann Reis (Chief Financial Officer)"
    ],
-   "last_price": 12.41
+   "last_price": 13.08
   },
   {
-   "issuer": "Lineage Cell Therapeutics, Inc.",
-   "ticker": "LCTX",
-   "insiders": 5,
-   "value": 874663,
-   "last_date": "2026-11-25",
+   "issuer": "LifeMD, Inc.",
+   "ticker": "LFMD",
+   "insiders": 6,
+   "value": 325624,
+   "last_date": "2026-12-15",
    "names": [
-    "BROADWOOD PARTNERS, L.P. (Director)",
-    "Brian M Culley (President and CEO & Director)",
-    "Michael H. Mulroy (Director)",
-    "Deborah J Andrews (Director)",
-    "Jill Ann Howe (Chief Financial Officer)"
+    "Justin Schreiber (Chairman and CEO & Director)",
+    "William J Febbo (Director)",
+    "Roberto Simon (Director)",
+    "Joseph DiTrolio (Director)",
+    "Atul Kavthekar (Chief Financial Officer)",
+    "Calum Archibald Macrae (Director)"
    ],
-   "last_price": 0.77
-  },
-  {
-   "issuer": "Once Upon a Farm, PBC",
-   "ticker": "OFRM",
-   "insiders": 5,
-   "value": 815516,
-   "last_date": "2026-11-19",
-   "names": [
-    "Larry Peiros (Director)",
-    "Scott James Morris (Director)",
-    "Jennifer Anne Garner (Director)",
-    "John M. Foraker (See Remarks)",
-    "Walter E Robb Iv (Director)"
-   ],
-   "last_price": 13.14
+   "last_price": 1.65
   },
   {
    "issuer": "Solaris Energy Infrastructure, Inc.",
    "ticker": "SEI",
    "insiders": 5,
-   "value": 746932,
+   "value": 736732,
    "last_date": "2026-11-25",
    "names": [
     "Amanda M Brock (Co-Chief Executive Officer & Director)",
@@ -556,22 +526,22 @@
     "Aj Teague (Director)",
     "James R Burke (Director)"
    ],
-   "last_price": 65.58
+   "last_price": 67.5
   },
   {
    "issuer": "PEDEVCO CORP",
    "ticker": "PED",
    "insiders": 5,
-   "value": 639078,
+   "value": 586078,
    "last_date": "2026-12-02",
    "names": [
     "Edward Geiser (Director)",
     "Juniper Capital IV GP, L.P. (10% Owner)",
-    "John K Howie (Director)",
     "KUKES SIMON G (10% Owner)",
+    "John K Howie (Director)",
     "Reagan Tuck Dukes (COO, Interim CEO and President)"
    ],
-   "last_price": 11.87
+   "last_price": 11.99
   },
   {
    "issuer": "Braemar Hotels & Resorts Inc.",
@@ -586,12 +556,42 @@
     "Daniel J. Hirsch (Director)",
     "Justin Coe (CFO and CAO)"
    ],
-   "last_price": 1.67
+   "last_price": 1.64
+  },
+  {
+   "issuer": "Cytosorbents Corp",
+   "ticker": "CTSO",
+   "insiders": 5,
+   "value": 484992,
+   "last_date": "2026-11-20",
+   "names": [
+    "Phillip P. Chan (Chief Executive Officer & Director)",
+    "Michael G. Bator (Director)",
+    "Peter J Mariani (Chief Financial Officer)",
+    "Alan D. Sobel (Director)",
+    "Vincent Capponi (President and COO)"
+   ],
+   "last_price": 3.44
+  },
+  {
+   "issuer": "OPAL Fuels Inc.",
+   "ticker": "OPAL",
+   "insiders": 5,
+   "value": 452249,
+   "last_date": "2026-12-14",
+   "names": [
+    "Scott V. Dols (Director)",
+    "David C Unger (Executive Vice President)",
+    "Nadeem Nisar (Director)",
+    "Mark S Comora (Director)",
+    "Adam Comora (Co-Chief Executive Officer)"
+   ],
+   "last_price": 0.74
   }
  ],
- "purchases_in_window": 2484,
- "sales_in_window": 1995,
+ "purchases_in_window": 2462,
+ "sales_in_window": 1922,
  "errors": [],
  "notes": [],
- "requests": 1
+ "requests": 830
 }
