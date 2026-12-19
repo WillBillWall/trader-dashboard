@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-18T16:55:16+00:00",
- "asof": "2026-12-18",
+ "generated_at": "2026-12-19T16:01:39+00:00",
+ "asof": "2026-12-19",
  "window_days": 30,
  "coverage": {
-  "from": "2026-11-18",
-  "to": "2026-12-17",
+  "from": "2026-11-19",
+  "to": "2026-12-18",
   "days": 30
  },
  "history_from": "2026-10-01",
@@ -28,7 +28,7 @@
    "display_name": "Jeffrey Richart Geygan",
    "url": "https://www.sec.gov/Archives/edgar/data/1504678/000173354726000004/0001733547-26-000004-index.htm",
    "return_pct": -99.9,
-   "last_price": 0.14
+   "last_price": 0.15
   },
   {
    "owner": "BAKER BROS. ADVISORS LP",
@@ -48,8 +48,29 @@
    "avg_price": 150.37,
    "display_name": "BAKER BROS. ADVISORS LP",
    "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526482201/0001193125-26-482201-index.htm",
-   "return_pct": 4.6,
-   "last_price": 157.24
+   "return_pct": 5.9,
+   "last_price": 159.3
+  },
+  {
+   "owner": "BERKSHIRE HATHAWAY INC",
+   "owner_cik": "1067983",
+   "role": "10% Owner",
+   "is_exec": false,
+   "co_filers": 0,
+   "issuer": "DELTA AIR LINES, INC.",
+   "issuer_cik": "27904",
+   "ticker": "DAL",
+   "value": 308416553,
+   "shares": 3815762.0,
+   "trades": 6,
+   "first_date": "2026-12-16",
+   "last_date": "2026-12-18",
+   "owned_after": 69607000.0,
+   "avg_price": 80.827,
+   "display_name": "BERKSHIRE HATHAWAY INC",
+   "url": "https://www.sec.gov/Archives/edgar/data/27904/000119312526503585/0001193125-26-503585-index.htm",
+   "return_pct": 1.0,
+   "last_price": 81.65
   },
   {
    "owner": "PAGLIUCA STEPHEN G",
@@ -69,8 +90,8 @@
    "avg_price": 197.8753,
    "display_name": "Stephen G Pagliuca",
    "url": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001416/0000899140-26-001416-index.htm",
-   "return_pct": 49.0,
-   "last_price": 294.79
+   "return_pct": 48.2,
+   "last_price": 293.34
   },
   {
    "owner": "Liberty 77 Capital L.P.",
@@ -90,8 +111,8 @@
    "avg_price": 9.1893,
    "display_name": "Liberty 77 Capital L.P.",
    "url": "https://www.sec.gov/Archives/edgar/data/910073/000095014226003295/0000950142-26-003295-index.htm",
-   "return_pct": 4.6,
-   "last_price": 9.61
+   "return_pct": 2.9,
+   "last_price": 9.46
   },
   {
    "owner": "TRAGER STEVE",
@@ -111,8 +132,8 @@
    "avg_price": 77.78,
    "display_name": "Steve Trager",
    "url": "https://www.sec.gov/Archives/edgar/data/921557/000107858726000002/0001078587-26-000002-index.htm",
-   "return_pct": -2.6,
-   "last_price": 75.74
+   "return_pct": -4.5,
+   "last_price": 74.27
   },
   {
    "owner": "Troim Tor Olav",
@@ -132,8 +153,8 @@
    "avg_price": 3.474,
    "display_name": "Tor Olav Troim",
    "url": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026076150/0001628280-26-076150-index.htm",
-   "return_pct": 36.3,
-   "last_price": 4.73
+   "return_pct": 40.2,
+   "last_price": 4.87
   },
   {
    "owner": "Seglem Trygve",
@@ -153,8 +174,8 @@
    "avg_price": 12.5,
    "display_name": "Trygve Seglem",
    "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926130671/0001104659-26-130671-index.htm",
-   "return_pct": -19.5,
-   "last_price": 10.06
+   "return_pct": -20.0,
+   "last_price": 10.0
   },
   {
    "owner": "Coliseum Capital Management, LLC",
@@ -174,8 +195,8 @@
    "avg_price": 21.0127,
    "display_name": "Coliseum Capital Management, LLC",
    "url": "https://www.sec.gov/Archives/edgar/data/1261654/000119312526493596/0001193125-26-493596-index.htm",
-   "return_pct": 27.1,
-   "last_price": 26.7
+   "return_pct": 27.2,
+   "last_price": 26.72
   },
   {
    "owner": "Mindlin Marcos Marcelo",
@@ -196,28 +217,7 @@
    "display_name": "Marcos Marcelo Mindlin",
    "url": "https://www.sec.gov/Archives/edgar/data/1711375/000202293626000021/0002022936-26-000021-index.htm",
    "return_pct": -100.0,
-   "last_price": 9.7
-  },
-  {
-   "owner": "Malka Meyer",
-   "owner_cik": "1571355",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 0,
-   "issuer": "Robinhood Markets, Inc.",
-   "issuer_cik": "1783879",
-   "ticker": "HOOD",
-   "value": 29938747,
-   "shares": 462500.0,
-   "trades": 3,
-   "first_date": "2026-11-25",
-   "last_date": "2026-12-11",
-   "owned_after": 4386927.0,
-   "avg_price": 64.7324,
-   "display_name": "Meyer Malka",
-   "url": "https://www.sec.gov/Archives/edgar/data/1783879/000110465926137350/0001104659-26-137350-index.htm",
-   "return_pct": 13.0,
-   "last_price": 73.16
+   "last_price": 9.72
   }
  ],
  "top_exec": [
@@ -240,7 +240,7 @@
    "display_name": "Jeffrey Richart Geygan",
    "url": "https://www.sec.gov/Archives/edgar/data/1504678/000173354726000004/0001733547-26-000004-index.htm",
    "return_pct": -99.9,
-   "last_price": 0.14
+   "last_price": 0.15
   },
   {
    "owner": "BAKER BROS. ADVISORS LP",
@@ -260,8 +260,8 @@
    "avg_price": 150.37,
    "display_name": "BAKER BROS. ADVISORS LP",
    "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526482201/0001193125-26-482201-index.htm",
-   "return_pct": 4.6,
-   "last_price": 157.24
+   "return_pct": 5.9,
+   "last_price": 159.3
   },
   {
    "owner": "PAGLIUCA STEPHEN G",
@@ -281,8 +281,8 @@
    "avg_price": 197.8753,
    "display_name": "Stephen G Pagliuca",
    "url": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001416/0000899140-26-001416-index.htm",
-   "return_pct": 49.0,
-   "last_price": 294.79
+   "return_pct": 48.2,
+   "last_price": 293.34
   },
   {
    "owner": "Liberty 77 Capital L.P.",
@@ -302,8 +302,8 @@
    "avg_price": 9.1893,
    "display_name": "Liberty 77 Capital L.P.",
    "url": "https://www.sec.gov/Archives/edgar/data/910073/000095014226003295/0000950142-26-003295-index.htm",
-   "return_pct": 4.6,
-   "last_price": 9.61
+   "return_pct": 2.9,
+   "last_price": 9.46
   },
   {
    "owner": "TRAGER STEVE",
@@ -323,8 +323,8 @@
    "avg_price": 77.78,
    "display_name": "Steve Trager",
    "url": "https://www.sec.gov/Archives/edgar/data/921557/000107858726000002/0001078587-26-000002-index.htm",
-   "return_pct": -2.6,
-   "last_price": 75.74
+   "return_pct": -4.5,
+   "last_price": 74.27
   },
   {
    "owner": "Troim Tor Olav",
@@ -344,8 +344,8 @@
    "avg_price": 3.474,
    "display_name": "Tor Olav Troim",
    "url": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026076150/0001628280-26-076150-index.htm",
-   "return_pct": 36.3,
-   "last_price": 4.73
+   "return_pct": 40.2,
+   "last_price": 4.87
   },
   {
    "owner": "Seglem Trygve",
@@ -365,8 +365,8 @@
    "avg_price": 12.5,
    "display_name": "Trygve Seglem",
    "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926130671/0001104659-26-130671-index.htm",
-   "return_pct": -19.5,
-   "last_price": 10.06
+   "return_pct": -20.0,
+   "last_price": 10.0
   },
   {
    "owner": "Coliseum Capital Management, LLC",
@@ -386,8 +386,8 @@
    "avg_price": 21.0127,
    "display_name": "Coliseum Capital Management, LLC",
    "url": "https://www.sec.gov/Archives/edgar/data/1261654/000119312526493596/0001193125-26-493596-index.htm",
-   "return_pct": 27.1,
-   "last_price": 26.7
+   "return_pct": 27.2,
+   "last_price": 26.72
   },
   {
    "owner": "Mindlin Marcos Marcelo",
@@ -408,7 +408,7 @@
    "display_name": "Marcos Marcelo Mindlin",
    "url": "https://www.sec.gov/Archives/edgar/data/1711375/000202293626000021/0002022936-26-000021-index.htm",
    "return_pct": -100.0,
-   "last_price": 9.7
+   "last_price": 9.72
   },
   {
    "owner": "Malka Meyer",
@@ -429,7 +429,7 @@
    "display_name": "Meyer Malka",
    "url": "https://www.sec.gov/Archives/edgar/data/1783879/000110465926137350/0001104659-26-137350-index.htm",
    "return_pct": 13.0,
-   "last_price": 73.16
+   "last_price": 73.14
   }
  ],
  "clusters": [
@@ -447,13 +447,13 @@
     "Lisa Kabnick (Director)",
     "Ori Kravel (Chief Operating Officer)"
    ],
-   "last_price": 6.12
+   "last_price": 6.09
   },
   {
    "issuer": "Matador Resources Co",
    "ticker": "MTDR",
    "insiders": 7,
-   "value": 1800386,
+   "value": 1677336,
    "last_date": "2026-12-15",
    "names": [
     "Joseph Wm Foran (Chairman and CEO & Director)",
@@ -463,7 +463,7 @@
     "Glenn W Stetson (EVP and COO)",
     "Benjamin T Colodney (SVP & Chief Accounting Officer)"
    ],
-   "last_price": 43.57
+   "last_price": 43.35
   },
   {
    "issuer": "Green Plains Inc.",
@@ -479,7 +479,7 @@
     "Chris Osowski (President and CEO & Director)",
     "Ann Reis (Chief Financial Officer)"
    ],
-   "last_price": 13.08
+   "last_price": 12.66
   },
   {
    "issuer": "LifeMD, Inc.",
@@ -495,7 +495,7 @@
     "Atul Kavthekar (Chief Financial Officer)",
     "Calum Archibald Macrae (Director)"
    ],
-   "last_price": 1.71
+   "last_price": 1.8
   },
   {
    "issuer": "Solaris Energy Infrastructure, Inc.",
@@ -510,7 +510,7 @@
     "Aj Teague (Director)",
     "James R Burke (Director)"
    ],
-   "last_price": 71.0
+   "last_price": 70.74
   },
   {
    "issuer": "PEDEVCO CORP",
@@ -525,7 +525,7 @@
     "John K Howie (Director)",
     "Reagan Tuck Dukes (COO, Interim CEO and President)"
    ],
-   "last_price": 10.65
+   "last_price": 10.75
   },
   {
    "issuer": "Braemar Hotels & Resorts Inc.",
@@ -540,7 +540,7 @@
     "Daniel J. Hirsch (Director)",
     "Justin Coe (CFO and CAO)"
    ],
-   "last_price": 1.71
+   "last_price": 1.62
   },
   {
    "issuer": "Cytosorbents Corp",
@@ -555,22 +555,22 @@
     "Alan D. Sobel (Director)",
     "Vincent Capponi (President and COO)"
    ],
-   "last_price": 3.45
+   "last_price": 3.46
   },
   {
    "issuer": "OPAL Fuels Inc.",
    "ticker": "OPAL",
    "insiders": 5,
-   "value": 395173,
+   "value": 339565,
    "last_date": "2026-12-14",
    "names": [
-    "Scott V. Dols (Director)",
     "David C Unger (Executive Vice President)",
+    "Scott V. Dols (Director)",
     "Nadeem Nisar (Director)",
     "Mark S Comora (Director)",
     "Adam Comora (Co-Chief Executive Officer)"
    ],
-   "last_price": 0.79
+   "last_price": 0.82
   },
   {
    "issuer": "FINANCIAL INSTITUTIONS INC",
@@ -585,12 +585,12 @@
     "Martin Kearney Birmingham (President & CEO)",
     "David Bovenzi (Director)"
    ],
-   "last_price": 35.17
+   "last_price": 34.87
   }
  ],
- "purchases_in_window": 2422,
- "sales_in_window": 1918,
+ "purchases_in_window": 2367,
+ "sales_in_window": 1924,
  "errors": [],
  "notes": [],
- "requests": 1067
+ "requests": 664
 }
