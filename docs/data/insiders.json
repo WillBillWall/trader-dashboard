@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-21T20:21:03+00:00",
- "asof": "2026-12-21",
+ "generated_at": "2026-12-22T18:05:12+00:00",
+ "asof": "2026-12-22",
  "window_days": 30,
  "coverage": {
-  "from": "2026-11-21",
-  "to": "2026-12-20",
+  "from": "2026-11-22",
+  "to": "2026-12-21",
   "days": 30
  },
  "history_from": "2026-10-01",
@@ -48,8 +48,8 @@
    "avg_price": 150.37,
    "display_name": "BAKER BROS. ADVISORS LP",
    "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526482201/0001193125-26-482201-index.htm",
-   "return_pct": 4.8,
-   "last_price": 157.57
+   "return_pct": 1.8,
+   "last_price": 153.07
   },
   {
    "owner": "BERKSHIRE HATHAWAY INC",
@@ -69,8 +69,71 @@
    "avg_price": 80.827,
    "display_name": "BERKSHIRE HATHAWAY INC",
    "url": "https://www.sec.gov/Archives/edgar/data/27904/000119312526503585/0001193125-26-503585-index.htm",
-   "return_pct": 1.1,
-   "last_price": 81.74
+   "return_pct": 1.4,
+   "last_price": 81.94
+  },
+  {
+   "owner": "DUNLAP MICHAEL S",
+   "owner_cik": "1269797",
+   "role": "Executive Chairman of Board & Director",
+   "is_exec": true,
+   "co_filers": 0,
+   "issuer": "NELNET INC",
+   "issuer_cik": "1258602",
+   "ticker": "NNI",
+   "value": 124196836,
+   "shares": 1148747.5,
+   "trades": 12,
+   "first_date": "2026-12-17",
+   "last_date": "2026-12-17",
+   "owned_after": 1586691.0,
+   "avg_price": 108.115,
+   "display_name": "Michael S Dunlap",
+   "url": "https://www.sec.gov/Archives/edgar/data/1258602/000100888626000272/0001008886-26-000272-index.htm",
+   "return_pct": 4.8,
+   "last_price": 113.32
+  },
+  {
+   "owner": "JPMorgan Chase Bank, N.A.",
+   "owner_cik": "835271",
+   "role": "10% Owner",
+   "is_exec": false,
+   "co_filers": 0,
+   "issuer": "ABERDEEN MUNICIPAL INCOME FUND",
+   "issuer_cik": "801961",
+   "ticker": "MFM",
+   "value": 60000000,
+   "shares": 600.0,
+   "trades": 1,
+   "first_date": "2026-12-18",
+   "last_date": "2026-12-18",
+   "owned_after": 600.0,
+   "avg_price": 100000.0,
+   "display_name": "JPMorgan Chase Bank, N.A.",
+   "url": "https://www.sec.gov/Archives/edgar/data/801961/000119312526505817/0001193125-26-505817-index.htm",
+   "return_pct": -100.0,
+   "last_price": 4.8
+  },
+  {
+   "owner": "Seglem Trygve",
+   "owner_cik": "1681573",
+   "role": "Director",
+   "is_exec": true,
+   "co_filers": 0,
+   "issuer": "KNOT Offshore Partners LP",
+   "issuer_cik": "1564180",
+   "ticker": "KNOP",
+   "value": 50455300,
+   "shares": 4036424.0,
+   "trades": 1,
+   "first_date": "2026-12-21",
+   "last_date": "2026-12-21",
+   "owned_after": 16486749.0,
+   "avg_price": 12.5,
+   "display_name": "Trygve Seglem",
+   "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139650/0001104659-26-139650-index.htm",
+   "return_pct": -6.2,
+   "last_price": 11.73
   },
   {
    "owner": "Liberty 77 Capital L.P.",
@@ -90,8 +153,8 @@
    "avg_price": 9.1893,
    "display_name": "Liberty 77 Capital L.P.",
    "url": "https://www.sec.gov/Archives/edgar/data/910073/000095014226003295/0000950142-26-003295-index.htm",
-   "return_pct": 1.4,
-   "last_price": 9.32
+   "return_pct": 0.9,
+   "last_price": 9.27
   },
   {
    "owner": "TRAGER STEVE",
@@ -111,8 +174,8 @@
    "avg_price": 77.78,
    "display_name": "Steve Trager",
    "url": "https://www.sec.gov/Archives/edgar/data/921557/000107858726000002/0001078587-26-000002-index.htm",
-   "return_pct": -4.3,
-   "last_price": 74.42
+   "return_pct": -3.6,
+   "last_price": 74.95
   },
   {
    "owner": "PAGLIUCA STEPHEN G",
@@ -132,8 +195,8 @@
    "avg_price": 203.4344,
    "display_name": "Stephen G Pagliuca",
    "url": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001416/0000899140-26-001416-index.htm",
-   "return_pct": 39.6,
-   "last_price": 283.96
+   "return_pct": 19.6,
+   "last_price": 243.32
   },
   {
    "owner": "Coliseum Capital Management, LLC",
@@ -144,80 +207,17 @@
    "issuer": "UNIVERSAL TECHNICAL INSTITUTE INC",
    "issuer_cik": "1261654",
    "ticker": "UTI",
-   "value": 32518082,
-   "shares": 1547546.0,
-   "trades": 4,
+   "value": 34210086,
+   "shares": 1614709.0,
+   "trades": 5,
    "first_date": "2026-12-08",
-   "last_date": "2026-12-10",
-   "owned_after": 2518986.0,
-   "avg_price": 21.0127,
+   "last_date": "2026-12-17",
+   "owned_after": 2586149.0,
+   "avg_price": 21.1865,
    "display_name": "Coliseum Capital Management, LLC",
-   "url": "https://www.sec.gov/Archives/edgar/data/1261654/000119312526493596/0001193125-26-493596-index.htm",
-   "return_pct": 25.0,
-   "last_price": 26.26
-  },
-  {
-   "owner": "Mindlin Marcos Marcelo",
-   "owner_cik": "2022936",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 0,
-   "issuer": "Loma Negra Compania Industrial Argentina Sociedad Anonima",
-   "issuer_cik": "1711375",
-   "ticker": "LOMA",
-   "value": 31441167,
-   "shares": 345.91700000000003,
-   "trades": 2,
-   "first_date": "2026-12-03",
-   "last_date": "2026-12-04",
-   "owned_after": 345917.0,
-   "avg_price": 90892.2276,
-   "display_name": "Marcos Marcelo Mindlin",
-   "url": "https://www.sec.gov/Archives/edgar/data/1711375/000202293626000021/0002022936-26-000021-index.htm",
-   "return_pct": -100.0,
-   "last_price": 9.96
-  },
-  {
-   "owner": "Malka Meyer",
-   "owner_cik": "1571355",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 0,
-   "issuer": "Robinhood Markets, Inc.",
-   "issuer_cik": "1783879",
-   "ticker": "HOOD",
-   "value": 29938747,
-   "shares": 462500.0,
-   "trades": 3,
-   "first_date": "2026-11-25",
-   "last_date": "2026-12-11",
-   "owned_after": 4386927.0,
-   "avg_price": 64.7324,
-   "display_name": "Meyer Malka",
-   "url": "https://www.sec.gov/Archives/edgar/data/1783879/000110465926137350/0001104659-26-137350-index.htm",
-   "return_pct": 16.3,
-   "last_price": 75.29
-  },
-  {
-   "owner": "Legorreta Pablo G.",
-   "owner_cik": "1507678",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 0,
-   "issuer": "PROKIDNEY CORP.",
-   "issuer_cik": "1850270",
-   "ticker": "PROK",
-   "value": 28749998,
-   "shares": 24364405.0,
-   "trades": 1,
-   "first_date": "2026-12-11",
-   "last_date": "2026-12-11",
-   "owned_after": 46982314.0,
-   "avg_price": 1.18,
-   "display_name": "Pablo G. Legorreta",
-   "url": "https://www.sec.gov/Archives/edgar/data/1850270/000119312526497465/0001193125-26-497465-index.htm",
-   "return_pct": -1.3,
-   "last_price": 1.16
+   "url": "https://www.sec.gov/Archives/edgar/data/1261654/000119312526505619/0001193125-26-505619-index.htm",
+   "return_pct": 27.5,
+   "last_price": 27.0
   }
  ],
  "top_exec": [
@@ -260,8 +260,50 @@
    "avg_price": 150.37,
    "display_name": "BAKER BROS. ADVISORS LP",
    "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526482201/0001193125-26-482201-index.htm",
+   "return_pct": 1.8,
+   "last_price": 153.07
+  },
+  {
+   "owner": "DUNLAP MICHAEL S",
+   "owner_cik": "1269797",
+   "role": "Executive Chairman of Board & Director",
+   "is_exec": true,
+   "co_filers": 0,
+   "issuer": "NELNET INC",
+   "issuer_cik": "1258602",
+   "ticker": "NNI",
+   "value": 124196836,
+   "shares": 1148747.5,
+   "trades": 12,
+   "first_date": "2026-12-17",
+   "last_date": "2026-12-17",
+   "owned_after": 1586691.0,
+   "avg_price": 108.115,
+   "display_name": "Michael S Dunlap",
+   "url": "https://www.sec.gov/Archives/edgar/data/1258602/000100888626000272/0001008886-26-000272-index.htm",
    "return_pct": 4.8,
-   "last_price": 157.57
+   "last_price": 113.32
+  },
+  {
+   "owner": "Seglem Trygve",
+   "owner_cik": "1681573",
+   "role": "Director",
+   "is_exec": true,
+   "co_filers": 0,
+   "issuer": "KNOT Offshore Partners LP",
+   "issuer_cik": "1564180",
+   "ticker": "KNOP",
+   "value": 50455300,
+   "shares": 4036424.0,
+   "trades": 1,
+   "first_date": "2026-12-21",
+   "last_date": "2026-12-21",
+   "owned_after": 16486749.0,
+   "avg_price": 12.5,
+   "display_name": "Trygve Seglem",
+   "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139650/0001104659-26-139650-index.htm",
+   "return_pct": -6.2,
+   "last_price": 11.73
   },
   {
    "owner": "Liberty 77 Capital L.P.",
@@ -281,8 +323,8 @@
    "avg_price": 9.1893,
    "display_name": "Liberty 77 Capital L.P.",
    "url": "https://www.sec.gov/Archives/edgar/data/910073/000095014226003295/0000950142-26-003295-index.htm",
-   "return_pct": 1.4,
-   "last_price": 9.32
+   "return_pct": 0.9,
+   "last_price": 9.27
   },
   {
    "owner": "TRAGER STEVE",
@@ -302,8 +344,8 @@
    "avg_price": 77.78,
    "display_name": "Steve Trager",
    "url": "https://www.sec.gov/Archives/edgar/data/921557/000107858726000002/0001078587-26-000002-index.htm",
-   "return_pct": -4.3,
-   "last_price": 74.42
+   "return_pct": -3.6,
+   "last_price": 74.95
   },
   {
    "owner": "PAGLIUCA STEPHEN G",
@@ -323,8 +365,8 @@
    "avg_price": 203.4344,
    "display_name": "Stephen G Pagliuca",
    "url": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001416/0000899140-26-001416-index.htm",
-   "return_pct": 39.6,
-   "last_price": 283.96
+   "return_pct": 19.6,
+   "last_price": 243.32
   },
   {
    "owner": "Coliseum Capital Management, LLC",
@@ -335,17 +377,17 @@
    "issuer": "UNIVERSAL TECHNICAL INSTITUTE INC",
    "issuer_cik": "1261654",
    "ticker": "UTI",
-   "value": 32518082,
-   "shares": 1547546.0,
-   "trades": 4,
+   "value": 34210086,
+   "shares": 1614709.0,
+   "trades": 5,
    "first_date": "2026-12-08",
-   "last_date": "2026-12-10",
-   "owned_after": 2518986.0,
-   "avg_price": 21.0127,
+   "last_date": "2026-12-17",
+   "owned_after": 2586149.0,
+   "avg_price": 21.1865,
    "display_name": "Coliseum Capital Management, LLC",
-   "url": "https://www.sec.gov/Archives/edgar/data/1261654/000119312526493596/0001193125-26-493596-index.htm",
-   "return_pct": 25.0,
-   "last_price": 26.26
+   "url": "https://www.sec.gov/Archives/edgar/data/1261654/000119312526505619/0001193125-26-505619-index.htm",
+   "return_pct": 27.5,
+   "last_price": 27.0
   },
   {
    "owner": "Mindlin Marcos Marcelo",
@@ -366,7 +408,7 @@
    "display_name": "Marcos Marcelo Mindlin",
    "url": "https://www.sec.gov/Archives/edgar/data/1711375/000202293626000021/0002022936-26-000021-index.htm",
    "return_pct": -100.0,
-   "last_price": 9.96
+   "last_price": 9.65
   },
   {
    "owner": "Malka Meyer",
@@ -386,50 +428,8 @@
    "avg_price": 64.7324,
    "display_name": "Meyer Malka",
    "url": "https://www.sec.gov/Archives/edgar/data/1783879/000110465926137350/0001104659-26-137350-index.htm",
-   "return_pct": 16.3,
-   "last_price": 75.29
-  },
-  {
-   "owner": "Legorreta Pablo G.",
-   "owner_cik": "1507678",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 0,
-   "issuer": "PROKIDNEY CORP.",
-   "issuer_cik": "1850270",
-   "ticker": "PROK",
-   "value": 28749998,
-   "shares": 24364405.0,
-   "trades": 1,
-   "first_date": "2026-12-11",
-   "last_date": "2026-12-11",
-   "owned_after": 46982314.0,
-   "avg_price": 1.18,
-   "display_name": "Pablo G. Legorreta",
-   "url": "https://www.sec.gov/Archives/edgar/data/1850270/000119312526497465/0001193125-26-497465-index.htm",
-   "return_pct": -1.3,
-   "last_price": 1.16
-  },
-  {
-   "owner": "Cardinale Gerald J.",
-   "owner_cik": "1447258",
-   "role": "Director",
-   "is_exec": true,
-   "co_filers": 0,
-   "issuer": "Skydance Corp",
-   "issuer_cik": "2041610",
-   "ticker": "SKYD",
-   "value": 25149905,
-   "shares": 3833359.0,
-   "trades": 5,
-   "first_date": "2026-11-24",
-   "last_date": "2026-12-10",
-   "owned_after": 3810419.0,
-   "avg_price": 6.5608,
-   "display_name": "Gerald J. Cardinale",
-   "url": "https://www.sec.gov/Archives/edgar/data/2041610/000089534526000521/0000895345-26-000521-index.htm",
-   "return_pct": 27.3,
-   "last_price": 8.35
+   "return_pct": 14.0,
+   "last_price": 73.81
   }
  ],
  "clusters": [
@@ -447,7 +447,7 @@
     "Glenn W Stetson (EVP and COO)",
     "Benjamin T Colodney (SVP & Chief Accounting Officer)"
    ],
-   "last_price": 43.98
+   "last_price": 44.53
   },
   {
    "issuer": "Green Plains Inc.",
@@ -463,7 +463,7 @@
     "Chris Osowski (President and CEO & Director)",
     "Ann Reis (Chief Financial Officer)"
    ],
-   "last_price": 12.86
+   "last_price": 12.62
   },
   {
    "issuer": "LifeMD, Inc.",
@@ -479,7 +479,7 @@
     "Atul Kavthekar (Chief Financial Officer)",
     "Calum Archibald Macrae (Director)"
    ],
-   "last_price": 1.99
+   "last_price": 1.97
   },
   {
    "issuer": "Braemar Hotels & Resorts Inc.",
@@ -494,7 +494,7 @@
     "Daniel J. Hirsch (Director)",
     "Justin Coe (CFO and CAO)"
    ],
-   "last_price": 1.66
+   "last_price": 1.84
   },
   {
    "issuer": "FINANCIAL INSTITUTIONS INC",
@@ -509,7 +509,7 @@
     "Martin Kearney Birmingham (President & CEO)",
     "David Bovenzi (Director)"
    ],
-   "last_price": 34.91
+   "last_price": 34.47
   },
   {
    "issuer": "Borr Drilling Ltd",
@@ -523,7 +523,7 @@
     "Harvey Edward Snowling (Chief Operating Officer)",
     "Jehan Mawjee (Chief Accounting Officer)"
    ],
-   "last_price": 5.03
+   "last_price": 4.96
   },
   {
    "issuer": "CrossAmerica Partners LP",
@@ -537,7 +537,7 @@
     "Mickey Kim (Director)",
     "Justin A. Gannon (Director)"
    ],
-   "last_price": 15.94
+   "last_price": 15.6
   },
   {
    "issuer": "Caledonia Mining Corp Plc",
@@ -551,7 +551,21 @@
     "Geralda Wildeschutt (Director)",
     "Adam David Mark Chester (General Counsel)"
    ],
-   "last_price": 18.17
+   "last_price": 18.1
+  },
+  {
+   "issuer": "URANIUM ENERGY CORP",
+   "ticker": "UEC",
+   "insiders": 4,
+   "value": 352377,
+   "last_date": "2026-12-17",
+   "names": [
+    "Amir Adnani (President and CEO & Director)",
+    "Spencer Abraham (Director)",
+    "Scott Melbye (EXECUTIVE VICE PRESIDENT)",
+    "Josephine Man (Chief Financial Officer)"
+   ],
+   "last_price": 5.42
   },
   {
    "issuer": "OPAL Fuels Inc.",
@@ -565,26 +579,12 @@
     "Mark S Comora (Director)",
     "Adam Comora (Co-Chief Executive Officer)"
    ],
-   "last_price": 0.91
-  },
-  {
-   "issuer": "Trinity Capital Inc.",
-   "ticker": "TRIN",
-   "insiders": 4,
-   "value": 219223,
-   "last_date": "2026-12-15",
-   "names": [
-    "Irma Lockridge (Director)",
-    "Kyle Steven Brown (CEO, President and CIO & Director)",
-    "Steve Louis Brown (Executive Chairman & Director)",
-    "Ronald E. Estes (Director)"
-   ],
-   "last_price": 16.18
+   "last_price": 0.9
   }
  ],
- "purchases_in_window": 1935,
- "sales_in_window": 1687,
+ "purchases_in_window": 2044,
+ "sales_in_window": 1807,
  "errors": [],
  "notes": [],
- "requests": 1
+ "requests": 668
 }
