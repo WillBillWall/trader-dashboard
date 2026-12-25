@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-24T17:53:32+00:00",
- "asof": "2026-12-24",
+ "generated_at": "2026-12-25T17:53:50+00:00",
+ "asof": "2026-12-25",
  "window_days": 30,
  "coverage": {
-  "from": "2026-11-24",
+  "from": "2026-11-25",
   "to": "2026-12-23",
-  "days": 30
+  "days": 29
  },
  "history_from": "2026-10-01",
  "top_all": [
@@ -28,7 +28,7 @@
    "display_name": "Jeffrey Richart Geygan",
    "url": "https://www.sec.gov/Archives/edgar/data/1504678/000173354726000004/0001733547-26-000004-index.htm",
    "return_pct": -99.9,
-   "last_price": 0.13
+   "last_price": 0.14
   },
   {
    "owner": "BAKER BROS. ADVISORS LP",
@@ -48,8 +48,8 @@
    "avg_price": 150.37,
    "display_name": "BAKER BROS. ADVISORS LP",
    "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526482201/0001193125-26-482201-index.htm",
-   "return_pct": 2.0,
-   "last_price": 153.42
+   "return_pct": 1.9,
+   "last_price": 153.23
   },
   {
    "owner": "BERKSHIRE HATHAWAY INC",
@@ -69,8 +69,8 @@
    "avg_price": 80.827,
    "display_name": "BERKSHIRE HATHAWAY INC",
    "url": "https://www.sec.gov/Archives/edgar/data/27904/000119312526503585/0001193125-26-503585-index.htm",
-   "return_pct": 4.3,
-   "last_price": 84.28
+   "return_pct": 4.2,
+   "last_price": 84.25
   },
   {
    "owner": "BAKER BROS. ADVISORS LP",
@@ -90,8 +90,8 @@
    "avg_price": 126.0,
    "display_name": "BAKER BROS. ADVISORS LP",
    "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526506870/0001193125-26-506870-index.htm",
-   "return_pct": -9.4,
-   "last_price": 114.14
+   "return_pct": -9.5,
+   "last_price": 114.09
   },
   {
    "owner": "DUNLAP MICHAEL S",
@@ -111,8 +111,8 @@
    "avg_price": 108.115,
    "display_name": "Michael S Dunlap",
    "url": "https://www.sec.gov/Archives/edgar/data/1258602/000100888626000272/0001008886-26-000272-index.htm",
-   "return_pct": 5.9,
-   "last_price": 114.47
+   "return_pct": 5.8,
+   "last_price": 114.4
   },
   {
    "owner": "JPMorgan Chase Bank, N.A.",
@@ -174,8 +174,8 @@
    "avg_price": 9.1893,
    "display_name": "Liberty 77 Capital L.P.",
    "url": "https://www.sec.gov/Archives/edgar/data/910073/000095014226003295/0000950142-26-003295-index.htm",
-   "return_pct": 3.0,
-   "last_price": 9.47
+   "return_pct": 3.2,
+   "last_price": 9.48
   },
   {
    "owner": "TRAGER STEVE",
@@ -195,8 +195,8 @@
    "avg_price": 77.78,
    "display_name": "Steve Trager",
    "url": "https://www.sec.gov/Archives/edgar/data/921557/000107858726000002/0001078587-26-000002-index.htm",
-   "return_pct": -3.6,
-   "last_price": 74.98
+   "return_pct": -3.2,
+   "last_price": 75.29
   },
   {
    "owner": "Coliseum Capital Management, LLC",
@@ -216,8 +216,8 @@
    "avg_price": 21.1865,
    "display_name": "Coliseum Capital Management, LLC",
    "url": "https://www.sec.gov/Archives/edgar/data/1261654/000119312526505619/0001193125-26-505619-index.htm",
-   "return_pct": 23.4,
-   "last_price": 26.14
+   "return_pct": 25.1,
+   "last_price": 26.5
   }
  ],
  "top_exec": [
@@ -240,7 +240,7 @@
    "display_name": "Jeffrey Richart Geygan",
    "url": "https://www.sec.gov/Archives/edgar/data/1504678/000173354726000004/0001733547-26-000004-index.htm",
    "return_pct": -99.9,
-   "last_price": 0.13
+   "last_price": 0.14
   },
   {
    "owner": "BAKER BROS. ADVISORS LP",
@@ -260,8 +260,8 @@
    "avg_price": 150.37,
    "display_name": "BAKER BROS. ADVISORS LP",
    "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526482201/0001193125-26-482201-index.htm",
-   "return_pct": 2.0,
-   "last_price": 153.42
+   "return_pct": 1.9,
+   "last_price": 153.23
   },
   {
    "owner": "BAKER BROS. ADVISORS LP",
@@ -281,8 +281,8 @@
    "avg_price": 126.0,
    "display_name": "BAKER BROS. ADVISORS LP",
    "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526506870/0001193125-26-506870-index.htm",
-   "return_pct": -9.4,
-   "last_price": 114.14
+   "return_pct": -9.5,
+   "last_price": 114.09
   },
   {
    "owner": "DUNLAP MICHAEL S",
@@ -302,8 +302,8 @@
    "avg_price": 108.115,
    "display_name": "Michael S Dunlap",
    "url": "https://www.sec.gov/Archives/edgar/data/1258602/000100888626000272/0001008886-26-000272-index.htm",
-   "return_pct": 5.9,
-   "last_price": 114.47
+   "return_pct": 5.8,
+   "last_price": 114.4
   },
   {
    "owner": "Seglem Trygve",
@@ -344,8 +344,8 @@
    "avg_price": 9.1893,
    "display_name": "Liberty 77 Capital L.P.",
    "url": "https://www.sec.gov/Archives/edgar/data/910073/000095014226003295/0000950142-26-003295-index.htm",
-   "return_pct": 3.0,
-   "last_price": 9.47
+   "return_pct": 3.2,
+   "last_price": 9.48
   },
   {
    "owner": "TRAGER STEVE",
@@ -365,8 +365,8 @@
    "avg_price": 77.78,
    "display_name": "Steve Trager",
    "url": "https://www.sec.gov/Archives/edgar/data/921557/000107858726000002/0001078587-26-000002-index.htm",
-   "return_pct": -3.6,
-   "last_price": 74.98
+   "return_pct": -3.2,
+   "last_price": 75.29
   },
   {
    "owner": "Coliseum Capital Management, LLC",
@@ -386,8 +386,8 @@
    "avg_price": 21.1865,
    "display_name": "Coliseum Capital Management, LLC",
    "url": "https://www.sec.gov/Archives/edgar/data/1261654/000119312526505619/0001193125-26-505619-index.htm",
-   "return_pct": 23.4,
-   "last_price": 26.14
+   "return_pct": 25.1,
+   "last_price": 26.5
   },
   {
    "owner": "Mindlin Marcos Marcelo",
@@ -408,7 +408,7 @@
    "display_name": "Marcos Marcelo Mindlin",
    "url": "https://www.sec.gov/Archives/edgar/data/1711375/000202293626000021/0002022936-26-000021-index.htm",
    "return_pct": -100.0,
-   "last_price": 9.77
+   "last_price": 9.75
   },
   {
    "owner": "Malka Meyer",
@@ -429,7 +429,7 @@
    "display_name": "Meyer Malka",
    "url": "https://www.sec.gov/Archives/edgar/data/1783879/000110465926137350/0001104659-26-137350-index.htm",
    "return_pct": 18.4,
-   "last_price": 76.65
+   "last_price": 76.64
   }
  ],
  "clusters": [
@@ -447,7 +447,7 @@
     "Glenn W Stetson (EVP and COO)",
     "Robert Gaines Baty (Director)"
    ],
-   "last_price": 45.33
+   "last_price": 45.35
   },
   {
    "issuer": "Green Plains Inc.",
@@ -463,7 +463,7 @@
     "Chris Osowski (President and CEO & Director)",
     "Ann Reis (Chief Financial Officer)"
    ],
-   "last_price": 12.29
+   "last_price": 12.3
   },
   {
    "issuer": "LifeMD, Inc.",
@@ -495,7 +495,7 @@
     "Randall M Greenwood (SVP CFO)",
     "John M Hoopingarner (SVP COO)"
    ],
-   "last_price": 15.21
+   "last_price": 15.92
   },
   {
    "issuer": "Braemar Hotels & Resorts Inc.",
@@ -510,7 +510,7 @@
     "Daniel J. Hirsch (Director)",
     "Justin Coe (CFO and CAO)"
    ],
-   "last_price": 1.86
+   "last_price": 1.87
   },
   {
    "issuer": "FINANCIAL INSTITUTIONS INC",
@@ -525,13 +525,13 @@
     "Martin Kearney Birmingham (President & CEO)",
     "David Bovenzi (Director)"
    ],
-   "last_price": 35.44
+   "last_price": 35.26
   },
   {
    "issuer": "Jushi Holdings Inc.",
    "ticker": "JUSH",
    "insiders": 4,
-   "value": 10412798,
+   "value": 10371388,
    "last_date": "2026-12-23",
    "names": [
     "James Cacioppo (Chief Executive Officer & Director)",
@@ -539,13 +539,13 @@
     "Michelle O Mosier (Chief Financial Officer)",
     "Louis Jon Barack (President)"
    ],
-   "last_price": 0.24
+   "last_price": 0.22
   },
   {
    "issuer": "Borr Drilling Ltd",
    "ticker": "BORR",
    "insiders": 4,
-   "value": 9852400,
+   "value": 5915100,
    "last_date": "2026-12-21",
    "names": [
     "Tor Olav Troim (Director)",
@@ -553,7 +553,7 @@
     "Harvey Edward Snowling (Chief Operating Officer)",
     "Jehan Mawjee (Chief Accounting Officer)"
    ],
-   "last_price": 4.82
+   "last_price": 4.81
   },
   {
    "issuer": "CrossAmerica Partners LP",
@@ -581,12 +581,12 @@
     "Geralda Wildeschutt (Director)",
     "Adam David Mark Chester (General Counsel)"
    ],
-   "last_price": 18.49
+   "last_price": 18.48
   }
  ],
- "purchases_in_window": 2044,
- "sales_in_window": 1859,
+ "purchases_in_window": 1897,
+ "sales_in_window": 1731,
  "errors": [],
  "notes": [],
- "requests": 426
+ "requests": 1
 }
