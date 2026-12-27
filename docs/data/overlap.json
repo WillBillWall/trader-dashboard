@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T16:57:12+00:00",
- "asof": "2026-12-26",
+ "generated_at": "2026-12-27T17:28:53+00:00",
+ "asof": "2026-12-27",
  "rules": {
   "min_actors": 3,
   "min_groups": 2,
@@ -12,10 +12,10 @@
  },
  "windows": {
   "30": {
-   "from": "2026-11-26",
-   "to": "2026-12-26",
+   "from": "2026-11-27",
+   "to": "2026-12-27",
    "stats": {
-    "same": 100,
+    "same": 99,
     "cross_group": 11,
     "conflicts": 21,
     "top_combo": 0
@@ -3653,8 +3653,8 @@
    ]
   },
   "90": {
-   "from": "2026-09-27",
-   "to": "2026-12-26",
+   "from": "2026-09-28",
+   "to": "2026-12-27",
    "stats": {
     "same": 641,
     "cross_group": 283,
@@ -9807,12 +9807,12 @@
    ]
   },
   "180": {
-   "from": "2026-06-29",
-   "to": "2026-12-26",
+   "from": "2026-06-30",
+   "to": "2026-12-27",
    "stats": {
     "same": 742,
     "cross_group": 387,
-    "conflicts": 315,
+    "conflicts": 314,
     "top_combo": 10
    },
    "same": [
@@ -16438,10 +16438,10 @@
      "sell_groups": {
       "insider": 5
      },
-     "start": "2026-06-29",
+     "start": "2026-07-01",
      "end": "2026-12-18",
      "buy_value": 112589100,
-     "sell_value": 10875867,
+     "sell_value": 8516277,
      "people": [
       {
        "g": "fund",
@@ -16481,18 +16481,6 @@
       },
       {
        "g": "insider",
-       "who": "Thomas P Brennan JR",
-       "sub": "Chief Merch. Officer",
-       "dir": "sell",
-       "start": "2026-06-29",
-       "end": "2026-12-18",
-       "value": 3267115,
-       "trades": 3,
-       "detail": "3 trades; latest: Sold 1,171 sh @ $775.00",
-       "url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000100/0000726958-26-000100-index.htm"
-      },
-      {
-       "g": "insider",
        "who": "Chad Michael Frazell",
        "sub": "Chief HR Officer",
        "dir": "sell",
@@ -16502,6 +16490,18 @@
        "trades": 2,
        "detail": "2 trades; latest: Sold 48 sh @ $782.66",
        "url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000102/0000726958-26-000102-index.htm"
+      },
+      {
+       "g": "insider",
+       "who": "Thomas P Brennan JR",
+       "sub": "Chief Merch. Officer",
+       "dir": "sell",
+       "start": "2026-12-18",
+       "end": "2026-12-18",
+       "value": 907525,
+       "trades": 1,
+       "detail": "Sold 1,171 sh @ $775.00",
+       "url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000100/0000726958-26-000100-index.htm"
       },
       {
        "g": "insider",
@@ -17115,6 +17115,6 @@
    ]
   }
  },
- "actions_count": 23608,
+ "actions_count": 23599,
  "errors": []
 }

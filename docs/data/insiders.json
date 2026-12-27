@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-26T16:57:12+00:00",
- "asof": "2026-12-26",
+ "generated_at": "2026-12-27T17:28:52+00:00",
+ "asof": "2026-12-27",
  "window_days": 30,
  "coverage": {
-  "from": "2026-11-26",
-  "to": "2026-12-23",
+  "from": "2026-11-27",
+  "to": "2026-12-26",
   "days": 28
  },
  "history_from": "2026-10-01",
@@ -570,22 +570,22 @@
    "last_price": 16.14
   },
   {
-   "issuer": "Caledonia Mining Corp Plc",
-   "ticker": "CMCL",
+   "issuer": "URANIUM ENERGY CORP",
+   "ticker": "UEC",
    "insiders": 4,
-   "value": 473527,
-   "last_date": "2026-12-16",
+   "value": 352377,
+   "last_date": "2026-12-17",
    "names": [
-    "Victor Gapare (Director)",
-    "July Ndlovu (Director)",
-    "Geralda Wildeschutt (Director)",
-    "Adam David Mark Chester (General Counsel)"
+    "Amir Adnani (President and CEO & Director)",
+    "Spencer Abraham (Director)",
+    "Scott Melbye (EXECUTIVE VICE PRESIDENT)",
+    "Josephine Man (Chief Financial Officer)"
    ],
-   "last_price": 18.48
+   "last_price": 5.95
   }
  ],
- "purchases_in_window": 1729,
- "sales_in_window": 1597,
+ "purchases_in_window": 1726,
+ "sales_in_window": 1595,
  "errors": [],
  "notes": [],
  "requests": 1
