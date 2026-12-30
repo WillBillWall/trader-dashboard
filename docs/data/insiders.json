@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29T19:00:28+00:00",
- "asof": "2026-12-29",
+ "generated_at": "2026-12-30T23:14:56+00:00",
+ "asof": "2026-12-30",
  "window_days": 30,
  "coverage": {
-  "from": "2026-11-29",
+  "from": "2026-11-30",
   "to": "2026-12-28",
   "days": 29
  },
@@ -27,8 +27,8 @@
    "avg_price": 80.827,
    "display_name": "BERKSHIRE HATHAWAY INC",
    "url": "https://www.sec.gov/Archives/edgar/data/27904/000119312526503585/0001193125-26-503585-index.htm",
-   "return_pct": 2.4,
-   "last_price": 82.81
+   "return_pct": 4.5,
+   "last_price": 84.47
   },
   {
    "owner": "BAKER BROS. ADVISORS LP",
@@ -48,8 +48,8 @@
    "avg_price": 126.0,
    "display_name": "BAKER BROS. ADVISORS LP",
    "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526506870/0001193125-26-506870-index.htm",
-   "return_pct": -11.4,
-   "last_price": 111.69
+   "return_pct": -13.7,
+   "last_price": 108.78
   },
   {
    "owner": "DUNLAP MICHAEL S",
@@ -91,7 +91,7 @@
    "display_name": "JPMorgan Chase Bank, N.A.",
    "url": "https://www.sec.gov/Archives/edgar/data/801961/000119312526505817/0001193125-26-505817-index.htm",
    "return_pct": -100.0,
-   "last_price": 4.81
+   "last_price": 4.85
   },
   {
    "owner": "Coliseum Capital Management, LLC",
@@ -111,8 +111,8 @@
    "avg_price": 23.176,
    "display_name": "Coliseum Capital Management, LLC",
    "url": "https://www.sec.gov/Archives/edgar/data/1261654/000119312526510972/0001193125-26-510972-index.htm",
-   "return_pct": 19.6,
-   "last_price": 27.72
+   "return_pct": 19.8,
+   "last_price": 27.76
   },
   {
    "owner": "Seglem Trygve",
@@ -132,8 +132,8 @@
    "avg_price": 12.5,
    "display_name": "Trygve Seglem",
    "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139650/0001104659-26-139650-index.htm",
-   "return_pct": -5.4,
-   "last_price": 11.82
+   "return_pct": -5.8,
+   "last_price": 11.78
   },
   {
    "owner": "Liberty 77 Capital L.P.",
@@ -153,8 +153,8 @@
    "avg_price": 9.1893,
    "display_name": "Liberty 77 Capital L.P.",
    "url": "https://www.sec.gov/Archives/edgar/data/910073/000095014226003295/0000950142-26-003295-index.htm",
-   "return_pct": 3.4,
-   "last_price": 9.5
+   "return_pct": 0.2,
+   "last_price": 9.21
   },
   {
    "owner": "TRAGER STEVE",
@@ -174,8 +174,8 @@
    "avg_price": 77.78,
    "display_name": "Steve Trager",
    "url": "https://www.sec.gov/Archives/edgar/data/921557/000107858726000002/0001078587-26-000002-index.htm",
-   "return_pct": -3.7,
-   "last_price": 74.93
+   "return_pct": -5.1,
+   "last_price": 73.85
   },
   {
    "owner": "Mindlin Marcos Marcelo",
@@ -196,7 +196,7 @@
    "display_name": "Marcos Marcelo Mindlin",
    "url": "https://www.sec.gov/Archives/edgar/data/1711375/000202293626000021/0002022936-26-000021-index.htm",
    "return_pct": -100.0,
-   "last_price": 9.75
+   "last_price": 9.7
   },
   {
    "owner": "Legorreta Pablo G.",
@@ -216,8 +216,8 @@
    "avg_price": 1.18,
    "display_name": "Pablo G. Legorreta",
    "url": "https://www.sec.gov/Archives/edgar/data/1850270/000119312526497465/0001193125-26-497465-index.htm",
-   "return_pct": -3.0,
-   "last_price": 1.14
+   "return_pct": -2.5,
+   "last_price": 1.15
   }
  ],
  "top_exec": [
@@ -239,8 +239,8 @@
    "avg_price": 126.0,
    "display_name": "BAKER BROS. ADVISORS LP",
    "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526506870/0001193125-26-506870-index.htm",
-   "return_pct": -11.4,
-   "last_price": 111.69
+   "return_pct": -13.7,
+   "last_price": 108.78
   },
   {
    "owner": "DUNLAP MICHAEL S",
@@ -281,8 +281,8 @@
    "avg_price": 23.176,
    "display_name": "Coliseum Capital Management, LLC",
    "url": "https://www.sec.gov/Archives/edgar/data/1261654/000119312526510972/0001193125-26-510972-index.htm",
-   "return_pct": 19.6,
-   "last_price": 27.72
+   "return_pct": 19.8,
+   "last_price": 27.76
   },
   {
    "owner": "Seglem Trygve",
@@ -302,8 +302,8 @@
    "avg_price": 12.5,
    "display_name": "Trygve Seglem",
    "url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926139650/0001104659-26-139650-index.htm",
-   "return_pct": -5.4,
-   "last_price": 11.82
+   "return_pct": -5.8,
+   "last_price": 11.78
   },
   {
    "owner": "Liberty 77 Capital L.P.",
@@ -323,8 +323,8 @@
    "avg_price": 9.1893,
    "display_name": "Liberty 77 Capital L.P.",
    "url": "https://www.sec.gov/Archives/edgar/data/910073/000095014226003295/0000950142-26-003295-index.htm",
-   "return_pct": 3.4,
-   "last_price": 9.5
+   "return_pct": 0.2,
+   "last_price": 9.21
   },
   {
    "owner": "TRAGER STEVE",
@@ -344,8 +344,8 @@
    "avg_price": 77.78,
    "display_name": "Steve Trager",
    "url": "https://www.sec.gov/Archives/edgar/data/921557/000107858726000002/0001078587-26-000002-index.htm",
-   "return_pct": -3.7,
-   "last_price": 74.93
+   "return_pct": -5.1,
+   "last_price": 73.85
   },
   {
    "owner": "Mindlin Marcos Marcelo",
@@ -366,7 +366,7 @@
    "display_name": "Marcos Marcelo Mindlin",
    "url": "https://www.sec.gov/Archives/edgar/data/1711375/000202293626000021/0002022936-26-000021-index.htm",
    "return_pct": -100.0,
-   "last_price": 9.75
+   "last_price": 9.7
   },
   {
    "owner": "Legorreta Pablo G.",
@@ -386,8 +386,8 @@
    "avg_price": 1.18,
    "display_name": "Pablo G. Legorreta",
    "url": "https://www.sec.gov/Archives/edgar/data/1850270/000119312526497465/0001193125-26-497465-index.htm",
-   "return_pct": -3.0,
-   "last_price": 1.14
+   "return_pct": -2.5,
+   "last_price": 1.15
   },
   {
    "owner": "Cardinale Gerald J.",
@@ -407,8 +407,8 @@
    "avg_price": 6.561,
    "display_name": "Gerald J. Cardinale",
    "url": "https://www.sec.gov/Archives/edgar/data/2041610/000089534526000521/0000895345-26-000521-index.htm",
-   "return_pct": 32.2,
-   "last_price": 8.68
+   "return_pct": 23.9,
+   "last_price": 8.13
   },
   {
    "owner": "NATUZZI PASQUALE",
@@ -428,8 +428,8 @@
    "avg_price": 0.4112,
    "display_name": "Pasquale Natuzzi",
    "url": "https://www.sec.gov/Archives/edgar/data/900391/000119312526486834/0001193125-26-486834-index.htm",
-   "return_pct": -25.8,
-   "last_price": 0.31
+   "return_pct": -46.5,
+   "last_price": 0.22
   }
  ],
  "clusters": [
@@ -447,7 +447,7 @@
     "Glenn W Stetson (EVP and COO)",
     "Robert Gaines Baty (Director)"
    ],
-   "last_price": 45.87
+   "last_price": 45.77
   },
   {
    "issuer": "Green Plains Inc.",
@@ -463,7 +463,7 @@
     "Chris Osowski (President and CEO & Director)",
     "Ann Reis (Chief Financial Officer)"
    ],
-   "last_price": 12.55
+   "last_price": 12.68
   },
   {
    "issuer": "LifeMD, Inc.",
@@ -479,7 +479,7 @@
     "Atul Kavthekar (Chief Financial Officer)",
     "Calum Archibald Macrae (Director)"
    ],
-   "last_price": 2.09
+   "last_price": 2.11
   },
   {
    "issuer": "UNITED BANCORP INC /OH/",
@@ -495,7 +495,7 @@
     "Randall M Greenwood (SVP CFO)",
     "John M Hoopingarner (SVP COO)"
    ],
-   "last_price": 15.35
+   "last_price": 15.09
   },
   {
    "issuer": "FINANCIAL INSTITUTIONS INC",
@@ -510,7 +510,7 @@
     "Martin Kearney Birmingham (President & CEO)",
     "David Bovenzi (Director)"
    ],
-   "last_price": 35.0
+   "last_price": 34.41
   },
   {
    "issuer": "Jushi Holdings Inc.",
@@ -524,7 +524,7 @@
     "Michelle O Mosier (Chief Financial Officer)",
     "Louis Jon Barack (President)"
    ],
-   "last_price": 0.23
+   "last_price": 0.24
   },
   {
    "issuer": "Borr Drilling Ltd",
@@ -538,7 +538,7 @@
     "Harvey Edward Snowling (Chief Operating Officer)",
     "Jehan Mawjee (Chief Accounting Officer)"
    ],
-   "last_price": 4.84
+   "last_price": 4.66
   },
   {
    "issuer": "Chiron Real Estate Inc.",
@@ -552,7 +552,7 @@
     "Mark Okey Decker Jr (CEO and President & Director)",
     "Matthew Fitzsimmons Whitlock (Chief Investment Officer)"
    ],
-   "last_price": 38.72
+   "last_price": 37.98
   },
   {
    "issuer": "CrossAmerica Partners LP",
@@ -566,7 +566,7 @@
     "Mickey Kim (Director)",
     "Justin A. Gannon (Director)"
    ],
-   "last_price": 15.72
+   "last_price": 15.24
   },
   {
    "issuer": "URANIUM ENERGY CORP",
@@ -580,12 +580,12 @@
     "Scott Melbye (EXECUTIVE VICE PRESIDENT)",
     "Josephine Man (Chief Financial Officer)"
    ],
-   "last_price": 5.72
+   "last_price": 5.48
   }
  ],
- "purchases_in_window": 1721,
- "sales_in_window": 1597,
+ "purchases_in_window": 1720,
+ "sales_in_window": 1595,
  "errors": [],
  "notes": [],
- "requests": 411
+ "requests": 1
 }

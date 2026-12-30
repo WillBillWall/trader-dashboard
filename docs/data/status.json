@@ -1,59 +1,59 @@
 {
  "sources": {
   "funds": {
-   "last_attempt": "2026-12-29T18:54:22+00:00",
+   "last_attempt": "2026-12-30T23:10:23+00:00",
    "ok": true,
-   "last_success": "2026-12-29T18:54:22+00:00",
+   "last_success": "2026-12-30T23:10:23+00:00",
    "error": null,
    "warnings": [],
    "notes": [],
-   "seconds": 39
+   "seconds": 1
   },
   "congress": {
-   "last_attempt": "2026-12-29T18:55:00+00:00",
+   "last_attempt": "2026-12-30T23:10:24+00:00",
    "ok": true,
-   "last_success": "2026-12-29T18:55:00+00:00",
+   "last_success": "2026-12-30T23:10:24+00:00",
    "error": null,
    "warnings": [],
    "notes": [],
-   "seconds": 267
+   "seconds": 265
   },
   "insiders": {
-   "last_attempt": "2026-12-29T18:59:27+00:00",
+   "last_attempt": "2026-12-30T23:14:49+00:00",
    "ok": true,
-   "last_success": "2026-12-29T18:59:27+00:00",
+   "last_success": "2026-12-30T23:14:49+00:00",
    "error": null,
    "warnings": [],
    "notes": [],
-   "seconds": 61
+   "seconds": 8
   },
   "overlap": {
-   "last_attempt": "2026-12-29T19:00:28+00:00",
+   "last_attempt": "2026-12-30T23:14:57+00:00",
    "ok": true,
-   "last_success": "2026-12-29T19:00:28+00:00",
+   "last_success": "2026-12-30T23:14:57+00:00",
    "error": null,
    "warnings": [],
    "notes": [],
    "seconds": 0
   },
   "backtest": {
-   "last_attempt": "2026-12-29T19:00:28+00:00",
+   "last_attempt": "2026-12-30T23:14:57+00:00",
    "ok": true,
-   "last_success": "2026-12-29T19:00:28+00:00",
+   "last_success": "2026-12-30T23:14:57+00:00",
    "error": null,
    "warnings": [],
    "notes": [],
-   "seconds": 168
+   "seconds": 39
   },
   "watchlist": {
-   "last_attempt": "2026-12-29T19:03:16+00:00",
+   "last_attempt": "2026-12-30T23:15:36+00:00",
    "ok": true,
-   "last_success": "2026-12-29T19:03:16+00:00",
+   "last_success": "2026-12-30T23:15:36+00:00",
    "error": null,
    "warnings": [],
    "notes": [],
    "seconds": 9
   }
  },
- "generated_at": "2026-12-29T19:03:26+00:00"
+ "generated_at": "2026-12-30T23:15:45+00:00"
 }
