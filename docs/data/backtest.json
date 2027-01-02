@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T18:59:28+00:00",
+ "generated_at": "2027-01-02T17:32:08+00:00",
  "asof": "2026-12-27",
  "full_run": "2026-12-27",
  "period": {
@@ -22582,7 +22582,7 @@
  ],
  "live": {
   "started": "2026-11-29",
-  "count": 111,
+  "count": 113,
   "stats": {
    "1m": {
     "all": {
@@ -22764,6 +22764,52 @@
    }
   },
   "signals": [
+   {
+    "key": "cik:1652044",
+    "date": "2026-12-31",
+    "ticker": "GOOG",
+    "company": "Alphabet Inc.",
+    "actors": 5,
+    "groups": {
+     "congress": 5
+    },
+    "type": "same",
+    "mix": "Congress",
+    "top": false,
+    "who": [
+     "Cleo Fields (Congress)",
+     "David J. Taylor (Congress)",
+     "Grace Meng (Congress)",
+     "Jared Moskowitz (Congress)",
+     "John Boozman (Congress)"
+    ],
+    "logged": "2027-01-02",
+    "entry": null,
+    "r": {},
+    "status": "pending"
+   },
+   {
+    "key": "cik:320193",
+    "date": "2026-12-31",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "actors": 3,
+    "groups": {
+     "congress": 3
+    },
+    "type": "same",
+    "mix": "Congress",
+    "top": false,
+    "who": [
+     "Cleo Fields (Congress)",
+     "Ed Case (Congress)",
+     "Maria Elvira Salazar (Congress)"
+    ],
+    "logged": "2027-01-02",
+    "entry": null,
+    "r": {},
+    "status": "pending"
+   },
    {
     "key": "cik:838875",
     "date": "2026-12-30",
@@ -27898,110 +27944,6 @@
      }
     },
     "entry_price": 2.72,
-    "status": "ok"
-   },
-   {
-    "key": "cik:1892704",
-    "date": "2026-12-03",
-    "ticker": "FBDT",
-    "company": "First Breach, Inc.",
-    "actors": 3,
-    "groups": {
-     "insider": 3
-    },
-    "type": "same",
-    "mix": "Insiders",
-    "top": false,
-    "who": [
-     "Charles Kenneth Leith (Insider)",
-     "Elbert G Basolis Jr (Insider)",
-     "Jordan Zachary Low (Insider)"
-    ],
-    "logged": "2026-12-04",
-    "entry": "2026-12-04",
-    "r": {
-     "1m": {
-      "ret": 16.87,
-      "spy": -0.32,
-      "ex": 17.18,
-      "done": false,
-      "exit": "2026-12-31"
-     },
-     "3m": {
-      "ret": 16.87,
-      "spy": -0.32,
-      "ex": 17.18,
-      "done": false,
-      "exit": "2026-12-31"
-     },
-     "6m": {
-      "ret": 16.87,
-      "spy": -0.32,
-      "ex": 17.18,
-      "done": false,
-      "exit": "2026-12-31"
-     },
-     "12m": {
-      "ret": 16.87,
-      "spy": -0.32,
-      "ex": 17.18,
-      "done": false,
-      "exit": "2026-12-31"
-     }
-    },
-    "entry_price": 0.83,
-    "status": "ok"
-   },
-   {
-    "key": "cik:1411690",
-    "date": "2026-12-03",
-    "ticker": "BNGO",
-    "company": "Bionano Genomics, Inc.",
-    "actors": 3,
-    "groups": {
-     "insider": 3
-    },
-    "type": "same",
-    "mix": "Insiders",
-    "top": false,
-    "who": [
-     "Albert Luderer (Insider)",
-     "Alex Reid Hastie (Insider)",
-     "Mark Adamchak (Insider)"
-    ],
-    "logged": "2026-12-04",
-    "entry": "2026-12-04",
-    "r": {
-     "1m": {
-      "ret": -12.5,
-      "spy": -0.32,
-      "ex": -12.18,
-      "done": false,
-      "exit": "2026-12-31"
-     },
-     "3m": {
-      "ret": -12.5,
-      "spy": -0.32,
-      "ex": -12.18,
-      "done": false,
-      "exit": "2026-12-31"
-     },
-     "6m": {
-      "ret": -12.5,
-      "spy": -0.32,
-      "ex": -12.18,
-      "done": false,
-      "exit": "2026-12-31"
-     },
-     "12m": {
-      "ret": -12.5,
-      "spy": -0.32,
-      "ex": -12.18,
-      "done": false,
-      "exit": "2026-12-31"
-     }
-    },
-    "entry_price": 1.04,
     "status": "ok"
    }
   ]

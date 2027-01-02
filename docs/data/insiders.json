@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-01T18:58:47+00:00",
- "asof": "2027-01-01",
+ "generated_at": "2027-01-02T17:31:27+00:00",
+ "asof": "2027-01-02",
  "window_days": 30,
  "coverage": {
-  "from": "2026-12-02",
+  "from": "2026-12-03",
   "to": "2026-12-31",
-  "days": 30
+  "days": 29
  },
  "history_from": "2026-10-01",
  "top_all": [
@@ -450,22 +450,6 @@
    "last_price": 46.25
   },
   {
-   "issuer": "Green Plains Inc.",
-   "ticker": "GPRE",
-   "insiders": 6,
-   "value": 452612,
-   "last_date": "2026-12-02",
-   "names": [
-    "Carl J. Grassi (Director)",
-    "Patrick Francis Sweeney (Director)",
-    "Imre Havasi (SVP Trading and Commercial Ops)",
-    "James D Anderson (Director)",
-    "Chris Osowski (President and CEO & Director)",
-    "Ann Reis (Chief Financial Officer)"
-   ],
-   "last_price": 12.78
-  },
-  {
    "issuer": "LifeMD, Inc.",
    "ticker": "LFMD",
    "insiders": 6,
@@ -527,20 +511,6 @@
    "last_price": 4.67
   },
   {
-   "issuer": "Chiron Real Estate Inc.",
-   "ticker": "XRN",
-   "insiders": 4,
-   "value": 1549586,
-   "last_date": "2026-12-28",
-   "names": [
-    "Charles Fitzgerald (Director)",
-    "Philip L Hawkins (Director)",
-    "Mark Okey Decker Jr (CEO and President & Director)",
-    "Matthew Fitzsimmons Whitlock (Chief Investment Officer)"
-   ],
-   "last_price": 37.03
-  },
-  {
    "issuer": "CrossAmerica Partners LP",
    "ticker": "CAPL",
    "insiders": 4,
@@ -581,11 +551,39 @@
     "Adam Comora (Co-Chief Executive Officer)"
    ],
    "last_price": 0.93
+  },
+  {
+   "issuer": "Trinity Capital Inc.",
+   "ticker": "TRIN",
+   "insiders": 4,
+   "value": 195404,
+   "last_date": "2026-12-15",
+   "names": [
+    "Irma Lockridge (Director)",
+    "Kyle Steven Brown (CEO, President and CIO & Director)",
+    "Steve Louis Brown (Executive Chairman & Director)",
+    "Ronald E. Estes (Director)"
+   ],
+   "last_price": 16.5
+  },
+  {
+   "issuer": "OS Therapies Inc",
+   "ticker": "OSTX",
+   "insiders": 4,
+   "value": 164468,
+   "last_date": "2026-12-14",
+   "names": [
+    "Avril Suzette McKean-Dieser (Director)",
+    "Paul A. Romness (President and CEO & Director)",
+    "Knuettel Francis II (Chief Financial Officer)",
+    "Kerry M Clem (Chief Commercial Officer)"
+   ],
+   "last_price": 0.85
   }
  ],
- "purchases_in_window": 1650,
- "sales_in_window": 1386,
+ "purchases_in_window": 1552,
+ "sales_in_window": 1242,
  "errors": [],
  "notes": [],
- "requests": 293
+ "requests": 2
 }
